@@ -1,0 +1,9 @@
+# Large media (exceeds GitHub 100MB limit)
+*.mkv
+*.mp3
+*.mp4
+
+# OS / IDE
+.DS_Store
+.idea/
+node_modules/
