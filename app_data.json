@@ -1,0 +1,728 @@
+[
+  {
+    "id": "tue",
+    "date": "Utorak, 6. listopada 2026.",
+    "dayLabel": "Utorak",
+    "num": "00",
+    "title": "Dan opremanja",
+    "titleEn": "Day of Equipping",
+    "theme": "Osposobljavanje za djelovanje u karizmama Duha Svetoga i integrirana formacija",
+    "videoId": "1d-tI2qyrSXzpu0v2wTClHLPYv1NXd9WI",
+    "audioId": "1LwboxepvxBagrf7d8VsJxFZaqoH4ZN5f",
+    "isMultiTrack": true,
+    "tracks": [
+      {
+        "id": "laity",
+        "name": "Staza A — Laici",
+        "audience": "Vjernici laici, voditelji zajednica, volonteri",
+        "location": "Sportska dvorana, Majčino selo",
+        "count": "~425 laika",
+        "sessions": [
+          {
+            "id": "tue-l1",
+            "time": "08:30",
+            "endTime": "08:45",
+            "type": "registration",
+            "icon": "📋",
+            "title": "Prijava i preuzimanje FM prijemnika",
+            "titleEn": "Registration & FM receiver pickup",
+            "desc": "Ulazak u dvoranu, registracija i preuzimanje prijemnika za simultani prijevod.",
+            "videoStart": 0,
+            "videoStartFmt": "0:00:00",
+            "transcriptHr": "U redu. U redu. Jesu li ovo zvučnici? Bok. Danielle Noonan. Ja sam voditeljica slavljenja u centru za iscjeljenje Ivan Pavao II. i radost mi je i čast biti s vama danas i dok zajedno prolazimo kroz ovaj tjedan. Iz Houstona sam u Teksasu u Sjedinjenim Državama. Uh, ali uz to rečeno, stvarno se osjećam kao kod kuće. Stvarno se osjećam kao kod kuće. Dakle, hvala vam što ste nas tako velikodušno primili. Kakva je to radost . I jedna od stvari koja je tako bliska i draga mom srcu je, uh, duh…",
+            "transcriptEn": "Danielle Nunan. I am a worship leader Danielle Nunan. I am a worship leader with the John Paul II healing center with the John Paul II healing center and it is a joy and honor to be with you and it is a joy and honor to be with you today and as we walk through this week together. together. I am from Houston, Texas in the United States. States. Uh, but with that said, it sure does feel like I'm home. It sure does feel like I'm home. So, thank you for welcoming us so generously. What a joy it is.…"
+          },
+          {
+            "id": "tue-l2",
+            "time": "08:45",
+            "endTime": "09:00",
+            "type": "worship",
+            "icon": "🎵",
+            "title": "Glazbeno slavljenje i zaziv Duha Svetoga",
+            "titleEn": "Worship & Invocation",
+            "speakers": [
+              "Danielle Noonan"
+            ],
+            "desc": "Danielle Noonan predvodi pjesme slavljenja ('Bless the Lord, Oh My Soul') i zaziv Duha Svetoga.",
+            "videoStart": 900,
+            "videoStartFmt": "0:15:00",
+            "transcriptHr": "Tu je ništa vrijednije što bi ikada moglo doći blizu. Ništa se ne može usporediti. Ti si naš živi dom. Tvoju prisutnost sam okusio i vidio. od najslađeg gdje moje srce postaje slobodno i moj sram je pretjeran dobrodošao si ovdje, slavu, Bog je ono za čime naša srca žude. da nas pobijedi tvoja prisutnost, Gospodine. , Duše Sveti, dobrodošao si. Dođi, preplavi ovo mjesto i ispuni tvoja prisutnost. Tvoja prisutnost, Gospodine. Oh, tvoja prisutnost. Oh, tvoja prisutnost. Postanimo , postanimo…",
+            "transcriptEn": "There's nothing worth more There's nothing worth more that could ever come close. close. Nothing can compare. Nothing can compare. You're our living home. I have tasted and seen. I have tasted and seen. of the sweetest of the sweetest where my heart becomes free you are welcome comfort glory, glory, God is what our hearts long God is what our hearts long for. to be overcome for. to be overcome by your presence presence. Holy Holy Spirit, you are welcome. glory presence. Oh. Oh, your presence.…"
+          },
+          {
+            "id": "tue-l3",
+            "time": "09:00",
+            "endTime": "10:15",
+            "type": "talk",
+            "icon": "📖",
+            "title": "Teološki temelji karizmi — Efežanima 4, Djela 2 i KKC 1294",
+            "titleEn": "Theological foundations of charisms",
+            "speakers": [
+              "Bart Schuchts"
+            ],
+            "desc": "Efežanima 4 (darovi za izgradnju Crkve), Djela 2 (znakovi prve Crkve), KKC 1294 (punina Duha u potvrdi). Marijina prijemčivost u Navještenju kao temeljni stav predanja.",
+            "videoStart": 1800,
+            "videoStartFmt": "0:30:00",
+            "transcriptHr": "i želi vas preobraziti. Ali to ima neke veze s našom prijemčivošću, vjerujem da je Duh Sveti s nama. Bog kaže: \"Ja sam s vama uvijek.\" I uvijek znači upravo sada i kada idete kući. Bog kaže: \"Ja sam s vama uvijek.\" Pa ipak, sv. Bon Adventure je rekao ovo: \"Duh Sveti dolazi.\" Recite sa mnom: \"Duh Sveti dolazi.\" Duh Sveti dolazi gdje je pozvan. Dopustite mi da vam svima postavim jedno pitanje. Jeste li ikada bili pozvani u nečiju kuću na večeru? Podignite ruku. Bili ste pozvani u nečiju kuću na…",
+            "transcriptEn": "I'm going to boldly say that today and I'm going to boldly say that today and this week that the Holy Spirit wants to touch you and he wants to transform you. touch you and he wants to transform you. But it has something to do with our receptivity that I believe the Holy Spirit is with us. God says, \"I'm with you always.\" And always means right now and when you go home. God says, \"I'm with you always.\" And yet St. Bon Adventure said this, \"The Holy Spirit comes.\" Holy Spirit comes where he is…"
+          },
+          {
+            "id": "tue-l4",
+            "time": "10:15",
+            "endTime": "10:45",
+            "type": "exercise",
+            "icon": "🤝",
+            "title": "Vježba: Slušanje Božjeg glasa u parovima",
+            "titleEn": "Exercise: Listening to God in pairs",
+            "desc": "Sudionici u parovima polažu ruke i u tišini osluškuju što Gospodin želi reći za osobu pokraj njih, zatim dijele ohrabrujuće poruke i biblijske slike.",
+            "videoStart": 6300,
+            "videoStartFmt": "1:45:00",
+            "transcriptHr": "Počet ćemo s molitvom i počet ću ovdje za samo minutu. Zapravo, znate kako natjerati skupinu katolika da dođu i budu tihi? Znate kako se to radi? Gledajte. U ime Oca i Sina i Duha Svetoga. Amen. Pomolimo se. Dragi nebeski Oče, puno ti hvala na ovoj prilici. Tako si dobar, tako divan. Tako si prisutan s nama. Hvala ti, Isuse, na tvom životu. Hvala ti, Isuse, na tvojoj misiji. Zahvaljujemo ti na tvojoj smrti, što si platio dug za nas, pobijedio grijeh, zlo u grobu, što si nam otvorio put da…",
+            "transcriptEn": "We're going to start with prayer and I'm going to start here in just a minute. going to start here in just a minute. Actually, you know how you get a group of Catholics to come and be quiet? You know how you do it? Watch. In the name of the Father and the Son and the Holy Spirit. Amen. Let's pray. Dear heavenly father, I thank you so Dear heavenly father, I thank you so much for this opportunity. You are so good, so wonderful. You're so present with us. with us. Thank you, Jesus, for your life.…"
+          },
+          {
+            "id": "tue-l5",
+            "time": "10:45",
+            "endTime": "11:00",
+            "type": "break",
+            "icon": "☕",
+            "title": "Kratka stanka",
+            "titleEn": "Short break",
+            "desc": "Istezanje i priprema za drugi dio.",
+            "videoStart": 8100,
+            "videoStartFmt": "2:15:00",
+            "transcriptHr": "on nešto otkrije, ne mojoj supruzi i meni, i mi im kažemo, Bog vam ovo govori. Ne, ne, ne. Duh Sveti im govori, a zatim potvrđuje kroz nas. Često ih prvo zamolimo da podijele i događaju se najnevjerojatnije stvari. Sastajemo se jednom mjesečno i stvari koje vam mogu ispričati, priču za pričom i svaki put kad odemo i kažemo, pitam se što će Bog ovo učiniti i u 38 godina služenja trebalo mi je 38 godina da se maknem s puta i to je tako jednostavno, dijete to može učiniti, a Isus kaže, drugo…",
+            "transcriptEn": ""
+          },
+          {
+            "id": "tue-l6",
+            "time": "11:00",
+            "endTime": "12:15",
+            "type": "prayer",
+            "icon": "🙏",
+            "title": "Nauk i praksa — Molitva za tjelesno ozdravljenje",
+            "titleEn": "Teaching & practice: Prayer for physical healing",
+            "speakers": [
+              "Bart Schuchts"
+            ],
+            "desc": "Teološki nauk o karizmi ozdravljanja. Praktična metodologija: identifikacija boli, kratka molitva u Ime Isusovo, ponovna provjera. Praktično vježbanje u dvorani s brojnim svjedočanstvima ozdravljenja.",
+            "videoStart": 9000,
+            "videoStartFmt": "2:30:00",
+            "transcriptHr": "tko će prvi primiti. Oboje ćete dobiti priliku. Samo naprijed. A ako govorite različitim jezicima, bit će zabavno. Zamolite Isusa da prevede. U redu. Dakle, oni koji prvi primaju, neka dignu ruku za mene. Vi koji prvi primate, dignite ruku. Pobrinite se da netko u vašoj grupi diže vašu ruku. Malo kasnimo . U redu. Sada, osoba koja prva prima, vaš je posao primiti. Nemojte im pomagati. Ne morate moliti za njih. Možete samo primiti. Drugu osobu, nazvat ću vas voditeljem. i molit ćemo za drugu…",
+            "transcriptEn": ""
+          },
+          {
+            "id": "tue-l7",
+            "time": "12:15",
+            "endTime": "12:30",
+            "type": "closing",
+            "icon": "✝️",
+            "title": "Završna molitva i najava srijede",
+            "titleEn": "Closing prayer & announcement",
+            "desc": "Zahvalna molitva, upute za čuvanje FM prijemnika i najava početka glavnog programa u srijedu.",
+            "videoStart": 13500,
+            "videoStartFmt": "3:45:00",
+            "transcriptHr": "Danielle, možeš li moliti s njom? I neki od tima, molim vas, idite moliti s njima. Imamo ruke ovdje. Ruke ovdje. Svatko tko ne traži molitvu, molim vas, molite za nekoga. Ne vjerujte laži da nemate karizmu. Karizma je Duh Sveti. On je dar. Imamo još nekoliko ruku tamo. Imamo ruke ovdje. U redu, ako nitko ne dođe, samo molite jedni za druge. U redu, molite jedni za druge. Molite jedni za druge. I zapamtite, kada svima kažem da se zamijene, u redu? Jer možda to neću reći. U redu, ima li svatko…",
+            "transcriptEn": ""
+          }
+        ]
+      },
+      {
+        "id": "clergy",
+        "name": "Staza B — Svećenici i redovnice",
+        "audience": "Biskupi, svećenici, redovnici i redovnice",
+        "location": "Dvorana fra Slavka, Majčino selo",
+        "count": "~60 svećenika, ~30 redovnika/redovnica",
+        "sessions": [
+          {
+            "id": "tue-c1",
+            "time": "08:30",
+            "endTime": "09:00",
+            "type": "registration",
+            "icon": "📋",
+            "title": "Prijava, dobrodošlica i kava",
+            "titleEn": "Registration & welcome coffee",
+            "videoStart": 0,
+            "videoStartFmt": "0:00:00",
+            "transcriptHr": "U redu. U redu. Jesu li ovo zvučnici? Bok. Danielle Noonan. Ja sam voditeljica slavljenja u centru za iscjeljenje Ivan Pavao II. i radost mi je i čast biti s vama danas i dok zajedno prolazimo kroz ovaj tjedan. Iz Houstona sam u Teksasu u Sjedinjenim Državama. Uh, ali uz to rečeno, stvarno se osjećam kao kod kuće. Stvarno se osjećam kao kod kuće. Dakle, hvala vam što ste nas tako velikodušno primili. Kakva je to radost . I jedna od stvari koja je tako bliska i draga mom srcu je, uh, duh…",
+            "transcriptEn": "Danielle Nunan. I am a worship leader Danielle Nunan. I am a worship leader with the John Paul II healing center with the John Paul II healing center and it is a joy and honor to be with you and it is a joy and honor to be with you today and as we walk through this week together. together. I am from Houston, Texas in the United States. States. Uh, but with that said, it sure does feel like I'm home. It sure does feel like I'm home. So, thank you for welcoming us so generously. What a joy it is.…"
+          },
+          {
+            "id": "tue-c2",
+            "time": "09:00",
+            "endTime": "12:30",
+            "type": "talk",
+            "icon": "💍",
+            "title": "Duhovna obnova 'Zaručnik i zaručnica' (The Bride and the Bridegroom)",
+            "titleEn": "'The Bride and the Bridegroom' retreat",
+            "speakers": [
+              "s. Miriam James Heidland SOLT",
+              "vlč. John Burns"
+            ],
+            "desc": "Teološko razmatranje svećeničkog i redovničkog identiteta u svjetlu Kristove zaručničke ljubavi prema Crkvi. Suočavanje s ranama posvećenih osoba: usamljenost, burnout, nerazumijevanje.",
+            "videoStart": 1800,
+            "videoStartFmt": "0:30:00",
+            "transcriptHr": "i želi vas preobraziti. Ali to ima neke veze s našom prijemčivošću, vjerujem da je Duh Sveti s nama. Bog kaže: \"Ja sam s vama uvijek.\" I uvijek znači upravo sada i kada idete kući. Bog kaže: \"Ja sam s vama uvijek.\" Pa ipak, sv. Bon Adventure je rekao ovo: \"Duh Sveti dolazi.\" Recite sa mnom: \"Duh Sveti dolazi.\" Duh Sveti dolazi gdje je pozvan. Dopustite mi da vam svima postavim jedno pitanje. Jeste li ikada bili pozvani u nečiju kuću na večeru? Podignite ruku. Bili ste pozvani u nečiju kuću na…",
+            "transcriptEn": "I'm going to boldly say that today and I'm going to boldly say that today and this week that the Holy Spirit wants to touch you and he wants to transform you. touch you and he wants to transform you. But it has something to do with our receptivity that I believe the Holy Spirit is with us. God says, \"I'm with you always.\" And always means right now and when you go home. God says, \"I'm with you always.\" And yet St. Bon Adventure said this, \"The Holy Spirit comes.\" Holy Spirit comes where he is…"
+          },
+          {
+            "id": "tue-c3",
+            "time": "12:30",
+            "endTime": "13:30",
+            "type": "meal",
+            "icon": "🍽️",
+            "title": "Zajednički ručak i bratsko/sestrinsko zajedništvo",
+            "titleEn": "Communal lunch & fellowship",
+            "videoStart": 14400,
+            "videoStartFmt": "4:00:00",
+            "transcriptHr": "",
+            "transcriptEn": ""
+          },
+          {
+            "id": "tue-c4",
+            "time": "13:30",
+            "endTime": "14:30",
+            "type": "prayer",
+            "icon": "🙏",
+            "title": "Molitveno praćenje, polaganje ruku i završni blagoslov",
+            "titleEn": "Intercessory prayer & blessing",
+            "desc": "Međusobna molitva s polaganjem ruku, obnova svećeničkih i redovničkih zavjeta te završni blagoslov.",
+            "videoStart": 18000,
+            "videoStartFmt": "5:00:00",
+            "transcriptHr": "",
+            "transcriptEn": ""
+          }
+        ]
+      },
+      {
+        "id": "therapists",
+        "name": "Staza C — Katolički terapeuti",
+        "audience": "Psiholozi, psihoterapeuti, psihijatri i savjetnici",
+        "location": "Zajednica Cenacolo",
+        "count": "~70 stručnjaka",
+        "sessions": [
+          {
+            "id": "tue-t1",
+            "time": "08:30",
+            "endTime": "09:00",
+            "type": "registration",
+            "icon": "📋",
+            "title": "Registracija sudionika",
+            "titleEn": "Registration",
+            "videoStart": 0,
+            "videoStartFmt": "0:00:00",
+            "transcriptHr": "U redu. U redu. Jesu li ovo zvučnici? Bok. Danielle Noonan. Ja sam voditeljica slavljenja u centru za iscjeljenje Ivan Pavao II. i radost mi je i čast biti s vama danas i dok zajedno prolazimo kroz ovaj tjedan. Iz Houstona sam u Teksasu u Sjedinjenim Državama. Uh, ali uz to rečeno, stvarno se osjećam kao kod kuće. Stvarno se osjećam kao kod kuće. Dakle, hvala vam što ste nas tako velikodušno primili. Kakva je to radost . I jedna od stvari koja je tako bliska i draga mom srcu je, uh, duh…",
+            "transcriptEn": "Danielle Nunan. I am a worship leader Danielle Nunan. I am a worship leader with the John Paul II healing center with the John Paul II healing center and it is a joy and honor to be with you and it is a joy and honor to be with you today and as we walk through this week together. together. I am from Houston, Texas in the United States. States. Uh, but with that said, it sure does feel like I'm home. It sure does feel like I'm home. So, thank you for welcoming us so generously. What a joy it is.…"
+          },
+          {
+            "id": "tue-t2",
+            "time": "09:00",
+            "endTime": "11:30",
+            "type": "talk",
+            "icon": "🧠",
+            "title": "Integracija kršćanske antropologije i psihoterapijske prakse",
+            "titleEn": "Integrating Christian anthropology & psychotherapy",
+            "speakers": [
+              "dr. Bob Schuchts",
+              "Christopher Lafitte"
+            ],
+            "desc": "Povezivanje kliničkih psihoterapijskih alata s katoličkom antropologijom i sakramentima. Analiza sedam identitetskih rana i prepoznavanje obrambenih mehanizama kod klijenata.",
+            "videoStart": 1800,
+            "videoStartFmt": "0:30:00",
+            "transcriptHr": "i želi vas preobraziti. Ali to ima neke veze s našom prijemčivošću, vjerujem da je Duh Sveti s nama. Bog kaže: \"Ja sam s vama uvijek.\" I uvijek znači upravo sada i kada idete kući. Bog kaže: \"Ja sam s vama uvijek.\" Pa ipak, sv. Bon Adventure je rekao ovo: \"Duh Sveti dolazi.\" Recite sa mnom: \"Duh Sveti dolazi.\" Duh Sveti dolazi gdje je pozvan. Dopustite mi da vam svima postavim jedno pitanje. Jeste li ikada bili pozvani u nečiju kuću na večeru? Podignite ruku. Bili ste pozvani u nečiju kuću na…",
+            "transcriptEn": "I'm going to boldly say that today and I'm going to boldly say that today and this week that the Holy Spirit wants to touch you and he wants to transform you. touch you and he wants to transform you. But it has something to do with our receptivity that I believe the Holy Spirit is with us. God says, \"I'm with you always.\" And always means right now and when you go home. God says, \"I'm with you always.\" And yet St. Bon Adventure said this, \"The Holy Spirit comes.\" Holy Spirit comes where he is…"
+          },
+          {
+            "id": "tue-t3",
+            "time": "11:30",
+            "endTime": "12:30",
+            "type": "meal",
+            "icon": "🍽️",
+            "title": "Lagani ručak",
+            "titleEn": "Lunch",
+            "videoStart": 10800,
+            "videoStartFmt": "3:00:00",
+            "transcriptHr": "Imam pitanje za vas. Prije nego što je Isus napunio 30 godina, Koliko je čuda zabilježeno prije nego što je napunio 30 godina? Podignite ruku ako mislite da je nula. Podignite ruku ako ne znate. Nemojte dizati ruku. Šalim se. Dakle, jednom sam rekao da je skupina svećenika i jedan od svećenika rekao: \"Ne, ne, ali prije nego što je napunio 30 godina, Isus je učinio čudo.\" Oh, molim vas, recite mi, oče. Piše da je, kad je bio tinejdžer, poslušao svoje roditelje. U redu, oče. Dobro. Dakle, ali…",
+            "transcriptEn": ""
+          },
+          {
+            "id": "tue-t4",
+            "time": "12:30",
+            "endTime": "14:30",
+            "type": "exercise",
+            "icon": "📊",
+            "title": "Analiza kliničkih slučajeva i primjena protokola ozdravljenja",
+            "titleEn": "Case studies & healing protocols",
+            "speakers": [
+              "dr. Bob Schuchts",
+              "Christopher Lafitte"
+            ],
+            "desc": "Prikaz stvarnih studija slučajeva, vođenje klijenata kroz molitvu odricanja i praštanja te supervizijska rasprava.",
+            "videoStart": 14400,
+            "videoStartFmt": "4:00:00",
+            "transcriptHr": "",
+            "transcriptEn": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wed",
+    "date": "Srijeda, 7. listopada 2026.",
+    "dayLabel": "Srijeda",
+    "num": "01",
+    "title": "Govor 1 — Cjelovito ozdravljenje osobe",
+    "titleEn": "Healing the Whole Person",
+    "theme": "Svrha spasenja, Trojstveno zajedništvo i narav ranjenosti",
+    "videoId": "12N9j0jS9D4JBslsfkQh-ijh0Op43d7CP",
+    "audioId": "18d-9wjjR5sZIsGKtiG98O2yA2bkstLIc",
+    "isMultiTrack": false,
+    "sessions": [
+      {
+        "id": "wed-1",
+        "time": "08:30",
+        "endTime": "09:00",
+        "type": "registration",
+        "icon": "📋",
+        "title": "Ulazak u dvoranu i preuzimanje tiskanih priručnika",
+        "titleEn": "Entry & workbook distribution",
+        "desc": "Zauzimanje mjesta, podjela tiskanih radnih bilježnica HWP Workbook na hrvatskom i engleskom jeziku.",
+        "videoStart": 0,
+        "videoStartFmt": "0:00:00",
+        "transcriptHr": "",
+        "transcriptEn": ""
+      },
+      {
+        "id": "wed-2",
+        "time": "09:00",
+        "endTime": "09:20",
+        "type": "worship",
+        "icon": "✝️",
+        "title": "Svečano otvaranje — župnikova dobrodošlica i glazbeno slavljenje",
+        "titleEn": "Solemn opening — pastor's welcome & worship",
+        "speakers": [
+          "fra Zvonimir Pavičić",
+          "don Damir Stojić",
+          "Danielle Noonan",
+          "biskup Jerry Vincke"
+        ],
+        "desc": "Pozdravni govor župnika fra Zvonimira Pavičića i don Damira Stojića. Uvodno slavljenje Danielle Noonan i molitva posvete obnove Gospi Kraljici Mira. Predstavljanje biskupa Jerryja Vinckea i biskupa iz Kijeva. Svećenici blagoslivljaju dvoranu.",
+        "videoStart": 826,
+        "videoStartFmt": "0:13:46",
+        "transcriptHr": "na toliko mnogo načina da se svi vi sa svih ovih mjesta okupite na ovom svetom mjestu kako biste se sljedeća četiri dana kretali kroz veliki dar koji će nam donijeti iscjeliteljski centar JP2. Želimo jednostavno sve staviti u srce naše Gospe i započeti s molitvom. U ime Oca i Sina i Duha Svetoga. Amen. Samo vas pozivamo da pozdravite Duha Svetoga da dođe u vaše srce u ovom trenutku. Samo zamolite Duha Svetoga da vas dočeka gdje god se nalazili. Uzbuđeni ili nervozni, u iščekivanju, u strahu.…",
+        "transcriptEn": "in so many ways to have all of you from all these places gather in this sacred all these places gather in this sacred place to move for the next four days place to move for the next four days through the great gift that is going to through the great gift that is going to be brought to us by the JP2 healing center. We want to just place everything center. We want to just place everything in our lady's heart and begin with a prayer. In the name of the Father and of the Son and of the Holy Spirit.…"
+      },
+      {
+        "id": "wed-3",
+        "time": "09:20",
+        "endTime": "10:20",
+        "type": "talk",
+        "icon": "📖",
+        "title": "Teološko izlaganje — 4 faze Teologije tijela sv. Ivana Pavla II.",
+        "titleEn": "Theological talk — 4 phases of Theology of the Body",
+        "speakers": [
+          "dr. Bob Schuchts"
+        ],
+        "desc": "Razrada šire slike spasenja: (1) Izvorno stanje nevinosti, (2) Povijesni čovjek ranjen grijehom, (3) Otkupljeni čovjek po Kristovoj muci i uskrsnuću, (4) Proslavljeni čovjek u eshatonu. Značenje grčkog pojma kata holos — čovjek stvoren za cjelovito zajedništvo s Trojstvom.",
+        "videoStart": 2026,
+        "videoStartFmt": "0:33:46",
+        "transcriptHr": "ovo. On je ime iznad svih imena. Ti si ime iznad svih imena. Ti si dostojan svake hvale. Da, jesi. I moje srce će pjevati. Kako je velik naš Bog. Zapjevajmo to ponovno. Ime iznad svih imena. Ti si Da. I svi će vidjeti koliko je velik Oh, kako je velik naš Bog. Oče, zahvaljujemo ti na tvojoj nevjerojatnoj ljubavi, tvojoj nevjerojatnoj dobroti. Hvala ti, Oče, što si nas sve okupio iz cijelog svijeta zbog naše ljubavi prema tebi, ali više od toga, zbog tvoje ljubavi prema nama. Što ne voliš samo…",
+        "transcriptEn": "How great How great is our God. is our God. Let's sing this out. Let's sing this out. He's the name above all names. You're You are worthy of all praise. Yes, you are. all praise. Yes, you are. And my heart will Sing with me. How great Father, we thank you for your amazing love, your amazing goodness. love, your amazing goodness. Thank you, Father, that you've brought us all together from all over because of our love for you, but more than that, for your love towards us. That you don't just…"
+      },
+      {
+        "id": "wed-4",
+        "time": "10:20",
+        "endTime": "11:00",
+        "type": "visio_divina",
+        "icon": "🎭",
+        "title": "Visio Divina — Human Sculpting: Trojstvo, Pad i 7 identitetskih rana",
+        "titleEn": "Visio Divina — Human Sculpting: Trinity, Fall & 7 identity wounds",
+        "speakers": [
+          "biskup Jerry Vincke",
+          "vlč. John Burns",
+          "Bart Schuchts"
+        ],
+        "desc": "Živi scenski prikaz: Trojstvo utjelovljuju biskup (Otac), vlč. John Burns (Sin) i Bart Schuchts (Duh Sveti). Prikaz stvaranja čovjeka u savršenom pogledu ljubavi. Pad i nastup sedam identitetskih rana — glumci s natpisima fizički zaklanjaju čovjeku pogled na Očevu ljubav.",
+        "videoStart": 5626,
+        "videoStartFmt": "1:33:46",
+        "transcriptHr": "U redu. Ovo je Kimberly Glass. Kim Glass i ona je dio našeg tima i ne daje izjavu o spolu, hm, o Duhu Svetom jer Duh Sveti nema spol, zar ne? Ali ona će biti Duh Sveti. U redu? I ono što želimo prvo pokazati je ono što je taj katekizam govorio, najdublja tajna razmjene ljubavi između oca, sina i Duha Svetoga. I ono što vas želim pozvati jest da na ovo ne gledate kao znanstvenik ili čak kao teolog. Iako ćete ovdje čuti teološke istine, ne postoji način da one to savršeno uhvate, zar ne?…",
+        "transcriptEn": "He does work with us and he's going to be Jesus. be Jesus. Okay. This is Kimberly Glass. Kim Glass Okay. This is Kimberly Glass. Kim Glass and she is part of our team and she's and she is part of our team and she's not making a gender statement uh about not making a gender statement uh about the Holy Spirit because the Holy Spirit the Holy Spirit because the Holy Spirit doesn't have a gender, right? But she's going to be the Holy Spirit. Okay? And what we want to demonstrate at first is what…"
+      },
+      {
+        "id": "wed-5",
+        "time": "11:00",
+        "endTime": "11:30",
+        "type": "exercise",
+        "icon": "📝",
+        "title": "Osobni rad u bilježnici — refleksija o iskustvima izolacije",
+        "titleEn": "Personal workbook time — reflection on disconnection",
+        "desc": "Sudionici u tišini otvaraju radne bilježnice i ispunjavaju dijagnostička pitanja o osobnim iskustvima prekida ljubavi i ranim iskustvima izolacije.",
+        "videoStart": 8026,
+        "videoStartFmt": "2:13:46",
+        "transcriptHr": "Želio bih vas pozvati, ako bi vam bilo korisno, da duboko udahnete do kraja. Dakle, udahnimo zajedno. Samo udahnimo do kraja . I učinimo to ponovno ako vam je to korisno. Samo da I samo ću stati na nekoliko trenutaka i pozvati vas da primijetite što se događa u vama upravo sada. Što god to bilo. Ne morate to osuđivati ili se bojati. Samo dopustite da bude i da primijetite. Dakle, Duše Sveti, da nam pomogneš razumjeti i iskusiti što se događa u nama upravo sada. Isuse, volimo te. Otvaramo ti…",
+        "transcriptEn": "I would like to invite you if it'd be I would like to invite you if it'd be helpful for you to take a deep breath helpful for you to take a deep breath all the way in. So, let's breathe in together. Let's just breathe all the way out. And let's just do that again if that's And I'm just going to stop for a few moments and just invite you to notice what's happening inside of you right what's happening inside of you right now. Just whatever it is. You don't have to judge it or be afraid of it.…"
+      },
+      {
+        "id": "wed-6",
+        "time": "11:30",
+        "endTime": "12:20",
+        "type": "talk",
+        "icon": "💙",
+        "title": "Nagovor — Božja blagost: od 'popravljanja' do zajedništva ljubavi",
+        "titleEn": "Talk — God's gentleness: from 'fixing' to love",
+        "speakers": [
+          "s. Miriam James Heidland SOLT"
+        ],
+        "desc": "Bog prilazi ranjenom čovjeku s beskrajnom blagošću i ljubaznošću, ne s osudom ili nestrpljenjem. Razlika između težnje da nas Bog 'popravi' (fixing) i ulaska u živi odnos ljubavi. Pouka o opasnosti otvrdnuća srca i poziv na dopuštanje Duhu Svetome da dodirne najdublju bol.",
+        "videoStart": 9826,
+        "videoStartFmt": "2:43:46",
+        "transcriptHr": "o našem biću osim Gospodina. Toliko smo informacija primili od drugih ljudi, uključujući naše roditelje, prijatelje i vršnjake, ljude koji su nas voljeli i one koji su nas povrijedili. I tako često dopuštamo tim stvarima da nam govore tko smo. Pa, sve su to sekundarni glasovi. Prvi glas, primarni glas mora biti otac. I ti i ja smo počeli sami, skriveni, nepoznati čovječanstvu, ali poznati Bogu. I tijekom godina sam otkrio da je pomaganje ljudima da dođu na to mjesto da započnu svoju molitvu i…",
+        "transcriptEn": ""
+      },
+      {
+        "id": "wed-7",
+        "time": "12:20",
+        "endTime": "12:30",
+        "type": "closing",
+        "icon": "🕊️",
+        "title": "Zaključna molitva i upute za popodnevni župni program",
+        "titleEn": "Closing prayer",
+        "desc": "Zaziv mira, najava popodnevne ispovijedi u župi sv. Jakova u 17:00 i svete mise u 18:00. Završetak prijepodnevnog programa.",
+        "videoStart": 12826,
+        "videoStartFmt": "3:33:46",
+        "transcriptHr": "",
+        "transcriptEn": ""
+      }
+    ]
+  },
+  {
+    "id": "thu",
+    "date": "Četvrtak, 8. listopada 2026.",
+    "dayLabel": "Četvrtak",
+    "num": "02",
+    "title": "Govor 2 — Suočavanje s našom ranjenošću",
+    "titleEn": "Facing Our Brokenness",
+    "theme": "Struktura grijeha, 7 identitetskih rana i molitva odricanja",
+    "videoId": "1LfbVor4srUGFPvC7s-3vXCFDfA41Z0oM",
+    "audioId": "1BFWWHdSXO-Ni4UjWgVStUTDAUve1I2Wr",
+    "isMultiTrack": false,
+    "sessions": [
+      {
+        "id": "thu-1",
+        "time": "08:30",
+        "endTime": "09:00",
+        "type": "registration",
+        "icon": "📋",
+        "title": "Ulazak u dvoranu i molitvena priprava",
+        "titleEn": "Entry & prayerful preparation",
+        "videoStart": 0,
+        "videoStartFmt": "0:00:00",
+        "transcriptHr": "",
+        "transcriptEn": ""
+      },
+      {
+        "id": "thu-2",
+        "time": "09:00",
+        "endTime": "09:30",
+        "type": "worship",
+        "icon": "🎵",
+        "title": "Slavljenje i biblijsko razmatranje — slijepi Bartimej",
+        "titleEn": "Worship & meditation on Blind Bartimaeus",
+        "speakers": [
+          "Danielle Noonan"
+        ],
+        "desc": "Pjesma slavljenja 'Holy Spirit, You Are Welcome Here'. Meditacija nad susretom Isusa i Bartimeja (Mk 10): Isusovo pitanje 'Što hoćeš da ti učinim?' kao poziv na hrabro imenovanje vlastite potrebe bez straha od ponovnog razočaranja.",
+        "videoStart": 626,
+        "videoStartFmt": "0:10:26",
+        "transcriptHr": "i dobrodošli natrag. Oduševljeni smo što ste se vratili. Ponekad nikad ne znate. Znate, prvog dana biste mogli reći: \"Uh, mislim da nisam spreman za to.\" Dakle, drago nam je što ste se vratili. Ako bismo samo mogli zamoliti sve da zauzmu svoja mjesta. Otvorit ćemo molitvom. A danas je za vas duboko prekrasan dan. Bart, Bob i sestra će nas jutros na misi voditi kroz još jedno učenje koje nas vodi do drugog sloja evanđelja. Čuli smo Gospodina kako nas podsjeća da moramo tražiti i tražiti i…",
+        "transcriptEn": "and welcome back. and welcome back. We are delighted that you came back. We are delighted that you came back. Sometimes you never know. You know, on Sometimes you never know. You know, on the first day you might say, \"Uh, I the first day you might say, \"Uh, I don't think I'm ready for that.\" So, don't think I'm ready for that.\" So, we're glad you're back. If we could just we're glad you're back. If we could just ask everybody to take their seats. We're ask everybody to take their seats. We're…"
+      },
+      {
+        "id": "thu-3",
+        "time": "09:30",
+        "endTime": "10:30",
+        "type": "talk",
+        "icon": "📖",
+        "title": "Teološko predavanje — Model Drveta grijeha",
+        "titleEn": "Theological talk — The Tree of Sin model",
+        "speakers": [
+          "dr. Bob Schuchts",
+          "s. Miriam James Heidland SOLT"
+        ],
+        "desc": "Korijen: grešna samodostatnost i oholost. Deblo: 7 smrtnih grijeha. Grane: 7 identitetskih rana (napuštenost, sram, strah, nemoć, odbačenost, beznađe, zbunjenost). Plodovi: destruktivna ponašanja i ovisnosti. Mehanizam unutarnjih zavjeta i osuda.",
+        "videoStart": 2426,
+        "videoStartFmt": "0:40:26",
+        "transcriptHr": "A gore piše da je Isusovo iscjeljenje izraz Božje milosrdne ljubavi i suosjećanja. I želim vam predložiti da je najveće iscjeljenje koje nam je svima potrebno iscjeljenje našeg odnosa s Ocem i Bogom. Jer naša slomljenost i slomljenost u svijetu iskrivljuje našu viziju Boga. Znate, otac Ivan je govorio o Gospodinu, želim vidjeti. Pa, prije svega, želimo ga vidjeti prije nego što vidimo sebe i tko je on. I primijetite u ovom psalmu opis koji psalmist samo ponavlja, a to je ono što je Bog rekao o…",
+        "transcriptEn": "And up top it says Jesus healing And up top it says Jesus healing is an expression of God's merciful love and compassion. and compassion. And I want to propose to you that the greatest healing that all of us need is a healing of our relationship with Because our brokenness and the brokenness in the world distorts brokenness in the world distorts our vision of God. You know, Father John was talking about Lord, I want to see. was talking about Lord, I want to see. Well, first of all, we want to…"
+      },
+      {
+        "id": "thu-4",
+        "time": "10:30",
+        "endTime": "11:15",
+        "type": "visio_divina",
+        "icon": "🎭",
+        "title": "Visio Divina 2 — Scenski prikaz okova laži i anđela svjetla",
+        "titleEn": "Visio Divina 2 — Chains of lies & angels of light",
+        "desc": "Prikaz djelovanja duhovnih utvrda: glumci prikazuju kako rana zbunjenosti, straha i srama vezuje čovjeka, dok Krist i anđeli svjetla donose istinu koja lomi okove.",
+        "videoStart": 6026,
+        "videoStartFmt": "1:40:26",
+        "transcriptHr": "mi se događa. Ne mogu ništa shvatiti. Ništa nema smisla i ne znam što učiniti. Zato samo primjećujem, dragi prijatelji, što smo, znate, svi mi, svi mi smo do određene mjere iskusili ove rane u cijelom svom životu. S ove strane neba, mi ih doživljavamo. Ali priznajem da će biti nekoliko njih koje jako, jako, jako dobro poznajete. I to bi moglo biti nešto što se dogodilo u vašem životu gdje vam je neprijatelj došao ispričati priče ili je možda to bio roditelj koji se nadvio nad vama s rukama na…",
+        "transcriptEn": "I don't know what is happening to me. I can't figure anything out. I can't figure anything out. Nothing makes sense So just kind of just noticing my dear friends what we're you know all of us all of us have experienced these wounds all of us have experienced these wounds to a degree in our whole life. this side of heaven, we experience them. But I I would submit to you that there's going to be a few of them that you know very very very well. And it could be something that happened And it could…"
+      },
+      {
+        "id": "thu-5",
+        "time": "11:15",
+        "endTime": "11:45",
+        "type": "exercise",
+        "icon": "📝",
+        "title": "Ispit savjesti — prepoznavanje dominantne rane",
+        "titleEn": "Examination of conscience — identifying the primary wound",
+        "desc": "Sudionici u radnoj bilježnici identificiraju svoju temeljnu ranu, laž u koju su povjerovali i unutarnje zavjete koje su donijeli.",
+        "videoStart": 8726,
+        "videoStartFmt": "2:25:26",
+        "transcriptHr": "Hoćemo. Da. Samo minutu da završiš gdje jesi. Vjerojatno nisi završio s tim. Dakle, to je nešto što treba unijeti u molitvu negdje ovaj tjedan samo da nastavimo s tim. To je nešto kao kontinuirani proces, ali mi ćemo ovdje napraviti vis deina za samo minutu. U redu. Dakle, samo još jednu minutu. Samo završi što god imaš, a onda ćemo početi. U redu, ako mogu zamoliti Trinityja da dođu gore, Evana i Luciu. Ne ostale, samo Trinityja i samo njih. U redu, ti samo ostani sa strane. U redu, dopusti mi…",
+        "transcriptEn": "We are. Yeah. Just a minute just to We are. Yeah. Just a minute just to finish where you are. You're probably finish where you are. You're probably not finished with it. So, it's something not finished with it. So, it's something to bring into prayer sometime this week just to continue with that. It's a it's something as a ongoing process, but something as a ongoing process, but we're going to do the vis deina here in"
+      },
+      {
+        "id": "thu-6",
+        "time": "11:45",
+        "endTime": "12:30",
+        "type": "prayer",
+        "icon": "🙏",
+        "title": "Zajednička molitva odricanja i proglašavanja Božje istine",
+        "titleEn": "Corporate Prayer of Renunciation",
+        "speakers": [
+          "dr. Bob Schuchts",
+          "s. Miriam James Heidland SOLT"
+        ],
+        "desc": "Voditelji predvode dvoranu u molitvi u autoritetu Imena Isusova: odricanje od grešne samodostatnosti, osuda, zavjeta i laži svake pojedine rane. Proglašavanje biblijske istine o novom identitetu u Kristu.",
+        "videoStart": 10526,
+        "videoStartFmt": "2:55:26",
+        "transcriptHr": "Krista. U ime Isusa Krista, odričem se rane srama. Odričem se rane srama. Odričem se laži. Odričem se laži da sam loš. Da sam loš. Da sam odvratan. nepoželjan. da sam nepoželjan. A onda samo ispunite u svom srcu stvari koje govorite sebi kada ste ljuti na sebe. Nemojte to izgovoriti naglas. Samo to izgovorite u sebi , a zatim se toga odrecite. Samo se toga odrecite. Što god to bilo, odrecite se toga. U redu. I objavljujem istinu. I objavljujem istinu da si ti, Isuse, umro za moje grijehe. da da…",
+        "transcriptEn": ""
+      }
+    ]
+  },
+  {
+    "id": "fri",
+    "date": "Petak, 9. listopada 2026.",
+    "dayLabel": "Petak",
+    "num": "03",
+    "title": "Govor 3 — Susret s Očevom ljubavlju",
+    "titleEn": "Encountering the Father's Love",
+    "theme": "Očinstvo Božje, obnova identiteta, teologija i praksa opraštanja",
+    "videoId": "1-kvSrQ574gUeS6n0oICshOlEAlT-nNGg",
+    "audioId": "1iJ4hQUt449-y4mxrzTtyjWOzJCYWKu1J",
+    "isMultiTrack": false,
+    "sessions": [
+      {
+        "id": "fri-1",
+        "time": "08:30",
+        "endTime": "09:00",
+        "type": "registration",
+        "icon": "📋",
+        "title": "Ulazak u dvoranu",
+        "titleEn": "Entry",
+        "videoStart": 0,
+        "videoStartFmt": "0:00:00",
+        "transcriptHr": "",
+        "transcriptEn": ""
+      },
+      {
+        "id": "fri-2",
+        "time": "09:00",
+        "endTime": "09:20",
+        "type": "worship",
+        "icon": "🎵",
+        "title": "Uvodna molitva na hrvatskom i glazbeno slavljenje",
+        "titleEn": "Opening prayer in Croatian & worship",
+        "speakers": [
+          "don Damir Stojić"
+        ],
+        "desc": "Don Damir Stojić predvodi molitvu na hrvatskom jeziku. Glazbeno slavljenje i uvođenje u Očevu prisutnost.",
+        "videoStart": 807,
+        "videoStartFmt": "0:13:27",
+        "transcriptHr": "Dobro jutro. U redu, samo jutros, imat ćemo uvodnu molitvu u Hrvatskoj. Hvala vam što ste ovdje. za Yedina Strani govor. Strani govor. Strani govor. On nije Fore o bojama. za Fore! Strani! Strani! kloniranje. Mario je Slava. Mikangel Mario. Hvala vam, Oče. Dobro jutro svima. Dobro jutro. Hvala vam. Dobro jutro. Dobro jutro. Dobro jutro. O, moj Bože. Kad sam bio u kad sam bio u molitvi sinoć, samo sam razmišljao o stvarima koje su se nekako uzburkale u meni jučer. I to je tako nježan, nježan dan…",
+        "transcriptEn": "Good morning. Okay, Good morning. Okay, >> just for this morning, we will um have >> just for this morning, we will um have the opening prayer in Croatia. the opening prayer in Croatia. >> Thank you for being here. >> Thank you, Father. Good morning, everyone. >> >> Good morning. >> Good morning. Oh my goodness. When I was night, night, I was just thinking about the things I was just thinking about the things that sort of stirred inside of me that sort of stirred inside of me yesterday. And…"
+      },
+      {
+        "id": "fri-3",
+        "time": "09:20",
+        "endTime": "10:15",
+        "type": "talk",
+        "icon": "💛",
+        "title": "Svjedočanstvo — Rana napuštenosti i pronalazak Oca (Lk 15)",
+        "titleEn": "Testimony — Wound of abandonment & finding the Father",
+        "speakers": [
+          "Bart Schuchts"
+        ],
+        "desc": "Bart iznosi osobno svjedočanstvo o odrastanju uz odsutnog oca, posljedicama rane napuštenosti i godinama traženja ljubavi na pogrešnim mjestima (sport, alkohol, dokazivanje). Spoznaja da Bog nije strogi sudac nego Milosrdni Otac koji trči ususret izgubljenom sinu (Lk 15).",
+        "videoStart": 2007,
+        "videoStartFmt": "0:33:27",
+        "transcriptHr": "znate, nadam se da će zvučati bolje od mene. Zvučao sam kao ranjena krava. Dakle, ovo su nacije koje sam naveo, a neke od njih se emitiraju putem streama. Ali ako ste ovdje, ako nam možete samo malo reći. Austrija. U redu, tu smo. Bosna. To je sve što imamo. Bosna. U redu. Evo nas. Belgija. Ne čujem vas. Hej, Mislim da bi ih moglo biti nekoliko. Hrvatska. Hej, Kanada. Hej, Njemačka. Hej, Bob. Snimanja su u redu. Irska. Evo ga. Slovačka. Hej, napravila je puno buke. Hvala, sestro. Slovenija. U…",
+        "transcriptEn": "so when I mention your nation, if you so when I mention your nation, if you can just kind of give us a whatever you want to give us, you know, want to give us, you know, hopefully it'll sound better than me. I just sounded like a wounded cow. just sounded like a wounded cow. So these are the nations I have listed and some of these are are streamline are being streamed. But if you're here, if Austria. Austria. All right, there we are. Bosnia. That's all we got. Bosnia. All right. There we go.…"
+      },
+      {
+        "id": "fri-4",
+        "time": "10:15",
+        "endTime": "11:00",
+        "type": "talk",
+        "icon": "📖",
+        "title": "Teologija opraštanja — 4 koraka otpuštanja duga",
+        "titleEn": "Theology of forgiveness — 4 steps",
+        "speakers": [
+          "dr. Bob Schuchts"
+        ],
+        "desc": "Definicija opraštanja: opraštanje nije opravdavanje tuđeg grijeha, negiranje boli niti prisilno pomirenje. Opraštanje je svjesna odluka volje. 4-koračni proces: (1) Imenuj osobu i povredu, (2) Imenuj bol i ranu, (3) Otpusti osudu u Ime Isusovo, (4) Zazovi Božji blagoslov na tu osobu.",
+        "videoStart": 5307,
+        "videoStartFmt": "1:28:27",
+        "transcriptHr": "nakon ovoga. Dakle, želio bih nekako uzeti ono kroz što smo prolazili i stvarno to želim primijeniti na vaš osobni život. Zato ću vas pozvati da okrenete slovo F u svojoj bilježnici koja je u mojoj bilježnici, to je stranica 37. Dakle, možda je to druga stranica za vas, ali slovo F. I slovo F kaže, Božja ljubav nas liječi. Božja ljubav, Božja ljubav nas liječi. I dok sam slušao Boba i nešto što volimo podijeliti s našom publikom jest da ovu bilježnicu koristimo diljem Amerike i inozemstva. I…",
+        "transcriptEn": "rest of this teaching and then we'll rest of this teaching and then we'll have a break um after this. have a break um after this. So I I would like to kind of take what we've been walking through and I want to we've been walking through and I want to really apply it to your life personally. So I'm going to invite you to turn to So I'm going to invite you to turn to letter F in your workbook which is on in letter F in your workbook which is on in my workbook it's page 37. So, it might be a…"
+      },
+      {
+        "id": "fri-5",
+        "time": "11:00",
+        "endTime": "11:35",
+        "type": "exercise",
+        "icon": "📝",
+        "title": "Vođeni proces opraštanja — roditeljima, bližnjima, sebi",
+        "titleEn": "Guided forgiveness prayer",
+        "desc": "Sudionici u tišini prolaze kroz popis osoba kojima trebaju oprostiti: majka, otac, supružnik, autoriteti, Crkva, sami sebi.",
+        "videoStart": 8007,
+        "videoStartFmt": "2:13:27",
+        "transcriptHr": "Svi koji su ovdje, pa, uhvatit ćete što uhvatite. Uđite. Upravo počinjemo. Bilo tko od vas koji ovdje sjedi, dat ću vam mali savjet. Ako ikada govorite i imate katoličku publiku i ili je preglasno ili još nisu ušli, dat ću vam tajnu kako natjerati ljude da budu tihi i uđu. Jeste li spremni za ovo? U ime Oca i Sina i Duha Svetoga. Amen. Gledajte što se događa. I pomolimo se. Dragi nebeski Oče, zahvaljujemo ti. Volimo te. Blagoslivljamo te. Tako si dobar, tako ljubazan i tako pun ljubavi. I Oče,…",
+        "transcriptEn": "Everyone who's here, well, you'll catch Everyone who's here, well, you'll catch what you catch. Come on in. We're about to start. to start. Any of you that are here sitting, I'm Any of you that are here sitting, I'm going to give you a little hint. If you're ever speaking and you have a you're ever speaking and you have a Catholic crowd and it's either too loud or they haven't come in yet, I'm going to give you a secret how to get people to be quiet and come in. You ready for this? In the name…"
+      },
+      {
+        "id": "fri-6",
+        "time": "11:35",
+        "endTime": "12:30",
+        "type": "blessing",
+        "icon": "👐",
+        "title": "Svečani Očev blagoslov — biskupi i svećenici",
+        "titleEn": "Solemn Father's Blessing",
+        "speakers": [
+          "biskup Jerry Vincke"
+        ],
+        "desc": "Biskup Jerry Vincke i prisutni svećenici polažu ruke na sudionike i izgovaraju svečani Očev blagoslov nad njihovim identitetom ljubljenih sinova i kćeri.",
+        "videoStart": 10107,
+        "videoStartFmt": "2:48:27",
+        "transcriptHr": "četiri noći u tjednu, prelazeći iz jedne veze u drugu, tražeći ljubav na svim krivim mjestima i previše lica. I to je postao moj život otprilike tri godine fakulteta. Tri, četiri noći u tjednu, iz jedne veze u drugu, nastupajući subotom, ljudi govoreći: \"Uspio si, čovječe. Imaš ono što bi svaki muškarac ikada poželio.\" A onda bih išao sam navečer u svoju sobu u tim takozvanim lopticama za ping-pong koje su bile potisnute. Sve su počele dolaziti i bio bih toliko mučen da bih samo, samo bih, samo…",
+        "transcriptEn": ""
+      }
+    ]
+  },
+  {
+    "id": "sat",
+    "date": "Subota, 10. listopada 2026.",
+    "dayLabel": "Subota",
+    "num": "04",
+    "title": "Govor 4 — Življenje u slobodi",
+    "titleEn": "Living in Freedom",
+    "theme": "Trajno učeništvo, kreposti, otkupiteljska patnja i poslanje",
+    "videoId": "1BtARMgKHpnPZe6MY3ziQQXuEM7jw6_la",
+    "audioId": "1eqzsNEclfZT3X5sCodyECq3wXDk6ETk5",
+    "isMultiTrack": false,
+    "sessions": [
+      {
+        "id": "sat-1",
+        "time": "08:30",
+        "endTime": "09:00",
+        "type": "registration",
+        "icon": "📋",
+        "title": "Ulazak i organizacijske obavijesti",
+        "titleEn": "Entry & announcements",
+        "speakers": [
+          "don Damir Stojić"
+        ],
+        "desc": "Podjela preostalih radnih bilježnica i povrat FM prijemnika.",
+        "videoStart": 0,
+        "videoStartFmt": "0:00:00",
+        "transcriptHr": "",
+        "transcriptEn": ""
+      },
+      {
+        "id": "sat-2",
+        "time": "09:00",
+        "endTime": "09:30",
+        "type": "worship",
+        "icon": "🎵",
+        "title": "Slavljenje slobode u Duhu Svetome",
+        "titleEn": "Worship of freedom in the Holy Spirit",
+        "speakers": [
+          "Danielle Noonan"
+        ],
+        "desc": "Pjesme zahvale i proglašavanja slobode: 'Where the Spirit of the Lord is, there is freedom'.",
+        "videoStart": 132,
+        "videoStartFmt": "0:02:12",
+        "transcriptHr": "naš put s programom. Došli smo do posljednjeg dana. Puno blagoslova, puno milosti. Moja prva obavijest je opet za Hrvate. Dakle, ljudi koji govore engleski, samo malo strpljenja. Računalo. Prije! Strani! Strani! voditelja. Prije još jedna, uh, uh, obavijest. Zamolili su me iz, uh, iz Majčinog sela, ravnatelja Majčinog sela, samo da zatražim molitve za ovo mjesto. Ovo mjesto osnovao je otac Slavco Barbarić 1996. godine, ove godine su proslavili 30 godina, a u početku je osnovano za , um,…",
+        "transcriptEn": ">> our way with the program where we've >> our way with the program where we've come to the final day. A lot of blessings, a lot of grace. blessings, a lot of grace. My first announcement is again for the My first announcement is again for the Croatians. So, English-speaking people, Croatians. So, English-speaking people, just a little bit of patience. Naime. Naime. Knjige smo trebali prodavat. Medjutim. Knjige smo trebali prodavat. Medjutim. Ovaj institut oni su odlucili posto su Ovaj institut…"
+      },
+      {
+        "id": "sat-3",
+        "time": "09:30",
+        "endTime": "10:30",
+        "type": "talk",
+        "icon": "📖",
+        "title": "Predavanje — Trajno učeništvo i Drvo života",
+        "titleEn": "Talk — Ongoing discipleship & the Tree of Life",
+        "speakers": [
+          "dr. Bob Schuchts",
+          "s. Miriam James Heidland SOLT"
+        ],
+        "desc": "Ozdravljenje nije jednokratni događaj, već cjeloživotni hod. Model 'Drveta života': korijen — pouzdanje u Boga i poniznost; deblo — kardinalne i teološke kreposti; plodovi — ljubav, radost, mir. Teologija otkupiteljske patnje kao mjesto intimnog sjedinjenja s Kristom.",
+        "videoStart": 1932,
+        "videoStartFmt": "0:32:12",
+        "transcriptHr": "su me ovdje pogodile, nisam znao što očekivati kada sam došao i tražio od Gospe obraćenje jer bih volio imati obraćenje. Zato sam je tražio od nje i najugodnija stvar za mene je jednostavnost svakodnevnog života. Molite se, idite na misu, čitajte Sveto pismo, postite, idite na ispovijed. Kao da nema mame, nema magije u tome. A prekrasno je to što to ne možete izbjeći. Kao da, znate, nema posta od pet dana da biste bili bolji. Ne funkcionira tako. Znate, kao, oh, morate to učiniti . Samo morate…",
+        "transcriptEn": "discipleship. discipleship. It's like Medjugorje. That's one of the It's like Medjugorje. That's one of the things I've been struck by here is I things I've been struck by here is I didn't know what to expect when I came and I I came asking Our Lady for a conversion cuz I I would love to have a conversion. So, I came asking her for that and the most delightful thing for me is the simplicity of the daily life. Pray. Pray. Go to mass. Read the scripture. Read the scripture. Fast. Go to…"
+      },
+      {
+        "id": "sat-4",
+        "time": "10:30",
+        "endTime": "11:15",
+        "type": "talk",
+        "icon": "🕊️",
+        "title": "Svjedočanstvo biskupa iz Kijeva i zahvale",
+        "titleEn": "Testimony — bishop from Kyiv & thanksgiving",
+        "desc": "Svjedočanstvo biskupa iz Kijeva (Ukrajina) o ratnim stradanjima, snazi zajedničke molitve i nadi u Kristu. Zahvala lokalnim organizatorima, prevoditeljima, tehničkoj ekipi i volonterima zajednica 'Božja pobjeda' i 'Dom molitve / Abba centar'.",
+        "videoStart": 5532,
+        "videoStartFmt": "1:32:12",
+        "transcriptHr": "i ne sjećamo se sjećanja ili ne osjećamo osjećaje. I zato ponekad treba malo vremena da se osjećamo dovoljno sigurno da bismo zacijelili u tim područjima. Ponekad je sram prepreka i moramo se odreći srama. Ponekad mržnja prema sebi, samoosuđivanje. Ponekad je to ljutnja i neopraštanje prema nekome drugome. Dakle, ako se zaglavimo u procesu traženja od Isusa i ništa se ne događa, kažemo: \"U redu, koja je prepreka? Gdje su zidovi koje sam imao da zaštite moje srce?\" Bart je jučer govorio o…",
+        "transcriptEn": "can't handle the pain. can't handle the pain. And so it it gets locked into our bodies And so it it gets locked into our bodies and we don't remember the memory or we don't feel the feelings. don't feel the feelings. And so sometimes it takes a little while And so sometimes it takes a little while for us to feel safe enough for us to feel safe enough to heal in those areas. Sometimes shame is the barrier and we have to renounce the shame. Sometimes self-hatred, self-condemnation. self-hatred,…"
+      },
+      {
+        "id": "sat-5",
+        "time": "11:15",
+        "endTime": "12:15",
+        "type": "prayer",
+        "icon": "🙏",
+        "title": "Molitva izlijevanja Duha Svetoga za poslanje",
+        "titleEn": "Prayer for sending in the Holy Spirit",
+        "desc": "Sudionici ustaju, pružaju ruke i mole za postojanost u primljenim milostima, darove Duha Svetoga i hrabrost u svjedočenju.",
+        "videoStart": 8232,
+        "videoStartFmt": "2:17:12",
+        "transcriptHr": "Što god prođe i što god leži preda mnom, dopusti mi da pjevam kada dođe večer. Oh, blagoslivljamo te Gospodine. Blagoslovi Gospodina, o dušo moja. O dušo moja, obožavaj njegovo sveto ime. Pjevaj kao nikad prije. O dušo moja, obožavat ću tvoje sveto ime. Vrlo brzo, nastavit ćemo hvaliti, ali sjećam se lifta. Sjeti se prepunog lifta stisnutog iza svih okolnosti i tvog oca u liftu tamo i ti pružaš ruke prema ocu. Aba oče, podigni me. Samo zamisli da je otac tamo. Podigni ruke prema ocu i pjevajmo…",
+        "transcriptEn": ""
+      },
+      {
+        "id": "sat-6",
+        "time": "12:15",
+        "endTime": "12:30",
+        "type": "blessing",
+        "icon": "✨",
+        "title": "Svečani višejezični biskupski blagoslov i zatvaranje",
+        "titleEn": "Solemn multilingual episcopal blessing & closing",
+        "speakers": [
+          "biskup Jerry Vincke",
+          "Ukrajinski biskup"
+        ],
+        "desc": "Biskup Jerry Vincke, ukrajinski biskup i svi svećenici podjeljuju završni višejezični blagoslov nad dvoranom. Službeno zatvaranje duhovne obnove u 12:30 CEST.",
+        "videoStart": 11832,
+        "videoStartFmt": "3:17:12",
+        "transcriptHr": "načinu na koji ćete utjecati na svijet oko sebe. Već dugo imam osjećaj da će se ovo dogoditi u svim ovim zemljama eksplozija milosti. I vi ste ta eksplozija u Duhu Svetom. Dakle, Bog vas blagoslovio i hvala vam u ime svih nas. U redu, Diana, ostanite ovdje, imamo mikrofon. U redu. Dakle, ljudi su mi zahvaljivali što sam došao ovdje, ali ovo je bila Dianina zamisao, koja je naša izvršna direktorica. Dakle, ona je organizirala cijelo ovo putovanje i dovela je mnogo svećenika, sestara i drugih s…",
+        "transcriptEn": ""
+      }
+    ]
+  }
+]
