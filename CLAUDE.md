@@ -41,7 +41,7 @@ HWP_PASSWORD='<lozinka>' node scripts/build.mjs   # src/app.html + JSON → inde
 Lozinka se ne sprema u repo (zna je vlasnik). Svaki build daje novi salt, pa se zapamćeni ključevi ("Zapamti me") poništavaju.
 Nakon builda objavi **`index.html`** na artifact URL. Izmjene izgleda/teksta UI-ja idu u `src/app.html` (CSS + `T` rječnik HR/EN + render funkcije), izmjene sadržaja u JSON.
 
-Dvojezičnost: polja s nastavkom `En` (`titleEn`, `descEn`, `themeEn`, `dateEn`, `dayLabelEn`, staze `nameEn/audienceEn/locationEn/countEn`, PDF `nameEn/subtitleEn`); imena govornika za EN su u `SPEAKER_EN` u `src/app.html`. Zadani jezik je hrvatski; prekidač HR/EN mijenja jezik (pamti se u localStorage).
+Dvojezičnost: polja s nastavkom `En` (`titleEn`, `descEn`, `themeEn`, `dateEn`, `dayLabelEn`, staze `nameEn/audienceEn/locationEn/countEn`, PDF `nameEn/subtitleEn`); imena govornika za EN su u `SPEAKER_EN` u `src/app.html`. Zadani jezik je hrvatski; prekidač HR/EN mijenja jezik (pamti se u localStorage). Jezik je i u linku: `?lang=hr` / `?lang=en` (ili `#en`) ima prednost pred zapamćenim, a prekidač ažurira URL.
 
 Artefakti ne dopuštaju iframeove, pa se video/audio/PDF otvaraju na Driveu u novom tabu (`rel=noreferrer`).
 

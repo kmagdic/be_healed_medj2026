@@ -442,7 +442,11 @@ const SPEAKER_EN = {
 const KEY_STORE = 'hwp-key-' + PAYLOAD.s;
 const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } };
 
-let LANG = store('hwp-lang') || 'hr';
+const urlLang = () => {
+  const q = new URLSearchParams(location.search).get('lang') || (location.hash.match(/^#(?:lang=)?(hr|en)$/i) || [])[1];
+  return q && q.toLowerCase();
+};
+let LANG = urlLang() || store('hwp-lang') || 'hr';
 if (!T[LANG]) LANG = 'hr';
 let DATA = null;
 let activeDay = null;
@@ -468,11 +472,21 @@ async function openWith(key) {
   return JSON.parse(new TextDecoder().decode(pt));
 }
 
+// keep ?lang= in the address bar so the link can be shared in a given language
+function syncUrl() {
+  try {
+    const u = new URL(location.href);
+    u.searchParams.set('lang', LANG);
+    if (/^#(?:lang=)?(hr|en)$/i.test(u.hash)) u.hash = '';
+    history.replaceState(null, '', u);
+  } catch (e) { /* sandboxed frame: ignore */ }
+}
+
 /* ---------- chrome text ---------- */
 function paintChrome() {
   document.documentElement.lang = LANG;
   $('hdrSub').innerHTML = t('sub');
-  ['gTitle', 'gSub', 'gLabel', 'gRemember', 'gBtn'].forEach(id => $(id).textContent = t(id));
+  ['gTitle', 'gSub', 'gLabel', 'gRemember', 'gBtn'].forEach(id => { const el = gateEl.querySelector('#' + id); if (el) el.textContent = t(id); });
   $('lockBtn').textContent = '🔒';
   $('lockBtn').title = t('lock');
   $('lockBtn').setAttribute('aria-label', t('lock'));
@@ -651,6 +665,7 @@ $('lockBtn').addEventListener('click', () => { store(KEY_STORE, null); activeDay
 document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => {
   LANG = b.dataset.lang;
   store('hwp-lang', LANG);
+  syncUrl();
   paintChrome();
   if (DATA) renderApp();
   else if (!$('gErr').hidden) $('gErr').textContent = t('gWrong');
@@ -697,6 +712,7 @@ window.toggleTheme = () => {
 applyTheme(store('hwp-theme'));
 
 /* ---------- boot ---------- */
+syncUrl();
 paintChrome();
 (async () => {
   const saved = store(KEY_STORE);
