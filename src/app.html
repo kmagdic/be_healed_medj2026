@@ -5,37 +5,39 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root {
-  --bg: #F6F5F0;
+  --bg: #F6FAFB;
+  --sky-wash: #D9EEF6;
   --surface: #FFFFFF;
-  --tint: #EEF1EA;
-  --accent: #4E6B57;
-  --accent-hover: #415B49;
-  --accent-soft: #E2E9E1;
-  --warm: #A2814F;
-  --text: #24291F;
-  --muted: #6A7064;
-  --line: #E3E3DA;
-  --shadow: 0 1px 2px rgba(36,41,31,.04), 0 6px 20px rgba(36,41,31,.05);
+  --tint: #EEF5EC;
+  --accent: #4A8A26;
+  --accent-hover: #3F7720;
+  --accent-soft: #E4F0DA;
+  --sky: #1C82AB;
+  --text: #24323A;
+  --muted: #637379;
+  --line: #DCE7EA;
+  --shadow: 0 1px 2px rgba(28,70,90,.05), 0 8px 24px rgba(28,70,90,.06);
   --radius: 14px;
   --maxw: 860px;
   --pad: max(20px, env(safe-area-inset-left, 0px));
   --on-accent: #FFFFFF;
+  --hero-top: #CBE7F4; --hero-mid: #F3FAFC; --hero-grass1: #E6F2D3; --hero-grass2: #A9D37A; --b1: rgba(255,255,255,.75); --b2: rgba(255,255,255,.45); --b3: rgba(255,255,255,.35); --b4: rgba(255,255,255,.9);
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #131613; --surface: #1B1F1B; --tint: #222823;
-    --accent: #A4C0A9; --accent-hover: #B7CFBB; --accent-soft: #2A352C;
-    --warm: #CDB283; --text: #E6E8E2; --muted: #9BA196; --line: #2C322D;
-    --shadow: 0 1px 2px rgba(0,0,0,.3); --on-accent: #131613;
+    --bg: #0E181C; --sky-wash: #123240; --surface: #15232A; --tint: #1B2C2B;
+    --accent: #8CC963; --accent-hover: #A0D67A; --accent-soft: #23361F;
+    --sky: #6CC3E3; --text: #E3EDF0; --muted: #91A4AA; --line: #25373D;
+    --shadow: 0 1px 2px rgba(0,0,0,.3); --on-accent: #0E181C; --hero-top: #163A4A; --hero-mid: #15262D; --hero-grass1: #1C3022; --hero-grass2: #2E4F22; --b1: rgba(255,255,255,.06); --b2: rgba(255,255,255,.045); --b3: rgba(255,255,255,.035); --b4: rgba(120,200,235,.12);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #131613; --surface: #1B1F1B; --tint: #222823;
-  --accent: #A4C0A9; --accent-hover: #B7CFBB; --accent-soft: #2A352C;
-  --warm: #CDB283; --text: #E6E8E2; --muted: #9BA196; --line: #2C322D;
-  --shadow: 0 1px 2px rgba(0,0,0,.3); --on-accent: #131613;
+  --bg: #0E181C; --sky-wash: #123240; --surface: #15232A; --tint: #1B2C2B;
+    --accent: #8CC963; --accent-hover: #A0D67A; --accent-soft: #23361F;
+    --sky: #6CC3E3; --text: #E3EDF0; --muted: #91A4AA; --line: #25373D;
+  --shadow: 0 1px 2px rgba(0,0,0,.3); --on-accent: #0E181C; --hero-top: #163A4A; --hero-mid: #15262D; --hero-grass1: #1C3022; --hero-grass2: #2E4F22; --b1: rgba(255,255,255,.06); --b2: rgba(255,255,255,.045); --b3: rgba(255,255,255,.035); --b4: rgba(120,200,235,.12);
   color-scheme: dark;
 }
 
@@ -49,6 +51,9 @@ body {
   font-size: 15px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  background-image: linear-gradient(180deg, var(--sky-wash) 0, var(--bg) 420px);
+  background-repeat: no-repeat;
+  min-height: 100vh;
 }
 .serif { font-family: 'Cormorant Garamond', Georgia, serif; }
 
@@ -75,16 +80,19 @@ body {
   padding-top: 16px;
   padding-bottom: 12px;
 }
-.header-icon { font-size: 22px; color: var(--warm); line-height: 1; flex-shrink: 0; }
+.header-icon { font-size: 22px; color: var(--accent); line-height: 1; flex-shrink: 0; }
 .header-text { min-width: 0; }
 .header-text h1 {
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(19px, 3.2vw, 24px);
-  font-weight: 700;
-  line-height: 1.15;
-  color: var(--text);
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 500;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: .08em;
 }
-.header-text p { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.h-green { color: var(--accent); }
+.h-sky { color: var(--sky); }
+.header-text p { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 15px; color: var(--muted); margin-top: 1px; }
 .header-actions { margin-left: auto; display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
 .theme-btn {
   width: 34px; height: 34px;
@@ -127,18 +135,33 @@ body {
 .day-panel { display: none; }
 .day-panel.active { display: block; }
 
-.day-header { margin-bottom: 28px; }
+.day-header {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 28px;
+  padding: 34px 32px 40px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(circle at 88% 18%, var(--b1) 0 38px, transparent 39px),
+    radial-gradient(circle at 78% 32%, var(--b2) 0 22px, transparent 23px),
+    radial-gradient(circle at 94% 42%, var(--b3) 0 14px, transparent 15px),
+    radial-gradient(ellipse 90% 60% at 80% 0%, var(--b4), transparent 70%),
+    linear-gradient(180deg, var(--hero-top) 0%, var(--hero-mid) 58%, var(--hero-grass1) 86%, var(--hero-grass2) 100%);
+}
 .day-eyebrow {
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: .08em;
+  letter-spacing: .1em;
   text-transform: uppercase;
-  color: var(--warm);
+  color: var(--accent);
 }
 .day-header h2 {
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(30px, 5vw, 42px);
-  font-weight: 600;
+  font-size: clamp(30px, 5vw, 46px);
+  font-weight: 500;
+  letter-spacing: .01em;
+  color: var(--sky);
   line-height: 1.1;
   margin-top: 6px;
   text-wrap: balance;
@@ -146,8 +169,8 @@ body {
 .day-theme {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-style: italic;
-  font-size: 19px;
-  color: var(--muted);
+  font-size: 20px;
+  color: var(--text);
   margin-top: 8px;
   max-width: 640px;
   text-wrap: pretty;
@@ -231,7 +254,7 @@ body {
 .session-title-wrap { min-width: 0; }
 .session-title { font-weight: 600; font-size: 15px; line-height: 1.4; transition: color .15s; }
 .session-title-en { font-size: 13px; color: var(--muted); font-style: italic; margin-top: 2px; }
-.session-speakers-preview { font-size: 12px; color: var(--warm); margin-top: 4px; font-weight: 500; }
+.session-speakers-preview { font-size: 12px; color: var(--sky); margin-top: 4px; font-weight: 500; }
 .type-tag {
   display: none;
   font-size: 11px; font-weight: 500;
@@ -309,7 +332,7 @@ body {
 /* ---------- Password gate ---------- */
 .gate { min-height: calc(100svh - 140px); display: grid; place-items: center; padding: 24px 0 48px; }
 .gate-card { width: min(400px, 100%); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px 28px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
-.gate-cross { font-size: 28px; color: var(--warm); line-height: 1; }
+.gate-cross { font-size: 28px; color: var(--accent); line-height: 1; }
 .gate-card h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 32px; font-weight: 600; line-height: 1.1; }
 .gate-card p { color: var(--muted); font-size: 14px; }
 .gate-card label { font-size: 13px; font-weight: 600; }
@@ -325,7 +348,8 @@ body {
 /* ---------- Small screens ---------- */
 @media (max-width: 600px) {
   .header-icon, .header-text p { display: none; }
-  .header-text h1 { font-size: 18px; }
+  .header-text h1 { font-size: 16px; letter-spacing: .05em; }
+  .day-header { padding: 26px 20px 30px; }
   .site-header { gap: 10px; padding-top: 12px; padding-bottom: 8px; }
   .main { padding-top: 24px; }
   .session-header { grid-template-columns: 46px 1fr auto; column-gap: 10px; padding: 14px 16px; }
@@ -337,7 +361,7 @@ body {
 <div class="site-header">
   <div class="header-icon">✝</div>
   <div class="header-text">
-    <h1>Healing the Whole Person — Međugorje 2026</h1>
+    <h1><span class="h-green">Healing</span> <span class="h-sky">the Whole Person</span></h1>
     <p id="hdrSub"></p>
   </div>
   <div class="header-actions">

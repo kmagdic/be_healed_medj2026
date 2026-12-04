@@ -81,7 +81,7 @@ VTT/SRT vremena su relativna na početak snimke (ne wall-clock).
 - Day tabs → `switchDay(id)`; track tabs (samo utorak) → `switchTrack(dayId, trackId)`
 - Session cards → `toggleSession(id)`; transkript HR/EN → `setLang(sessId, 'hr'|'en')`
 - Tema → `toggleTheme()` preko `data-theme` na `:root`
-- Fontovi: Cormorant Garamond (naslovi), Inter (tijelo) s Google Fonts. Boje (zelena paleta): `--accent #4E6B57`, `--warm #A2814F`, `--bg #F6F5F0`, `--surface`, `--line`, `--muted`. Header + tabovi dana + sadržaj dijele isti centrirani stupac (`--maxw: 860px`).
+- Fontovi: Cormorant Garamond (naslovi), Inter (tijelo) s Google Fonts. Boje (paleta s naslovnice knjige *Be Healed*: zelena trava + nebesko plava): `--accent #4A8A26` (zelena: gumbi, vremena), `--sky #1C82AB` (plava: naslovi dana, govornici), `--bg #F6FAFB` sa svijetloplavim prijelazom na vrhu (`--sky-wash`). Header + tabovi dana + sadržaj dijele isti centrirani stupac (`--maxw: 860px`).
 
 ## `scripts/add_captions.js`
 
