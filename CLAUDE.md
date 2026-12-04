@@ -13,8 +13,12 @@ GitHub (privatni): https://github.com/kmagdic/be_healed_medj2026
 ## Layout
 
 ```
-index.html                 — cijela web aplikacija (self-contained, sav CSS/JS inline, bez build koraka)
-app_data.json              — izvor podataka: 5 dana, 40 sesija, transkripti HR+EN, video timestampovi
+src/app.html               — predložak web aplikacije (CSS/JS inline, placeholder __PAYLOAD__)
+index.html                 — GENERIRANO iz predloška + šifriranih podataka (scripts/build.mjs)
+app_data.json              — izvor podataka: 5 dana, 40 sesija, HR+EN tekstovi, transkripti, video timestampovi
+pdf_data.json              — dokumenti (Drive ID + HR/EN naziv)
+scripts/build.mjs          — šifrira podatke lozinkom i gradi index.html
+scripts/vtt_to_srt.py      — YouTube rolling VTT → čisti SRT (EN titlovi)
 transcripts/{tue..sat}/    — izvorni .vtt (s vremenima) i .txt (čisti tekst), HR + EN po danu
 subtitles/hwp_{day}_hr.srt — HR titlovi, lokalne kopije SRT-ova koji su na Google Driveu
 pdfs/                      — radne bilježnice (EN/HR), dvojezični raspored, brošura ispovijedi
@@ -23,19 +27,21 @@ scripts/add_captions.js    — Playwright skripta za dodavanje HR titlova na Dri
 
 Velike medijske datoteke (`*.mkv`, `*.mp3`, 140–940 MB svaka) postoje lokalno, ali su u `.gitignore` (GitHub limit 100 MB). Mediji se poslužuju s Google Drivea.
 
-## Data flow (važno)
+## Build i objava (važno)
 
-`app_data.json` je **ugrađen** u `index.html` kao jedna linija `const APP_DATA = [...];` — aplikacija ne učitava JSON datoteku. Nakon svake izmjene `app_data.json` treba ponovno ugraditi podatke:
+`index.html` je **generiran** — ne uređuj ga ručno i ne objavljuj `src/app.html`.
+Stranica je zaštićena lozinkom: `scripts/build.mjs` šifrira `{days: app_data.json, pdfs: pdf_data.json}` (PBKDF2-SHA256 400k → AES-GCM) i ugrađuje samo ciphertext u `index.html`. Bez lozinke u HTML-u nema sadržaja ni Drive ID-jeva (build to provjerava i prekida ako ID procuri).
 
 ```bash
-python3 -c "
-import json,re
-h=open('index.html').read(); d=json.load(open('app_data.json'))
-h=re.sub(r'^const APP_DATA = .*;\$', lambda m: 'const APP_DATA = '+json.dumps(d,ensure_ascii=False)+';', h, count=1, flags=re.M)
-open('index.html','w').write(h)"
+HWP_PASSWORD='<lozinka>' node scripts/build.mjs   # src/app.html + JSON → index.html
 ```
 
-(Format `json.dumps(..., ensure_ascii=False)` daje identičan rezultat postojećem ugrađenom bloku, pa diff ostaje čist.)
+Lozinka se ne sprema u repo (zna je vlasnik). Svaki build daje novi salt, pa se zapamćeni ključevi ("Zapamti me") poništavaju.
+Nakon builda objavi **`index.html`** na artifact URL. Izmjene izgleda/teksta UI-ja idu u `src/app.html` (CSS + `T` rječnik HR/EN + render funkcije), izmjene sadržaja u JSON.
+
+Dvojezičnost: polja s nastavkom `En` (`titleEn`, `descEn`, `themeEn`, `dateEn`, `dayLabelEn`, staze `nameEn/audienceEn/locationEn/countEn`, PDF `nameEn/subtitleEn`); imena govornika za EN su u `SPEAKER_EN` u `src/app.html`. Jezik bira prekidač HR/EN (pamti se u localStorage).
+
+Artefakti ne dopuštaju iframeove, pa se video/audio/PDF otvaraju na Driveu u novom tabu (`rel=noreferrer`).
 
 Ne postoji skripta koja generira `app_data.json` iz `.vtt` datoteka — transkripti po sesiji izrezani su iz VTT-a jednokratno. 8 od 40 sesija nema `transcriptHr`; polje `speakers` je opcionalno (prisutno u 21 sesiji).
 
@@ -73,7 +79,7 @@ VTT/SRT vremena su relativna na početak snimke (ne wall-clock).
 - Day tabs → `switchDay(id)`; track tabs (samo utorak) → `switchTrack(dayId, trackId)`
 - Session cards → `toggleSession(id)`; transkript HR/EN → `setLang(sessId, 'hr'|'en')`
 - Tema → `toggleTheme()` preko `data-theme` na `:root`
-- Fontovi: Cormorant Garamond (naslovi), Inter (tijelo) s Google Fonts. Boje: `--blue #1E4B8C`, `--gold #C4973B`, `--cream #FAF7F0`.
+- Fontovi: Cormorant Garamond (naslovi), Inter (tijelo) s Google Fonts. Boje (zelena paleta): `--accent #4E6B57`, `--warm #A2814F`, `--bg #F6F5F0`, `--surface`, `--line`, `--muted`. Header + tabovi dana + sadržaj dijele isti centrirani stupac (`--maxw: 860px`).
 
 ## `scripts/add_captions.js`
 

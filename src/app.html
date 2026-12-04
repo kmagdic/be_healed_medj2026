@@ -1,0 +1,670 @@
+<meta charset="utf-8">
+<title>HWP Međugorje 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #F6F5F0;
+  --surface: #FFFFFF;
+  --tint: #EEF1EA;
+  --accent: #4E6B57;
+  --accent-hover: #415B49;
+  --accent-soft: #E2E9E1;
+  --warm: #A2814F;
+  --text: #24291F;
+  --muted: #6A7064;
+  --line: #E3E3DA;
+  --shadow: 0 1px 2px rgba(36,41,31,.04), 0 6px 20px rgba(36,41,31,.05);
+  --radius: 14px;
+  --maxw: 860px;
+  --pad: max(20px, env(safe-area-inset-left, 0px));
+  --on-accent: #FFFFFF;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #131613; --surface: #1B1F1B; --tint: #222823;
+    --accent: #A4C0A9; --accent-hover: #B7CFBB; --accent-soft: #2A352C;
+    --warm: #CDB283; --text: #E6E8E2; --muted: #9BA196; --line: #2C322D;
+    --shadow: 0 1px 2px rgba(0,0,0,.3); --on-accent: #131613;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #131613; --surface: #1B1F1B; --tint: #222823;
+  --accent: #A4C0A9; --accent-hover: #B7CFBB; --accent-soft: #2A352C;
+  --warm: #CDB283; --text: #E6E8E2; --muted: #9BA196; --line: #2C322D;
+  --shadow: 0 1px 2px rgba(0,0,0,.3); --on-accent: #131613;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+a { color: inherit; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+/* ---------- Top bar (header + day tabs share one centered column) ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(12px);
+  backdrop-filter: saturate(1.4) blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header, .day-tabs, .main {
+  max-width: calc(var(--maxw) + 2 * var(--pad));
+  margin: 0 auto;
+  padding-left: var(--pad);
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 16px;
+  padding-bottom: 12px;
+}
+.header-icon { font-size: 22px; color: var(--warm); line-height: 1; flex-shrink: 0; }
+.header-text { min-width: 0; }
+.header-text h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(19px, 3.2vw, 24px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--text);
+}
+.header-text p { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.header-actions { margin-left: auto; display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
+.theme-btn {
+  width: 34px; height: 34px;
+  display: grid; place-items: center;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 10px;
+  font-size: 14px;
+}
+.theme-btn:hover { border-color: var(--accent); }
+.lang-switch { display: flex; background: var(--tint); border: 1px solid var(--line); border-radius: 10px; padding: 2px; }
+.lang-switch button { font: 600 12px 'Inter', system-ui, sans-serif; color: var(--muted); padding: 6px 9px; border-radius: 8px; }
+.lang-switch button.on { background: var(--surface); color: var(--accent); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+
+.day-tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.day-tabs::-webkit-scrollbar { display: none; }
+.day-tab {
+  flex-shrink: 0;
+  padding: 6px 14px 10px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  text-align: left;
+  white-space: nowrap;
+  transition: color .15s, border-color .15s;
+}
+.day-tab:first-child { padding-left: 0; }
+.day-tab:hover { color: var(--text); }
+.day-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+.day-tab .day-num { display: block; font-size: 11px; font-weight: 500; opacity: .75; letter-spacing: .02em; }
+
+/* ---------- Main ---------- */
+.main { padding-top: 36px; padding-bottom: 72px; }
+.day-panel { display: none; }
+.day-panel.active { display: block; }
+
+.day-header { margin-bottom: 28px; }
+.day-eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--warm);
+}
+.day-header h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(30px, 5vw, 42px);
+  font-weight: 600;
+  line-height: 1.1;
+  margin-top: 6px;
+  text-wrap: balance;
+}
+.day-theme {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 19px;
+  color: var(--muted);
+  margin-top: 8px;
+  max-width: 640px;
+  text-wrap: pretty;
+}
+.day-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px; align-items: center; }
+.btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-size: 13px; font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { border-color: var(--accent); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+.cc-hint { font-size: 12px; color: var(--muted); margin-top: 12px; }
+
+/* Track tabs (Tuesday) */
+.track-tabs {
+  display: inline-flex;
+  max-width: 100%;
+  gap: 2px;
+  padding: 3px;
+  margin-bottom: 14px;
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.track-tabs::-webkit-scrollbar { display: none; }
+.track-tab {
+  flex-shrink: 0;
+  padding: 7px 14px;
+  border-radius: 9px;
+  color: var(--muted);
+  font-size: 13px; font-weight: 500;
+  white-space: nowrap;
+}
+.track-tab:hover { color: var(--text); }
+.track-tab.active { background: var(--surface); color: var(--accent); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.track-panel { display: none; }
+.track-panel.active { display: block; }
+.track-info-bar {
+  display: flex; flex-wrap: wrap; gap: 4px 18px;
+  font-size: 13px; color: var(--muted);
+  margin: 0 2px 16px;
+}
+.track-info-bar span { display: inline-flex; gap: 6px; }
+
+/* ---------- Sessions: one list, divided rows ---------- */
+.sessions-list {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.session-card + .session-card { border-top: 1px solid var(--line); }
+.session-card.expanded { background: color-mix(in srgb, var(--tint) 55%, var(--surface)); }
+.session-header {
+  display: grid;
+  grid-template-columns: 56px 1fr auto auto;
+  align-items: baseline;
+  column-gap: 14px;
+  padding: 16px 20px;
+  cursor: pointer;
+  user-select: none; -webkit-user-select: none;
+}
+.session-header:hover .session-title { color: var(--accent); }
+.session-icon { display: none; }
+.session-time {
+  font-size: 13px; font-weight: 600;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.session-title-wrap { min-width: 0; }
+.session-title { font-weight: 600; font-size: 15px; line-height: 1.4; transition: color .15s; }
+.session-title-en { font-size: 13px; color: var(--muted); font-style: italic; margin-top: 2px; }
+.session-speakers-preview { font-size: 12px; color: var(--warm); margin-top: 4px; font-weight: 500; }
+.type-tag {
+  display: none;
+  font-size: 11px; font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+@media (min-width: 560px) { .type-tag { display: block; } }
+.session-chevron { font-size: 10px; color: var(--muted); transition: transform .25s; }
+.session-card.expanded .session-chevron { transform: rotate(180deg); }
+
+.session-body { display: none; padding: 0 20px 20px 90px; }
+.session-card.expanded .session-body { display: block; }
+.session-desc {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 18px;
+  line-height: 1.55;
+  max-width: 620px;
+}
+.speakers-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.speaker-chip {
+  font-size: 12px; font-weight: 500;
+  padding: 3px 11px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* Transcript */
+.transcript-section { margin-top: 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden; }
+.transcript-header { display: flex; align-items: center; justify-content: space-between; padding: 9px 14px; cursor: pointer; }
+.transcript-header-left { display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 600; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.lang-toggle { display: flex; background: var(--tint); border-radius: 8px; padding: 2px; gap: 2px; }
+.lang-btn { padding: 3px 9px; border-radius: 6px; font-size: 11px; font-weight: 600; color: var(--muted); }
+.lang-btn.active { background: var(--surface); color: var(--accent); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.transcript-body {
+  display: none;
+  padding: 4px 16px 16px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--muted);
+  max-height: 360px;
+  overflow-y: auto;
+}
+.transcript-section.open .transcript-body { display: block; }
+.transcript-chevron { font-size: 10px; color: var(--muted); transition: transform .25s; }
+.transcript-section.open .transcript-chevron { transform: rotate(180deg); }
+.no-transcript { font-style: italic; font-size: 14px; }
+
+.media-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.media-btn-timestamp { font-weight: 400; opacity: .75; }
+
+/* ---------- Documents ---------- */
+.pdfs-section { margin-top: 48px; }
+.pdfs-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 24px; font-weight: 600;
+  margin-bottom: 14px;
+}
+.pdfs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.pdf-link {
+  display: flex; gap: 12px; align-items: flex-start;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: border-color .15s;
+}
+.pdf-link:hover { border-color: var(--accent); }
+.pdf-icon { font-size: 20px; line-height: 1.2; }
+.pdf-info strong { display: block; font-size: 14px; font-weight: 600; line-height: 1.35; }
+.pdf-info span { font-size: 12px; color: var(--muted); }
+
+/* ---------- Password gate ---------- */
+.gate { min-height: calc(100svh - 140px); display: grid; place-items: center; padding: 24px 0 48px; }
+.gate-card { width: min(400px, 100%); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px 28px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
+.gate-cross { font-size: 28px; color: var(--warm); line-height: 1; }
+.gate-card h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 32px; font-weight: 600; line-height: 1.1; }
+.gate-card p { color: var(--muted); font-size: 14px; }
+.gate-card label { font-size: 13px; font-weight: 600; }
+.gate-card input[type=password] { font: 16px 'Inter', system-ui, sans-serif; padding: 11px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); width: 100%; }
+.gate-card input[type=password]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.gate-card .remember { display: flex; gap: 8px; align-items: center; font-weight: 400; color: var(--muted); cursor: pointer; }
+.gate-card .remember input { width: 16px; height: 16px; accent-color: var(--accent); }
+.gate-btn { background: var(--accent); color: var(--on-accent); border-radius: 10px; padding: 12px; font-weight: 600; min-height: 44px; }
+.gate-btn:hover { background: var(--accent-hover); }
+.gate-btn:disabled { opacity: .7; cursor: wait; }
+.gate-err { color: #B4442F; font-size: 13px !important; font-weight: 500; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  .header-icon, .header-text p { display: none; }
+  .header-text h1 { font-size: 18px; }
+  .site-header { gap: 10px; padding-top: 12px; padding-bottom: 8px; }
+  .main { padding-top: 24px; }
+  .session-header { grid-template-columns: 46px 1fr auto; column-gap: 10px; padding: 14px 16px; }
+  .session-body { padding: 0 16px 18px; }
+}
+</style>
+
+<div class="topbar">
+<div class="site-header">
+  <div class="header-icon">✝</div>
+  <div class="header-text">
+    <h1>Healing the Whole Person — Međugorje 2026</h1>
+    <p id="hdrSub"></p>
+  </div>
+  <div class="header-actions">
+    <div class="lang-switch" role="group" aria-label="Jezik / Language">
+      <button type="button" data-lang="hr">HR</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    <button class="theme-btn" onclick="toggleTheme()" id="themeBtn" aria-label="Theme">🌙</button>
+    <button class="theme-btn" id="lockBtn" hidden>🔒</button>
+  </div>
+</div>
+
+<nav class="day-tabs" id="dayTabs" hidden></nav>
+</div>
+
+<div class="main" id="main">
+  <div class="gate" id="gate">
+    <form class="gate-card" id="gateForm" autocomplete="on">
+      <div class="gate-cross">✝</div>
+      <h2 id="gTitle"></h2>
+      <p id="gSub"></p>
+      <label for="pw" id="gLabel"></label>
+      <input id="pw" name="password" type="password" autocomplete="current-password" required>
+      <label class="remember"><input type="checkbox" id="remember" checked> <span id="gRemember"></span></label>
+      <button type="submit" class="gate-btn" id="gBtn"></button>
+      <p class="gate-err" id="gErr" hidden></p>
+    </form>
+  </div>
+</div>
+
+<script>
+{
+const PAYLOAD = __PAYLOAD__;
+
+const T = {
+  hr: {
+    sub: '6.&nbsp;–&nbsp;10. listopada 2026. &nbsp;·&nbsp; Majčino selo, Međugorje',
+    gTitle: 'Zaštićeni sadržaj', gSub: 'Snimke, transkripti i materijali duhovne obnove dostupni su samo sudionicima. Upišite lozinku.',
+    gLabel: 'Lozinka', gRemember: 'Zapamti me na ovom uređaju', gBtn: 'Otvori', gBusy: 'Otvaram…',
+    gWrong: 'Pogrešna lozinka. Pokušajte ponovno.', gNoCrypto: 'Ovaj preglednik ne podržava potrebno šifriranje. Pokušajte u Chromeu, Safariju ili Firefoxu.',
+    lock: 'Zaključaj', day: 'Dan', fullVideo: '🎬 Cijeli video', audioRec: '🎧 Audio snimka',
+    cc: 'Hrvatski titlovi: uključite CC u video playeru.', transcript: 'Transkript',
+    noTrHr: 'Transkript nije dostupan za ovu sesiju.', noTrEn: 'Transcript not available for this session.',
+    video: '▶ Video', from: 'od', audio: '🎧 Audio', docs: '📂 Dokumenti i priručnici',
+    types: { registration:'Prijava', worship:'Slavljenje', talk:'Predavanje', exercise:'Vježba', prayer:'Molitva', visio_divina:'Visio Divina', blessing:'Blagoslov', closing:'Zatvaranje', meal:'Obrok', break:'Stanka' },
+  },
+  en: {
+    sub: '6&nbsp;–&nbsp;10 October 2026 &nbsp;·&nbsp; Mother’s Village, Međugorje',
+    gTitle: 'Protected content', gSub: 'The retreat recordings, transcripts and materials are for participants only. Please enter the password.',
+    gLabel: 'Password', gRemember: 'Remember me on this device', gBtn: 'Open', gBusy: 'Opening…',
+    gWrong: 'Wrong password. Please try again.', gNoCrypto: 'This browser does not support the required encryption. Please try Chrome, Safari or Firefox.',
+    lock: 'Lock', day: 'Day', fullVideo: '🎬 Full video', audioRec: '🎧 Audio recording',
+    cc: 'Croatian subtitles: turn on CC in the video player.', transcript: 'Transcript',
+    noTrHr: 'Transkript nije dostupan za ovu sesiju.', noTrEn: 'Transcript not available for this session.',
+    video: '▶ Video', from: 'from', audio: '🎧 Audio', docs: '📂 Documents & workbooks',
+    types: { registration:'Registration', worship:'Worship', talk:'Talk', exercise:'Exercise', prayer:'Prayer', visio_divina:'Visio Divina', blessing:'Blessing', closing:'Closing', meal:'Meal', break:'Break' },
+  },
+};
+
+const SPEAKER_EN = {
+  'dr. Bob Schuchts': 'Dr Bob Schuchts',
+  's. Miriam James Heidland SOLT': 'Sr Miriam James Heidland, SOLT',
+  'vlč. John Burns': 'Fr John Burns',
+  'biskup Jerry Vincke': 'Bishop Jerry Vincke',
+  'fra Zvonimir Pavičić': 'Fr Zvonimir Pavičić, OFM',
+  'don Damir Stojić': 'Fr Damir Stojić',
+  'Ukrajinski biskup': 'Ukrainian bishop',
+};
+
+const KEY_STORE = 'hwp-key-' + PAYLOAD.s;
+const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } };
+
+let LANG = store('hwp-lang') || ((navigator.language || '').match(/^(hr|bs|sr|sh)/i) ? 'hr' : 'en');
+if (!T[LANG]) LANG = 'hr';
+let DATA = null;
+let activeDay = null;
+const activeTrack = {};
+
+const $ = id => document.getElementById(id);
+const t = k => T[LANG][k];
+const loc = (o, f) => (LANG === 'en' ? (o[f + 'En'] || o[f]) : o[f]) || '';
+const other = (o, f) => (LANG === 'en' ? o[f] : o[f + 'En']) || '';
+const spk = s => LANG === 'en' ? (SPEAKER_EN[s] || s) : s;
+
+/* ---------- crypto ---------- */
+const b64d = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const b64e = u => { let s = ''; u.forEach(b => s += String.fromCharCode(b)); return btoa(s); };
+
+async function deriveKey(pw) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64d(PAYLOAD.s), iterations: PAYLOAD.it, hash: 'SHA-256' },
+    base, { name: 'AES-GCM', length: 256 }, true, ['decrypt']);
+}
+async function openWith(key) {
+  const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64d(PAYLOAD.iv) }, key, b64d(PAYLOAD.c));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+
+/* ---------- chrome text ---------- */
+function paintChrome() {
+  document.documentElement.lang = LANG;
+  $('hdrSub').innerHTML = t('sub');
+  ['gTitle', 'gSub', 'gLabel', 'gRemember', 'gBtn'].forEach(id => $(id).textContent = t(id));
+  $('lockBtn').textContent = '🔒';
+  $('lockBtn').title = t('lock');
+  $('lockBtn').setAttribute('aria-label', t('lock'));
+  document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('on', b.dataset.lang === LANG));
+}
+
+/* ---------- rendering ---------- */
+const driveLink = (id, sec) => `https://drive.google.com/file/d/${id}/view${sec ? `?t=${sec}` : ''}`;
+const ext = 'target="_blank" rel="noopener noreferrer"';
+
+function formatTime(ts) {
+  const h = Math.floor(ts / 3600), m = Math.floor((ts % 3600) / 60), s = ts % 60;
+  return h > 0 ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}` : `${m}:${String(s).padStart(2, '0')}`;
+}
+
+function renderSessions(sessions, day) {
+  return sessions.map(s => {
+    const speakers = (s.speakers || []).map(spk);
+    const speakersHtml = speakers.map(sp => `<span class="speaker-chip">🎤 ${sp}</span>`).join('');
+    const hasTranscript = s.transcriptHr || s.transcriptEn;
+    const hr = LANG === 'hr';
+    const transcriptHtml = hasTranscript ? `
+      <div class="transcript-section" id="tr-${s.id}">
+        <div class="transcript-header" onclick="toggleTranscript('${s.id}')">
+          <div class="transcript-header-left"><span>🎙</span> ${t('transcript')}</div>
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="lang-toggle">
+              <button class="lang-btn ${hr ? 'active' : ''}" id="btn-hr-${s.id}" onclick="event.stopPropagation();setLang('${s.id}','hr')">HR</button>
+              <button class="lang-btn ${hr ? '' : 'active'}" id="btn-en-${s.id}" onclick="event.stopPropagation();setLang('${s.id}','en')">EN</button>
+            </div>
+            <span class="transcript-chevron">▼</span>
+          </div>
+        </div>
+        <div class="transcript-body">
+          <div id="text-hr-${s.id}" ${hr ? '' : 'hidden'}>${s.transcriptHr || `<span class="no-transcript">${t('noTrHr')}</span>`}</div>
+          <div id="text-en-${s.id}" ${hr ? 'hidden' : ''}>${s.transcriptEn || `<span class="no-transcript">${t('noTrEn')}</span>`}</div>
+        </div>
+      </div>` : '';
+
+    const vs = s.videoStart || 0;
+    const mediaHtml = `
+      <div class="media-links">
+        <a href="${driveLink(day.videoId, vs)}" ${ext} class="btn btn-primary">
+          ${t('video')} <span class="media-btn-timestamp">(${t('from')} ${s.videoStartFmt || formatTime(vs)})</span>
+        </a>
+        <a href="${driveLink(day.audioId)}" ${ext} class="btn">${t('audio')}</a>
+      </div>`;
+
+    const typeLabel = t('types')[s.type] || '';
+    const sub = other(s, 'title');
+    const desc = loc(s, 'desc');
+    return `<div class="session-card" id="sess-${s.id}" data-type="${s.type}">
+      <div class="session-header" onclick="toggleSession('${s.id}')">
+        <span class="session-time">${s.time}</span>
+        <div class="session-title-wrap">
+          <div class="session-title">${loc(s, 'title')}</div>
+          ${sub ? `<div class="session-title-en">${sub}</div>` : ''}
+          ${speakers.length ? `<div class="session-speakers-preview">${speakers.slice(0, 2).join(' · ')}</div>` : ''}
+        </div>
+        ${typeLabel ? `<span class="type-tag">${typeLabel}</span>` : ''}
+        <span class="session-chevron">▼</span>
+      </div>
+      <div class="session-body">
+        ${desc ? `<div class="session-desc">${desc}</div>` : ''}
+        ${speakersHtml ? `<div class="speakers-row">${speakersHtml}</div>` : ''}
+        ${transcriptHtml}
+        ${mediaHtml}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function renderDay(day) {
+  const hdr = `<header class="day-header">
+    <div class="day-eyebrow">${t('day')} ${parseInt(day.num, 10) + 1} · ${loc(day, 'date')}</div>
+    <h2>${loc(day, 'title')}</h2>
+    <p class="day-theme">${loc(day, 'theme')}</p>
+    <div class="day-links">
+      <a href="${driveLink(day.videoId)}" ${ext} class="btn btn-primary">${t('fullVideo')}</a>
+      <a href="${driveLink(day.audioId)}" ${ext} class="btn">${t('audioRec')}</a>
+    </div>
+    <div class="cc-hint">💬 ${t('cc')}</div>
+  </header>`;
+
+  if (!day.isMultiTrack) return hdr + `<div class="sessions-list">${renderSessions(day.sessions, day)}</div>`;
+
+  const cur = activeTrack[day.id] || day.tracks[0].id;
+  const tabsHtml = day.tracks.map(tr =>
+    `<button class="track-tab ${tr.id === cur ? 'active' : ''}" onclick="switchTrack('${day.id}','${tr.id}')" id="tt-${day.id}-${tr.id}">${loc(tr, 'name')}</button>`
+  ).join('');
+  const panels = day.tracks.map(tr => `<div class="track-panel ${tr.id === cur ? 'active' : ''}" id="tp-${day.id}-${tr.id}">
+      <div class="track-info-bar">
+        <span>👥 ${loc(tr, 'audience')}</span>
+        <span>📍 ${loc(tr, 'location')}</span>
+        <span>🧑‍🤝‍🧑 ${loc(tr, 'count')}</span>
+      </div>
+      <div class="sessions-list">${renderSessions(tr.sessions, day)}</div>
+    </div>`).join('');
+  return `${hdr}<div class="track-tabs">${tabsHtml}</div>${panels}`;
+}
+
+function renderPdfs() {
+  const links = DATA.pdfs.map(p => `
+    <a href="${driveLink(p.id)}" ${ext} class="pdf-link">
+      <span class="pdf-icon">${p.icon}</span>
+      <div class="pdf-info"><strong>${loc(p, 'name')}</strong><span>${loc(p, 'subtitle')}</span></div>
+    </a>`).join('');
+  return `<div class="pdfs-section"><div class="pdfs-title">${t('docs')}</div><div class="pdfs-grid">${links}</div></div>`;
+}
+
+function shortDate(day) {
+  const n = (day.dateEn || '').match(/(\d+) /);
+  if (!n) return '';
+  return LANG === 'en' ? `${n[1]} Oct` : `${n[1]}. 10.`;
+}
+
+function renderApp() {
+  const main = $('main'), tabs = $('dayTabs');
+  const expanded = [...document.querySelectorAll('.session-card.expanded')].map(e => e.id);
+  const openTr = [...document.querySelectorAll('.transcript-section.open')].map(e => e.id);
+  activeDay = activeDay || DATA.days[0].id;
+
+  tabs.innerHTML = DATA.days.map(day =>
+    `<button class="day-tab ${day.id === activeDay ? 'active' : ''}" id="tab-${day.id}" onclick="switchDay('${day.id}')"><span class="day-num">${shortDate(day)}</span>${loc(day, 'dayLabel')}</button>`
+  ).join('');
+  main.innerHTML = DATA.days.map(day =>
+    `<div class="day-panel ${day.id === activeDay ? 'active' : ''}" id="day-${day.id}">${renderDay(day)}</div>`
+  ).join('') + renderPdfs();
+
+  expanded.forEach(id => $(id)?.classList.add('expanded'));
+  openTr.forEach(id => $(id)?.classList.add('open'));
+  tabs.hidden = false;
+  $('lockBtn').hidden = false;
+}
+
+/* ---------- unlock / lock ---------- */
+function showGate(msg) {
+  DATA = null;
+  $('dayTabs').hidden = true;
+  $('lockBtn').hidden = true;
+  $('main').innerHTML = '';
+  $('main').appendChild(gateEl);
+  paintChrome();
+  $('gErr').hidden = !msg;
+  if (msg) $('gErr').textContent = msg;
+  $('gBtn').disabled = false;
+}
+
+const gateEl = $('gate');
+
+gateEl.querySelector('form').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  if (!window.crypto?.subtle) { showGate(t('gNoCrypto')); return; }
+  const pw = $('pw').value;
+  $('gBtn').disabled = true;
+  $('gBtn').textContent = t('gBusy');
+  $('gErr').hidden = true;
+  try {
+    const key = await deriveKey(pw);
+    DATA = await openWith(key);
+    if ($('remember').checked) {
+      const raw = new Uint8Array(await crypto.subtle.exportKey('raw', key));
+      store(KEY_STORE, b64e(raw));
+    }
+    $('pw').value = '';
+    renderApp();
+  } catch (e) {
+    showGate(t('gWrong'));
+    $('pw').select();
+  }
+});
+
+$('lockBtn').addEventListener('click', () => { store(KEY_STORE, null); activeDay = null; showGate(); });
+
+document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => {
+  LANG = b.dataset.lang;
+  store('hwp-lang', LANG);
+  paintChrome();
+  if (DATA) renderApp();
+  else if (!$('gErr').hidden) $('gErr').textContent = t('gWrong');
+}));
+
+/* ---------- interactions (called from markup) ---------- */
+window.switchDay = id => {
+  activeDay = id;
+  document.querySelectorAll('.day-tab').forEach(x => x.classList.toggle('active', x.id === 'tab-' + id));
+  document.querySelectorAll('.day-panel').forEach(x => x.classList.toggle('active', x.id === 'day-' + id));
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+window.switchTrack = (dayId, trackId) => {
+  const day = DATA.days.find(d => d.id === dayId);
+  if (!day) return;
+  activeTrack[dayId] = trackId;
+  day.tracks.forEach(tr => {
+    $(`tt-${dayId}-${tr.id}`)?.classList.toggle('active', tr.id === trackId);
+    $(`tp-${dayId}-${tr.id}`)?.classList.toggle('active', tr.id === trackId);
+  });
+};
+window.toggleSession = id => $('sess-' + id)?.classList.toggle('expanded');
+window.toggleTranscript = id => $('tr-' + id)?.classList.toggle('open');
+window.setLang = (sessId, lang) => {
+  $('text-hr-' + sessId).hidden = lang !== 'hr';
+  $('text-en-' + sessId).hidden = lang !== 'en';
+  $('btn-hr-' + sessId)?.classList.toggle('active', lang === 'hr');
+  $('btn-en-' + sessId)?.classList.toggle('active', lang === 'en');
+};
+window.toggleTheme = () => {
+  const root = document.documentElement, btn = $('themeBtn');
+  if (root.dataset.theme === 'dark') { delete root.dataset.theme; btn.textContent = '🌙'; }
+  else { root.dataset.theme = 'dark'; btn.textContent = '☀️'; }
+};
+
+/* ---------- boot ---------- */
+paintChrome();
+(async () => {
+  const saved = store(KEY_STORE);
+  if (!saved || !window.crypto?.subtle) return;
+  try {
+    const key = await crypto.subtle.importKey('raw', b64d(saved), { name: 'AES-GCM' }, true, ['decrypt']);
+    DATA = await openWith(key);
+    renderApp();
+  } catch (e) {
+    store(KEY_STORE, null);
+  }
+})();
+}
+</script>

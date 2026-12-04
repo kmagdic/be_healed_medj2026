@@ -1,54 +1,58 @@
+<meta charset="utf-8">
 <title>HWP Međugorje 2026</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root {
-  --blue: #1E4B8C;
-  --blue-dark: #163872;
-  --blue-light: #2D5FAD;
-  --gold: #C4973B;
-  --gold-light: #D4A94B;
-  --cream: #FAF7F0;
-  --cream2: #F3EDE1;
-  --text: #2A2016;
-  --text-muted: #6B5E4A;
-  --border: #E2D8C6;
+  --accent: #5B7562;
+  --accent-dark: #4A6251;
+  --accent-bg: #5B7562;
+  --accent-bg-dark: #4A6251;
+  --warm: #B39A6B;
+  --warm-light: #E3D3AE;
+  --cream: #F5F4EE;
+  --cream2: #EBECE3;
+  --text: #2B302B;
+  --text-muted: #6B7268;
+  --border: #DADCD0;
   --white: #FFFFFF;
-  --shadow: 0 2px 12px rgba(30,75,140,0.10);
+  --shadow: 0 2px 10px rgba(40,60,45,0.07);
   --radius: 12px;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --blue: #4A7FCC;
-    --blue-dark: #3A6DBB;
-    --blue-light: #6A9FE0;
-    --gold: #D4A94B;
-    --gold-light: #E4B95B;
-    --cream: #1A1510;
-    --cream2: #22190F;
-    --text: #EDE8E0;
-    --text-muted: #A09080;
-    --border: #3A3020;
-    --white: #2A2016;
-    --shadow: 0 2px 12px rgba(0,0,0,0.3);
+    --accent: #9DB8A2;
+    --accent-dark: #86A38C;
+    --accent-bg: #3E5745;
+    --accent-bg-dark: #33493A;
+    --warm: #C7AD7E;
+    --warm-light: #DCC79C;
+    --cream: #161916;
+    --cream2: #1E221E;
+    --text: #E4E7E1;
+    --text-muted: #9AA095;
+    --border: #2F352F;
+    --white: #1F2420;
+    --shadow: 0 2px 10px rgba(0,0,0,0.3);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --blue: #4A7FCC;
-  --blue-dark: #3A6DBB;
-  --blue-light: #6A9FE0;
-  --gold: #D4A94B;
-  --gold-light: #E4B95B;
-  --cream: #1A1510;
-  --cream2: #22190F;
-  --text: #EDE8E0;
-  --text-muted: #A09080;
-  --border: #3A3020;
-  --white: #2A2016;
-  --shadow: 0 2px 12px rgba(0,0,0,0.3);
+  --accent: #9DB8A2;
+  --accent-dark: #86A38C;
+  --accent-bg: #3E5745;
+  --accent-bg-dark: #33493A;
+  --warm: #C7AD7E;
+  --warm-light: #DCC79C;
+  --cream: #161916;
+  --cream2: #1E221E;
+  --text: #E4E7E1;
+  --text-muted: #9AA095;
+  --border: #2F352F;
+  --white: #1F2420;
+  --shadow: 0 2px 10px rgba(0,0,0,0.3);
   color-scheme: dark;
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -65,7 +69,7 @@ body {
 
 /* Header */
 .site-header {
-  background: var(--blue);
+  background: var(--accent-bg);
   color: #fff;
   padding: 20px max(24px, env(safe-area-inset-right,0px)) 20px max(24px, env(safe-area-inset-left,0px));
   display: flex;
@@ -81,7 +85,7 @@ body {
   position: fixed;
   inset: 0 0 auto;
   height: env(safe-area-inset-top, 0px);
-  background: var(--blue);
+  background: var(--accent-bg);
   z-index: 101;
 }
 .header-icon { font-size: 32px; flex-shrink: 0; }
@@ -115,7 +119,8 @@ body {
 
 /* Day tabs */
 .day-tabs {
-  background: var(--blue-dark);
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
   display: flex;
   overflow-x: auto;
   scrollbar-width: none;
@@ -128,7 +133,7 @@ body {
 .day-tab {
   flex-shrink: 0;
   padding: 12px 20px;
-  color: rgba(255,255,255,0.65);
+  color: var(--text-muted);
   cursor: pointer;
   font-size: 13px;
   font-weight: 500;
@@ -137,10 +142,10 @@ body {
   white-space: nowrap;
   letter-spacing: 0.03em;
 }
-.day-tab:hover { color: rgba(255,255,255,0.9); }
+.day-tab:hover { color: var(--text); }
 .day-tab.active {
-  color: var(--gold-light);
-  border-bottom-color: var(--gold);
+  color: var(--accent);
+  border-bottom-color: var(--accent);
 }
 .day-tab .day-num {
   display: block;
@@ -159,24 +164,13 @@ body {
 
 /* Day header */
 .day-header {
-  background: linear-gradient(135deg, var(--blue) 0%, var(--blue-dark) 100%);
+  background: var(--accent-bg);
   color: #fff;
   border-radius: var(--radius);
   padding: 24px 28px;
   margin-bottom: 20px;
   position: relative;
   overflow: hidden;
-}
-.day-header::after {
-  content: "";
-  position: absolute;
-  right: -20px;
-  top: -20px;
-  width: 120px;
-  height: 120px;
-  background: var(--gold);
-  opacity: 0.08;
-  border-radius: 50%;
 }
 .day-header-top {
   display: flex;
@@ -185,8 +179,8 @@ body {
   margin-bottom: 8px;
 }
 .day-num-badge {
-  background: var(--gold);
-  color: #fff;
+  background: var(--warm-light);
+  color: #3A3320;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -263,8 +257,8 @@ body {
   font-weight: 500;
   transition: all 0.2s;
 }
-.track-tab:hover { border-color: var(--blue); color: var(--blue); }
-.track-tab.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+.track-tab:hover { border-color: var(--accent); color: var(--accent); }
+.track-tab.active { background: var(--accent-bg); color: #fff; border-color: var(--accent); }
 .track-panel { display: none; }
 .track-panel.active { display: block; }
 
@@ -279,7 +273,7 @@ body {
   transition: box-shadow 0.2s, border-color 0.2s;
 }
 .session-card:hover { box-shadow: var(--shadow); }
-.session-card.expanded { border-color: var(--blue); }
+.session-card.expanded { border-color: var(--accent); }
 
 .session-header {
   display: flex;
@@ -319,7 +313,7 @@ body {
 }
 .session-speakers-preview {
   font-size: 11px;
-  color: var(--blue);
+  color: var(--accent);
   margin-top: 2px;
   font-weight: 500;
 }
@@ -363,7 +357,7 @@ body {
   padding: 4px 12px;
   font-size: 12px;
   font-weight: 500;
-  color: var(--blue);
+  color: var(--accent);
   border: 1px solid var(--border);
 }
 
@@ -413,7 +407,7 @@ body {
   font-family: 'Inter', sans-serif;
 }
 .lang-btn.active {
-  background: var(--blue);
+  background: var(--accent-bg);
   color: #fff;
 }
 .transcript-body {
@@ -452,14 +446,14 @@ body {
   cursor: pointer;
 }
 .media-btn-video {
-  background: var(--blue);
+  background: var(--accent-bg);
   color: #fff;
 }
-.media-btn-video:hover { background: var(--blue-dark); }
+.media-btn-video:hover { background: var(--accent-bg-dark); }
 .media-btn-audio {
   background: var(--cream2);
-  color: var(--blue);
-  border: 1.5px solid var(--blue);
+  color: var(--accent);
+  border: 1px solid var(--border);
 }
 .media-btn-audio:hover { background: var(--border); }
 .media-btn-timestamp {
@@ -481,7 +475,7 @@ body {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 20px;
   font-weight: 700;
-  color: var(--blue);
+  color: var(--accent);
   margin-bottom: 14px;
   display: flex;
   align-items: center;
@@ -504,16 +498,16 @@ body {
   color: var(--text);
   transition: all 0.2s;
 }
-.pdf-link:hover { border-color: var(--blue); box-shadow: var(--shadow); }
+.pdf-link:hover { border-color: var(--accent); box-shadow: var(--shadow); }
 .pdf-icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
 .pdf-info strong { display: block; font-size: 13px; font-weight: 600; line-height: 1.3; }
 .pdf-info span { font-size: 11px; color: var(--text-muted); }
 
 /* Type color accents */
 .session-card[data-type="worship"] .session-icon,
-.session-card[data-type="blessing"] .session-icon { color: var(--gold); }
-.session-card[data-type="talk"] .session-icon { color: var(--blue); }
-.session-card[data-type="prayer"] .session-icon { color: #7B4B9E; }
+.session-card[data-type="blessing"] .session-icon { color: var(--warm); }
+.session-card[data-type="talk"] .session-icon { color: var(--accent); }
+.session-card[data-type="prayer"] .session-icon { color: var(--text-muted); }
 
 /* Type tag */
 .type-tag {
@@ -544,8 +538,9 @@ body {
 
 /* Divider */
 .track-info-bar {
-  background: var(--blue);
-  color: #fff;
+  background: var(--cream2);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
   border-radius: 8px;
   padding: 10px 16px;
   margin-bottom: 14px;
@@ -556,102 +551,205 @@ body {
   flex-wrap: wrap;
 }
 .track-info-bar span { display: flex; align-items: center; gap: 5px; }
+/* Password gate, language switch */
+.gate { min-height: calc(100svh - 90px); display: grid; place-items: center; padding: 32px 0 48px; }
+.gate-card { width: min(400px, 100%); background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 30px 26px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
+.gate-cross { font-size: 30px; color: var(--warm); line-height: 1; }
+.gate-card h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 32px; line-height: 1.1; color: var(--accent); }
+.gate-card p { color: var(--text-muted); font-size: 14px; }
+.gate-card label { font-size: 13px; font-weight: 600; color: var(--text); }
+.gate-card input[type=password] { font: 16px 'Inter', system-ui, sans-serif; padding: 11px 14px; border: 1.5px solid var(--border); border-radius: 9px; background: var(--cream); color: var(--text); width: 100%; }
+.gate-card input[type=password]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.gate-card .remember { display: flex; gap: 8px; align-items: center; font-weight: 400; color: var(--text-muted); cursor: pointer; }
+.gate-card .remember input { width: 16px; height: 16px; accent-color: var(--accent); }
+.gate-btn { background: var(--accent-bg); color: #fff; border: 0; border-radius: 9px; padding: 12px; font: 600 15px 'Inter', system-ui, sans-serif; cursor: pointer; min-height: 44px; }
+.gate-btn:hover { background: var(--accent-bg-dark); }
+.gate-btn:disabled { opacity: .7; cursor: wait; }
+.gate-err { color: #C0392B; font-size: 13px !important; font-weight: 500; }
+.lang-switch { display: flex; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; padding: 2px; }
+.lang-switch button { background: transparent; border: 0; color: #fff; opacity: .75; font: 600 12px 'Inter', system-ui, sans-serif; padding: 4px 9px; border-radius: 6px; cursor: pointer; }
+.lang-switch button.on { background: #fff; color: var(--accent-bg); opacity: 1; }
+.cc-hint { font-size: 12px; opacity: .75; margin-top: 10px; }
+.day-tab { background: none; border: 0; border-bottom: 3px solid transparent; font-family: inherit; text-align: left; }
+@media (max-width: 480px) {
+  .header-icon { display: none; }
+  .site-header { gap: 10px; padding-left: 16px; padding-right: 16px; }
+  .header-actions { gap: 6px; }
+  .theme-btn { padding: 6px 9px; }
+}
 </style>
 
 <div class="site-header">
   <div class="header-icon">✝</div>
   <div class="header-text">
     <h1>Healing the Whole Person — Međugorje 2026</h1>
-    <p>6.&nbsp;–&nbsp;10. listopada 2026. &nbsp;·&nbsp; Majčino selo, Međugorje</p>
+    <p id="hdrSub"></p>
   </div>
   <div class="header-actions">
-    <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙</button>
+    <div class="lang-switch" role="group" aria-label="Jezik / Language">
+      <button type="button" data-lang="hr">HR</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    <button class="theme-btn" onclick="toggleTheme()" id="themeBtn" aria-label="Theme">🌙</button>
+    <button class="theme-btn" id="lockBtn" hidden>🔒</button>
   </div>
 </div>
 
-<nav class="day-tabs" id="dayTabs"></nav>
+<nav class="day-tabs" id="dayTabs" hidden></nav>
 
-<div class="main" id="main"></div>
+<div class="main" id="main">
+  <div class="gate" id="gate">
+    <form class="gate-card" id="gateForm" autocomplete="on">
+      <div class="gate-cross">✝</div>
+      <h2 id="gTitle"></h2>
+      <p id="gSub"></p>
+      <label for="pw" id="gLabel"></label>
+      <input id="pw" name="password" type="password" autocomplete="current-password" required>
+      <label class="remember"><input type="checkbox" id="remember" checked> <span id="gRemember"></span></label>
+      <button type="submit" class="gate-btn" id="gBtn"></button>
+      <p class="gate-err" id="gErr" hidden></p>
+    </form>
+  </div>
+</div>
 
 <script>
-const APP_DATA = [{"id": "tue", "date": "Utorak, 6. listopada 2026.", "dayLabel": "Utorak", "num": "00", "title": "Dan opremanja", "titleEn": "Day of Equipping", "theme": "Osposobljavanje za djelovanje u karizmama Duha Svetoga i integrirana formacija", "videoId": "1d-tI2qyrSXzpu0v2wTClHLPYv1NXd9WI", "audioId": "1LwboxepvxBagrf7d8VsJxFZaqoH4ZN5f", "isMultiTrack": true, "tracks": [{"id": "laity", "name": "Staza A — Laici", "audience": "Vjernici laici, voditelji zajednica, volonteri", "location": "Sportska dvorana, Majčino selo", "count": "~425 laika", "sessions": [{"id": "tue-l1", "time": "08:30", "endTime": "08:45", "type": "registration", "icon": "📋", "title": "Prijava i preuzimanje FM prijemnika", "titleEn": "Registration & FM receiver pickup", "desc": "Ulazak u dvoranu, registracija i preuzimanje prijemnika za simultani prijevod.", "videoStart": 0, "videoStartFmt": "0:00:00", "transcriptHr": "U redu. U redu. Jesu li ovo zvučnici? Bok. Danielle Noonan. Ja sam voditeljica slavljenja u centru za iscjeljenje Ivan Pavao II. i radost mi je i čast biti s vama danas i dok zajedno prolazimo kroz ovaj tjedan. Iz Houstona sam u Teksasu u Sjedinjenim Državama. Uh, ali uz to rečeno, stvarno se osjećam kao kod kuće. Stvarno se osjećam kao kod kuće. Dakle, hvala vam što ste nas tako velikodušno primili. Kakva je to radost . I jedna od stvari koja je tako bliska i draga mom srcu je, uh, duh…", "transcriptEn": "Danielle Nunan. I am a worship leader Danielle Nunan. I am a worship leader with the John Paul II healing center with the John Paul II healing center and it is a joy and honor to be with you and it is a joy and honor to be with you today and as we walk through this week together. together. I am from Houston, Texas in the United States. States. Uh, but with that said, it sure does feel like I'm home. It sure does feel like I'm home. So, thank you for welcoming us so generously. What a joy it is.…"}, {"id": "tue-l2", "time": "08:45", "endTime": "09:00", "type": "worship", "icon": "🎵", "title": "Glazbeno slavljenje i zaziv Duha Svetoga", "titleEn": "Worship & Invocation", "speakers": ["Danielle Noonan"], "desc": "Danielle Noonan predvodi pjesme slavljenja ('Bless the Lord, Oh My Soul') i zaziv Duha Svetoga.", "videoStart": 900, "videoStartFmt": "0:15:00", "transcriptHr": "Tu je ništa vrijednije što bi ikada moglo doći blizu. Ništa se ne može usporediti. Ti si naš živi dom. Tvoju prisutnost sam okusio i vidio. od najslađeg gdje moje srce postaje slobodno i moj sram je pretjeran dobrodošao si ovdje, slavu, Bog je ono za čime naša srca žude. da nas pobijedi tvoja prisutnost, Gospodine. , Duše Sveti, dobrodošao si. Dođi, preplavi ovo mjesto i ispuni tvoja prisutnost. Tvoja prisutnost, Gospodine. Oh, tvoja prisutnost. Oh, tvoja prisutnost. Postanimo , postanimo…", "transcriptEn": "There's nothing worth more There's nothing worth more that could ever come close. close. Nothing can compare. Nothing can compare. You're our living home. I have tasted and seen. I have tasted and seen. of the sweetest of the sweetest where my heart becomes free you are welcome comfort glory, glory, God is what our hearts long God is what our hearts long for. to be overcome for. to be overcome by your presence presence. Holy Holy Spirit, you are welcome. glory presence. Oh. Oh, your presence.…"}, {"id": "tue-l3", "time": "09:00", "endTime": "10:15", "type": "talk", "icon": "📖", "title": "Teološki temelji karizmi — Efežanima 4, Djela 2 i KKC 1294", "titleEn": "Theological foundations of charisms", "speakers": ["Bart Schuchts"], "desc": "Efežanima 4 (darovi za izgradnju Crkve), Djela 2 (znakovi prve Crkve), KKC 1294 (punina Duha u potvrdi). Marijina prijemčivost u Navještenju kao temeljni stav predanja.", "videoStart": 1800, "videoStartFmt": "0:30:00", "transcriptHr": "i želi vas preobraziti. Ali to ima neke veze s našom prijemčivošću, vjerujem da je Duh Sveti s nama. Bog kaže: \"Ja sam s vama uvijek.\" I uvijek znači upravo sada i kada idete kući. Bog kaže: \"Ja sam s vama uvijek.\" Pa ipak, sv. Bon Adventure je rekao ovo: \"Duh Sveti dolazi.\" Recite sa mnom: \"Duh Sveti dolazi.\" Duh Sveti dolazi gdje je pozvan. Dopustite mi da vam svima postavim jedno pitanje. Jeste li ikada bili pozvani u nečiju kuću na večeru? Podignite ruku. Bili ste pozvani u nečiju kuću na…", "transcriptEn": "I'm going to boldly say that today and I'm going to boldly say that today and this week that the Holy Spirit wants to touch you and he wants to transform you. touch you and he wants to transform you. But it has something to do with our receptivity that I believe the Holy Spirit is with us. God says, \"I'm with you always.\" And always means right now and when you go home. God says, \"I'm with you always.\" And yet St. Bon Adventure said this, \"The Holy Spirit comes.\" Holy Spirit comes where he is…"}, {"id": "tue-l4", "time": "10:15", "endTime": "10:45", "type": "exercise", "icon": "🤝", "title": "Vježba: Slušanje Božjeg glasa u parovima", "titleEn": "Exercise: Listening to God in pairs", "desc": "Sudionici u parovima polažu ruke i u tišini osluškuju što Gospodin želi reći za osobu pokraj njih, zatim dijele ohrabrujuće poruke i biblijske slike.", "videoStart": 6300, "videoStartFmt": "1:45:00", "transcriptHr": "Počet ćemo s molitvom i počet ću ovdje za samo minutu. Zapravo, znate kako natjerati skupinu katolika da dođu i budu tihi? Znate kako se to radi? Gledajte. U ime Oca i Sina i Duha Svetoga. Amen. Pomolimo se. Dragi nebeski Oče, puno ti hvala na ovoj prilici. Tako si dobar, tako divan. Tako si prisutan s nama. Hvala ti, Isuse, na tvom životu. Hvala ti, Isuse, na tvojoj misiji. Zahvaljujemo ti na tvojoj smrti, što si platio dug za nas, pobijedio grijeh, zlo u grobu, što si nam otvorio put da…", "transcriptEn": "We're going to start with prayer and I'm going to start here in just a minute. going to start here in just a minute. Actually, you know how you get a group of Catholics to come and be quiet? You know how you do it? Watch. In the name of the Father and the Son and the Holy Spirit. Amen. Let's pray. Dear heavenly father, I thank you so Dear heavenly father, I thank you so much for this opportunity. You are so good, so wonderful. You're so present with us. with us. Thank you, Jesus, for your life.…"}, {"id": "tue-l5", "time": "10:45", "endTime": "11:00", "type": "break", "icon": "☕", "title": "Kratka stanka", "titleEn": "Short break", "desc": "Istezanje i priprema za drugi dio.", "videoStart": 8100, "videoStartFmt": "2:15:00", "transcriptHr": "on nešto otkrije, ne mojoj supruzi i meni, i mi im kažemo, Bog vam ovo govori. Ne, ne, ne. Duh Sveti im govori, a zatim potvrđuje kroz nas. Često ih prvo zamolimo da podijele i događaju se najnevjerojatnije stvari. Sastajemo se jednom mjesečno i stvari koje vam mogu ispričati, priču za pričom i svaki put kad odemo i kažemo, pitam se što će Bog ovo učiniti i u 38 godina služenja trebalo mi je 38 godina da se maknem s puta i to je tako jednostavno, dijete to može učiniti, a Isus kaže, drugo…", "transcriptEn": ""}, {"id": "tue-l6", "time": "11:00", "endTime": "12:15", "type": "prayer", "icon": "🙏", "title": "Nauk i praksa — Molitva za tjelesno ozdravljenje", "titleEn": "Teaching & practice: Prayer for physical healing", "speakers": ["Bart Schuchts"], "desc": "Teološki nauk o karizmi ozdravljanja. Praktična metodologija: identifikacija boli, kratka molitva u Ime Isusovo, ponovna provjera. Praktično vježbanje u dvorani s brojnim svjedočanstvima ozdravljenja.", "videoStart": 9000, "videoStartFmt": "2:30:00", "transcriptHr": "tko će prvi primiti. Oboje ćete dobiti priliku. Samo naprijed. A ako govorite različitim jezicima, bit će zabavno. Zamolite Isusa da prevede. U redu. Dakle, oni koji prvi primaju, neka dignu ruku za mene. Vi koji prvi primate, dignite ruku. Pobrinite se da netko u vašoj grupi diže vašu ruku. Malo kasnimo . U redu. Sada, osoba koja prva prima, vaš je posao primiti. Nemojte im pomagati. Ne morate moliti za njih. Možete samo primiti. Drugu osobu, nazvat ću vas voditeljem. i molit ćemo za drugu…", "transcriptEn": ""}, {"id": "tue-l7", "time": "12:15", "endTime": "12:30", "type": "closing", "icon": "✝️", "title": "Završna molitva i najava srijede", "titleEn": "Closing prayer & announcement", "desc": "Zahvalna molitva, upute za čuvanje FM prijemnika i najava početka glavnog programa u srijedu.", "videoStart": 13500, "videoStartFmt": "3:45:00", "transcriptHr": "Danielle, možeš li moliti s njom? I neki od tima, molim vas, idite moliti s njima. Imamo ruke ovdje. Ruke ovdje. Svatko tko ne traži molitvu, molim vas, molite za nekoga. Ne vjerujte laži da nemate karizmu. Karizma je Duh Sveti. On je dar. Imamo još nekoliko ruku tamo. Imamo ruke ovdje. U redu, ako nitko ne dođe, samo molite jedni za druge. U redu, molite jedni za druge. Molite jedni za druge. I zapamtite, kada svima kažem da se zamijene, u redu? Jer možda to neću reći. U redu, ima li svatko…", "transcriptEn": ""}]}, {"id": "clergy", "name": "Staza B — Svećenici i redovnice", "audience": "Biskupi, svećenici, redovnici i redovnice", "location": "Dvorana fra Slavka, Majčino selo", "count": "~60 svećenika, ~30 redovnika/redovnica", "sessions": [{"id": "tue-c1", "time": "08:30", "endTime": "09:00", "type": "registration", "icon": "📋", "title": "Prijava, dobrodošlica i kava", "titleEn": "Registration & welcome coffee", "videoStart": 0, "videoStartFmt": "0:00:00", "transcriptHr": "U redu. U redu. Jesu li ovo zvučnici? Bok. Danielle Noonan. Ja sam voditeljica slavljenja u centru za iscjeljenje Ivan Pavao II. i radost mi je i čast biti s vama danas i dok zajedno prolazimo kroz ovaj tjedan. Iz Houstona sam u Teksasu u Sjedinjenim Državama. Uh, ali uz to rečeno, stvarno se osjećam kao kod kuće. Stvarno se osjećam kao kod kuće. Dakle, hvala vam što ste nas tako velikodušno primili. Kakva je to radost . I jedna od stvari koja je tako bliska i draga mom srcu je, uh, duh…", "transcriptEn": "Danielle Nunan. I am a worship leader Danielle Nunan. I am a worship leader with the John Paul II healing center with the John Paul II healing center and it is a joy and honor to be with you and it is a joy and honor to be with you today and as we walk through this week together. together. I am from Houston, Texas in the United States. States. Uh, but with that said, it sure does feel like I'm home. It sure does feel like I'm home. So, thank you for welcoming us so generously. What a joy it is.…"}, {"id": "tue-c2", "time": "09:00", "endTime": "12:30", "type": "talk", "icon": "💍", "title": "Duhovna obnova 'Zaručnik i zaručnica' (The Bride and the Bridegroom)", "titleEn": "'The Bride and the Bridegroom' retreat", "speakers": ["s. Miriam James Heidland SOLT", "vlč. John Burns"], "desc": "Teološko razmatranje svećeničkog i redovničkog identiteta u svjetlu Kristove zaručničke ljubavi prema Crkvi. Suočavanje s ranama posvećenih osoba: usamljenost, burnout, nerazumijevanje.", "videoStart": 1800, "videoStartFmt": "0:30:00", "transcriptHr": "i želi vas preobraziti. Ali to ima neke veze s našom prijemčivošću, vjerujem da je Duh Sveti s nama. Bog kaže: \"Ja sam s vama uvijek.\" I uvijek znači upravo sada i kada idete kući. Bog kaže: \"Ja sam s vama uvijek.\" Pa ipak, sv. Bon Adventure je rekao ovo: \"Duh Sveti dolazi.\" Recite sa mnom: \"Duh Sveti dolazi.\" Duh Sveti dolazi gdje je pozvan. Dopustite mi da vam svima postavim jedno pitanje. Jeste li ikada bili pozvani u nečiju kuću na večeru? Podignite ruku. Bili ste pozvani u nečiju kuću na…", "transcriptEn": "I'm going to boldly say that today and I'm going to boldly say that today and this week that the Holy Spirit wants to touch you and he wants to transform you. touch you and he wants to transform you. But it has something to do with our receptivity that I believe the Holy Spirit is with us. God says, \"I'm with you always.\" And always means right now and when you go home. God says, \"I'm with you always.\" And yet St. Bon Adventure said this, \"The Holy Spirit comes.\" Holy Spirit comes where he is…"}, {"id": "tue-c3", "time": "12:30", "endTime": "13:30", "type": "meal", "icon": "🍽️", "title": "Zajednički ručak i bratsko/sestrinsko zajedništvo", "titleEn": "Communal lunch & fellowship", "videoStart": 14400, "videoStartFmt": "4:00:00", "transcriptHr": "", "transcriptEn": ""}, {"id": "tue-c4", "time": "13:30", "endTime": "14:30", "type": "prayer", "icon": "🙏", "title": "Molitveno praćenje, polaganje ruku i završni blagoslov", "titleEn": "Intercessory prayer & blessing", "desc": "Međusobna molitva s polaganjem ruku, obnova svećeničkih i redovničkih zavjeta te završni blagoslov.", "videoStart": 18000, "videoStartFmt": "5:00:00", "transcriptHr": "", "transcriptEn": ""}]}, {"id": "therapists", "name": "Staza C — Katolički terapeuti", "audience": "Psiholozi, psihoterapeuti, psihijatri i savjetnici", "location": "Zajednica Cenacolo", "count": "~70 stručnjaka", "sessions": [{"id": "tue-t1", "time": "08:30", "endTime": "09:00", "type": "registration", "icon": "📋", "title": "Registracija sudionika", "titleEn": "Registration", "videoStart": 0, "videoStartFmt": "0:00:00", "transcriptHr": "U redu. U redu. Jesu li ovo zvučnici? Bok. Danielle Noonan. Ja sam voditeljica slavljenja u centru za iscjeljenje Ivan Pavao II. i radost mi je i čast biti s vama danas i dok zajedno prolazimo kroz ovaj tjedan. Iz Houstona sam u Teksasu u Sjedinjenim Državama. Uh, ali uz to rečeno, stvarno se osjećam kao kod kuće. Stvarno se osjećam kao kod kuće. Dakle, hvala vam što ste nas tako velikodušno primili. Kakva je to radost . I jedna od stvari koja je tako bliska i draga mom srcu je, uh, duh…", "transcriptEn": "Danielle Nunan. I am a worship leader Danielle Nunan. I am a worship leader with the John Paul II healing center with the John Paul II healing center and it is a joy and honor to be with you and it is a joy and honor to be with you today and as we walk through this week together. together. I am from Houston, Texas in the United States. States. Uh, but with that said, it sure does feel like I'm home. It sure does feel like I'm home. So, thank you for welcoming us so generously. What a joy it is.…"}, {"id": "tue-t2", "time": "09:00", "endTime": "11:30", "type": "talk", "icon": "🧠", "title": "Integracija kršćanske antropologije i psihoterapijske prakse", "titleEn": "Integrating Christian anthropology & psychotherapy", "speakers": ["dr. Bob Schuchts", "Christopher Lafitte"], "desc": "Povezivanje kliničkih psihoterapijskih alata s katoličkom antropologijom i sakramentima. Analiza sedam identitetskih rana i prepoznavanje obrambenih mehanizama kod klijenata.", "videoStart": 1800, "videoStartFmt": "0:30:00", "transcriptHr": "i želi vas preobraziti. Ali to ima neke veze s našom prijemčivošću, vjerujem da je Duh Sveti s nama. Bog kaže: \"Ja sam s vama uvijek.\" I uvijek znači upravo sada i kada idete kući. Bog kaže: \"Ja sam s vama uvijek.\" Pa ipak, sv. Bon Adventure je rekao ovo: \"Duh Sveti dolazi.\" Recite sa mnom: \"Duh Sveti dolazi.\" Duh Sveti dolazi gdje je pozvan. Dopustite mi da vam svima postavim jedno pitanje. Jeste li ikada bili pozvani u nečiju kuću na večeru? Podignite ruku. Bili ste pozvani u nečiju kuću na…", "transcriptEn": "I'm going to boldly say that today and I'm going to boldly say that today and this week that the Holy Spirit wants to touch you and he wants to transform you. touch you and he wants to transform you. But it has something to do with our receptivity that I believe the Holy Spirit is with us. God says, \"I'm with you always.\" And always means right now and when you go home. God says, \"I'm with you always.\" And yet St. Bon Adventure said this, \"The Holy Spirit comes.\" Holy Spirit comes where he is…"}, {"id": "tue-t3", "time": "11:30", "endTime": "12:30", "type": "meal", "icon": "🍽️", "title": "Lagani ručak", "titleEn": "Lunch", "videoStart": 10800, "videoStartFmt": "3:00:00", "transcriptHr": "Imam pitanje za vas. Prije nego što je Isus napunio 30 godina, Koliko je čuda zabilježeno prije nego što je napunio 30 godina? Podignite ruku ako mislite da je nula. Podignite ruku ako ne znate. Nemojte dizati ruku. Šalim se. Dakle, jednom sam rekao da je skupina svećenika i jedan od svećenika rekao: \"Ne, ne, ali prije nego što je napunio 30 godina, Isus je učinio čudo.\" Oh, molim vas, recite mi, oče. Piše da je, kad je bio tinejdžer, poslušao svoje roditelje. U redu, oče. Dobro. Dakle, ali…", "transcriptEn": ""}, {"id": "tue-t4", "time": "12:30", "endTime": "14:30", "type": "exercise", "icon": "📊", "title": "Analiza kliničkih slučajeva i primjena protokola ozdravljenja", "titleEn": "Case studies & healing protocols", "speakers": ["dr. Bob Schuchts", "Christopher Lafitte"], "desc": "Prikaz stvarnih studija slučajeva, vođenje klijenata kroz molitvu odricanja i praštanja te supervizijska rasprava.", "videoStart": 14400, "videoStartFmt": "4:00:00", "transcriptHr": "", "transcriptEn": ""}]}]}, {"id": "wed", "date": "Srijeda, 7. listopada 2026.", "dayLabel": "Srijeda", "num": "01", "title": "Govor 1 — Cjelovito ozdravljenje osobe", "titleEn": "Healing the Whole Person", "theme": "Svrha spasenja, Trojstveno zajedništvo i narav ranjenosti", "videoId": "12N9j0jS9D4JBslsfkQh-ijh0Op43d7CP", "audioId": "18d-9wjjR5sZIsGKtiG98O2yA2bkstLIc", "isMultiTrack": false, "sessions": [{"id": "wed-1", "time": "08:30", "endTime": "09:00", "type": "registration", "icon": "📋", "title": "Ulazak u dvoranu i preuzimanje tiskanih priručnika", "titleEn": "Entry & workbook distribution", "desc": "Zauzimanje mjesta, podjela tiskanih radnih bilježnica HWP Workbook na hrvatskom i engleskom jeziku.", "videoStart": 0, "videoStartFmt": "0:00:00", "transcriptHr": "", "transcriptEn": ""}, {"id": "wed-2", "time": "09:00", "endTime": "09:20", "type": "worship", "icon": "✝️", "title": "Svečano otvaranje — župnikova dobrodošlica i glazbeno slavljenje", "titleEn": "Solemn opening — pastor's welcome & worship", "speakers": ["fra Zvonimir Pavičić", "don Damir Stojić", "Danielle Noonan", "biskup Jerry Vincke"], "desc": "Pozdravni govor župnika fra Zvonimira Pavičića i don Damira Stojića. Uvodno slavljenje Danielle Noonan i molitva posvete obnove Gospi Kraljici Mira. Predstavljanje biskupa Jerryja Vinckea i biskupa iz Kijeva. Svećenici blagoslivljaju dvoranu.", "videoStart": 826, "videoStartFmt": "0:13:46", "transcriptHr": "na toliko mnogo načina da se svi vi sa svih ovih mjesta okupite na ovom svetom mjestu kako biste se sljedeća četiri dana kretali kroz veliki dar koji će nam donijeti iscjeliteljski centar JP2. Želimo jednostavno sve staviti u srce naše Gospe i započeti s molitvom. U ime Oca i Sina i Duha Svetoga. Amen. Samo vas pozivamo da pozdravite Duha Svetoga da dođe u vaše srce u ovom trenutku. Samo zamolite Duha Svetoga da vas dočeka gdje god se nalazili. Uzbuđeni ili nervozni, u iščekivanju, u strahu.…", "transcriptEn": "in so many ways to have all of you from all these places gather in this sacred all these places gather in this sacred place to move for the next four days place to move for the next four days through the great gift that is going to through the great gift that is going to be brought to us by the JP2 healing center. We want to just place everything center. We want to just place everything in our lady's heart and begin with a prayer. In the name of the Father and of the Son and of the Holy Spirit.…"}, {"id": "wed-3", "time": "09:20", "endTime": "10:20", "type": "talk", "icon": "📖", "title": "Teološko izlaganje — 4 faze Teologije tijela sv. Ivana Pavla II.", "titleEn": "Theological talk — 4 phases of Theology of the Body", "speakers": ["dr. Bob Schuchts"], "desc": "Razrada šire slike spasenja: (1) Izvorno stanje nevinosti, (2) Povijesni čovjek ranjen grijehom, (3) Otkupljeni čovjek po Kristovoj muci i uskrsnuću, (4) Proslavljeni čovjek u eshatonu. Značenje grčkog pojma kata holos — čovjek stvoren za cjelovito zajedništvo s Trojstvom.", "videoStart": 2026, "videoStartFmt": "0:33:46", "transcriptHr": "ovo. On je ime iznad svih imena. Ti si ime iznad svih imena. Ti si dostojan svake hvale. Da, jesi. I moje srce će pjevati. Kako je velik naš Bog. Zapjevajmo to ponovno. Ime iznad svih imena. Ti si Da. I svi će vidjeti koliko je velik Oh, kako je velik naš Bog. Oče, zahvaljujemo ti na tvojoj nevjerojatnoj ljubavi, tvojoj nevjerojatnoj dobroti. Hvala ti, Oče, što si nas sve okupio iz cijelog svijeta zbog naše ljubavi prema tebi, ali više od toga, zbog tvoje ljubavi prema nama. Što ne voliš samo…", "transcriptEn": "How great How great is our God. is our God. Let's sing this out. Let's sing this out. He's the name above all names. You're You are worthy of all praise. Yes, you are. all praise. Yes, you are. And my heart will Sing with me. How great Father, we thank you for your amazing love, your amazing goodness. love, your amazing goodness. Thank you, Father, that you've brought us all together from all over because of our love for you, but more than that, for your love towards us. That you don't just…"}, {"id": "wed-4", "time": "10:20", "endTime": "11:00", "type": "visio_divina", "icon": "🎭", "title": "Visio Divina — Human Sculpting: Trojstvo, Pad i 7 identitetskih rana", "titleEn": "Visio Divina — Human Sculpting: Trinity, Fall & 7 identity wounds", "speakers": ["biskup Jerry Vincke", "vlč. John Burns", "Bart Schuchts"], "desc": "Živi scenski prikaz: Trojstvo utjelovljuju biskup (Otac), vlč. John Burns (Sin) i Bart Schuchts (Duh Sveti). Prikaz stvaranja čovjeka u savršenom pogledu ljubavi. Pad i nastup sedam identitetskih rana — glumci s natpisima fizički zaklanjaju čovjeku pogled na Očevu ljubav.", "videoStart": 5626, "videoStartFmt": "1:33:46", "transcriptHr": "U redu. Ovo je Kimberly Glass. Kim Glass i ona je dio našeg tima i ne daje izjavu o spolu, hm, o Duhu Svetom jer Duh Sveti nema spol, zar ne? Ali ona će biti Duh Sveti. U redu? I ono što želimo prvo pokazati je ono što je taj katekizam govorio, najdublja tajna razmjene ljubavi između oca, sina i Duha Svetoga. I ono što vas želim pozvati jest da na ovo ne gledate kao znanstvenik ili čak kao teolog. Iako ćete ovdje čuti teološke istine, ne postoji način da one to savršeno uhvate, zar ne?…", "transcriptEn": "He does work with us and he's going to be Jesus. be Jesus. Okay. This is Kimberly Glass. Kim Glass Okay. This is Kimberly Glass. Kim Glass and she is part of our team and she's and she is part of our team and she's not making a gender statement uh about not making a gender statement uh about the Holy Spirit because the Holy Spirit the Holy Spirit because the Holy Spirit doesn't have a gender, right? But she's going to be the Holy Spirit. Okay? And what we want to demonstrate at first is what…"}, {"id": "wed-5", "time": "11:00", "endTime": "11:30", "type": "exercise", "icon": "📝", "title": "Osobni rad u bilježnici — refleksija o iskustvima izolacije", "titleEn": "Personal workbook time — reflection on disconnection", "desc": "Sudionici u tišini otvaraju radne bilježnice i ispunjavaju dijagnostička pitanja o osobnim iskustvima prekida ljubavi i ranim iskustvima izolacije.", "videoStart": 8026, "videoStartFmt": "2:13:46", "transcriptHr": "Želio bih vas pozvati, ako bi vam bilo korisno, da duboko udahnete do kraja. Dakle, udahnimo zajedno. Samo udahnimo do kraja . I učinimo to ponovno ako vam je to korisno. Samo da I samo ću stati na nekoliko trenutaka i pozvati vas da primijetite što se događa u vama upravo sada. Što god to bilo. Ne morate to osuđivati ili se bojati. Samo dopustite da bude i da primijetite. Dakle, Duše Sveti, da nam pomogneš razumjeti i iskusiti što se događa u nama upravo sada. Isuse, volimo te. Otvaramo ti…", "transcriptEn": "I would like to invite you if it'd be I would like to invite you if it'd be helpful for you to take a deep breath helpful for you to take a deep breath all the way in. So, let's breathe in together. Let's just breathe all the way out. And let's just do that again if that's And I'm just going to stop for a few moments and just invite you to notice what's happening inside of you right what's happening inside of you right now. Just whatever it is. You don't have to judge it or be afraid of it.…"}, {"id": "wed-6", "time": "11:30", "endTime": "12:20", "type": "talk", "icon": "💙", "title": "Nagovor — Božja blagost: od 'popravljanja' do zajedništva ljubavi", "titleEn": "Talk — God's gentleness: from 'fixing' to love", "speakers": ["s. Miriam James Heidland SOLT"], "desc": "Bog prilazi ranjenom čovjeku s beskrajnom blagošću i ljubaznošću, ne s osudom ili nestrpljenjem. Razlika između težnje da nas Bog 'popravi' (fixing) i ulaska u živi odnos ljubavi. Pouka o opasnosti otvrdnuća srca i poziv na dopuštanje Duhu Svetome da dodirne najdublju bol.", "videoStart": 9826, "videoStartFmt": "2:43:46", "transcriptHr": "o našem biću osim Gospodina. Toliko smo informacija primili od drugih ljudi, uključujući naše roditelje, prijatelje i vršnjake, ljude koji su nas voljeli i one koji su nas povrijedili. I tako često dopuštamo tim stvarima da nam govore tko smo. Pa, sve su to sekundarni glasovi. Prvi glas, primarni glas mora biti otac. I ti i ja smo počeli sami, skriveni, nepoznati čovječanstvu, ali poznati Bogu. I tijekom godina sam otkrio da je pomaganje ljudima da dođu na to mjesto da započnu svoju molitvu i…", "transcriptEn": ""}, {"id": "wed-7", "time": "12:20", "endTime": "12:30", "type": "closing", "icon": "🕊️", "title": "Zaključna molitva i upute za popodnevni župni program", "titleEn": "Closing prayer", "desc": "Zaziv mira, najava popodnevne ispovijedi u župi sv. Jakova u 17:00 i svete mise u 18:00. Završetak prijepodnevnog programa.", "videoStart": 12826, "videoStartFmt": "3:33:46", "transcriptHr": "", "transcriptEn": ""}]}, {"id": "thu", "date": "Četvrtak, 8. listopada 2026.", "dayLabel": "Četvrtak", "num": "02", "title": "Govor 2 — Suočavanje s našom ranjenošću", "titleEn": "Facing Our Brokenness", "theme": "Struktura grijeha, 7 identitetskih rana i molitva odricanja", "videoId": "1LfbVor4srUGFPvC7s-3vXCFDfA41Z0oM", "audioId": "1BFWWHdSXO-Ni4UjWgVStUTDAUve1I2Wr", "isMultiTrack": false, "sessions": [{"id": "thu-1", "time": "08:30", "endTime": "09:00", "type": "registration", "icon": "📋", "title": "Ulazak u dvoranu i molitvena priprava", "titleEn": "Entry & prayerful preparation", "videoStart": 0, "videoStartFmt": "0:00:00", "transcriptHr": "", "transcriptEn": ""}, {"id": "thu-2", "time": "09:00", "endTime": "09:30", "type": "worship", "icon": "🎵", "title": "Slavljenje i biblijsko razmatranje — slijepi Bartimej", "titleEn": "Worship & meditation on Blind Bartimaeus", "speakers": ["Danielle Noonan"], "desc": "Pjesma slavljenja 'Holy Spirit, You Are Welcome Here'. Meditacija nad susretom Isusa i Bartimeja (Mk 10): Isusovo pitanje 'Što hoćeš da ti učinim?' kao poziv na hrabro imenovanje vlastite potrebe bez straha od ponovnog razočaranja.", "videoStart": 626, "videoStartFmt": "0:10:26", "transcriptHr": "i dobrodošli natrag. Oduševljeni smo što ste se vratili. Ponekad nikad ne znate. Znate, prvog dana biste mogli reći: \"Uh, mislim da nisam spreman za to.\" Dakle, drago nam je što ste se vratili. Ako bismo samo mogli zamoliti sve da zauzmu svoja mjesta. Otvorit ćemo molitvom. A danas je za vas duboko prekrasan dan. Bart, Bob i sestra će nas jutros na misi voditi kroz još jedno učenje koje nas vodi do drugog sloja evanđelja. Čuli smo Gospodina kako nas podsjeća da moramo tražiti i tražiti i…", "transcriptEn": "and welcome back. and welcome back. We are delighted that you came back. We are delighted that you came back. Sometimes you never know. You know, on Sometimes you never know. You know, on the first day you might say, \"Uh, I the first day you might say, \"Uh, I don't think I'm ready for that.\" So, don't think I'm ready for that.\" So, we're glad you're back. If we could just we're glad you're back. If we could just ask everybody to take their seats. We're ask everybody to take their seats. We're…"}, {"id": "thu-3", "time": "09:30", "endTime": "10:30", "type": "talk", "icon": "📖", "title": "Teološko predavanje — Model Drveta grijeha", "titleEn": "Theological talk — The Tree of Sin model", "speakers": ["dr. Bob Schuchts", "s. Miriam James Heidland SOLT"], "desc": "Korijen: grešna samodostatnost i oholost. Deblo: 7 smrtnih grijeha. Grane: 7 identitetskih rana (napuštenost, sram, strah, nemoć, odbačenost, beznađe, zbunjenost). Plodovi: destruktivna ponašanja i ovisnosti. Mehanizam unutarnjih zavjeta i osuda.", "videoStart": 2426, "videoStartFmt": "0:40:26", "transcriptHr": "A gore piše da je Isusovo iscjeljenje izraz Božje milosrdne ljubavi i suosjećanja. I želim vam predložiti da je najveće iscjeljenje koje nam je svima potrebno iscjeljenje našeg odnosa s Ocem i Bogom. Jer naša slomljenost i slomljenost u svijetu iskrivljuje našu viziju Boga. Znate, otac Ivan je govorio o Gospodinu, želim vidjeti. Pa, prije svega, želimo ga vidjeti prije nego što vidimo sebe i tko je on. I primijetite u ovom psalmu opis koji psalmist samo ponavlja, a to je ono što je Bog rekao o…", "transcriptEn": "And up top it says Jesus healing And up top it says Jesus healing is an expression of God's merciful love and compassion. and compassion. And I want to propose to you that the greatest healing that all of us need is a healing of our relationship with Because our brokenness and the brokenness in the world distorts brokenness in the world distorts our vision of God. You know, Father John was talking about Lord, I want to see. was talking about Lord, I want to see. Well, first of all, we want to…"}, {"id": "thu-4", "time": "10:30", "endTime": "11:15", "type": "visio_divina", "icon": "🎭", "title": "Visio Divina 2 — Scenski prikaz okova laži i anđela svjetla", "titleEn": "Visio Divina 2 — Chains of lies & angels of light", "desc": "Prikaz djelovanja duhovnih utvrda: glumci prikazuju kako rana zbunjenosti, straha i srama vezuje čovjeka, dok Krist i anđeli svjetla donose istinu koja lomi okove.", "videoStart": 6026, "videoStartFmt": "1:40:26", "transcriptHr": "mi se događa. Ne mogu ništa shvatiti. Ništa nema smisla i ne znam što učiniti. Zato samo primjećujem, dragi prijatelji, što smo, znate, svi mi, svi mi smo do određene mjere iskusili ove rane u cijelom svom životu. S ove strane neba, mi ih doživljavamo. Ali priznajem da će biti nekoliko njih koje jako, jako, jako dobro poznajete. I to bi moglo biti nešto što se dogodilo u vašem životu gdje vam je neprijatelj došao ispričati priče ili je možda to bio roditelj koji se nadvio nad vama s rukama na…", "transcriptEn": "I don't know what is happening to me. I can't figure anything out. I can't figure anything out. Nothing makes sense So just kind of just noticing my dear friends what we're you know all of us all of us have experienced these wounds all of us have experienced these wounds to a degree in our whole life. this side of heaven, we experience them. But I I would submit to you that there's going to be a few of them that you know very very very well. And it could be something that happened And it could…"}, {"id": "thu-5", "time": "11:15", "endTime": "11:45", "type": "exercise", "icon": "📝", "title": "Ispit savjesti — prepoznavanje dominantne rane", "titleEn": "Examination of conscience — identifying the primary wound", "desc": "Sudionici u radnoj bilježnici identificiraju svoju temeljnu ranu, laž u koju su povjerovali i unutarnje zavjete koje su donijeli.", "videoStart": 8726, "videoStartFmt": "2:25:26", "transcriptHr": "Hoćemo. Da. Samo minutu da završiš gdje jesi. Vjerojatno nisi završio s tim. Dakle, to je nešto što treba unijeti u molitvu negdje ovaj tjedan samo da nastavimo s tim. To je nešto kao kontinuirani proces, ali mi ćemo ovdje napraviti vis deina za samo minutu. U redu. Dakle, samo još jednu minutu. Samo završi što god imaš, a onda ćemo početi. U redu, ako mogu zamoliti Trinityja da dođu gore, Evana i Luciu. Ne ostale, samo Trinityja i samo njih. U redu, ti samo ostani sa strane. U redu, dopusti mi…", "transcriptEn": "We are. Yeah. Just a minute just to We are. Yeah. Just a minute just to finish where you are. You're probably finish where you are. You're probably not finished with it. So, it's something not finished with it. So, it's something to bring into prayer sometime this week just to continue with that. It's a it's something as a ongoing process, but something as a ongoing process, but we're going to do the vis deina here in"}, {"id": "thu-6", "time": "11:45", "endTime": "12:30", "type": "prayer", "icon": "🙏", "title": "Zajednička molitva odricanja i proglašavanja Božje istine", "titleEn": "Corporate Prayer of Renunciation", "speakers": ["dr. Bob Schuchts", "s. Miriam James Heidland SOLT"], "desc": "Voditelji predvode dvoranu u molitvi u autoritetu Imena Isusova: odricanje od grešne samodostatnosti, osuda, zavjeta i laži svake pojedine rane. Proglašavanje biblijske istine o novom identitetu u Kristu.", "videoStart": 10526, "videoStartFmt": "2:55:26", "transcriptHr": "Krista. U ime Isusa Krista, odričem se rane srama. Odričem se rane srama. Odričem se laži. Odričem se laži da sam loš. Da sam loš. Da sam odvratan. nepoželjan. da sam nepoželjan. A onda samo ispunite u svom srcu stvari koje govorite sebi kada ste ljuti na sebe. Nemojte to izgovoriti naglas. Samo to izgovorite u sebi , a zatim se toga odrecite. Samo se toga odrecite. Što god to bilo, odrecite se toga. U redu. I objavljujem istinu. I objavljujem istinu da si ti, Isuse, umro za moje grijehe. da da…", "transcriptEn": ""}]}, {"id": "fri", "date": "Petak, 9. listopada 2026.", "dayLabel": "Petak", "num": "03", "title": "Govor 3 — Susret s Očevom ljubavlju", "titleEn": "Encountering the Father's Love", "theme": "Očinstvo Božje, obnova identiteta, teologija i praksa opraštanja", "videoId": "1-kvSrQ574gUeS6n0oICshOlEAlT-nNGg", "audioId": "1iJ4hQUt449-y4mxrzTtyjWOzJCYWKu1J", "isMultiTrack": false, "sessions": [{"id": "fri-1", "time": "08:30", "endTime": "09:00", "type": "registration", "icon": "📋", "title": "Ulazak u dvoranu", "titleEn": "Entry", "videoStart": 0, "videoStartFmt": "0:00:00", "transcriptHr": "", "transcriptEn": ""}, {"id": "fri-2", "time": "09:00", "endTime": "09:20", "type": "worship", "icon": "🎵", "title": "Uvodna molitva na hrvatskom i glazbeno slavljenje", "titleEn": "Opening prayer in Croatian & worship", "speakers": ["don Damir Stojić"], "desc": "Don Damir Stojić predvodi molitvu na hrvatskom jeziku. Glazbeno slavljenje i uvođenje u Očevu prisutnost.", "videoStart": 807, "videoStartFmt": "0:13:27", "transcriptHr": "Dobro jutro. U redu, samo jutros, imat ćemo uvodnu molitvu u Hrvatskoj. Hvala vam što ste ovdje. za Yedina Strani govor. Strani govor. Strani govor. On nije Fore o bojama. za Fore! Strani! Strani! kloniranje. Mario je Slava. Mikangel Mario. Hvala vam, Oče. Dobro jutro svima. Dobro jutro. Hvala vam. Dobro jutro. Dobro jutro. Dobro jutro. O, moj Bože. Kad sam bio u kad sam bio u molitvi sinoć, samo sam razmišljao o stvarima koje su se nekako uzburkale u meni jučer. I to je tako nježan, nježan dan…", "transcriptEn": "Good morning. Okay, Good morning. Okay, >> just for this morning, we will um have >> just for this morning, we will um have the opening prayer in Croatia. the opening prayer in Croatia. >> Thank you for being here. >> Thank you, Father. Good morning, everyone. >> >> Good morning. >> Good morning. Oh my goodness. When I was night, night, I was just thinking about the things I was just thinking about the things that sort of stirred inside of me that sort of stirred inside of me yesterday. And…"}, {"id": "fri-3", "time": "09:20", "endTime": "10:15", "type": "talk", "icon": "💛", "title": "Svjedočanstvo — Rana napuštenosti i pronalazak Oca (Lk 15)", "titleEn": "Testimony — Wound of abandonment & finding the Father", "speakers": ["Bart Schuchts"], "desc": "Bart iznosi osobno svjedočanstvo o odrastanju uz odsutnog oca, posljedicama rane napuštenosti i godinama traženja ljubavi na pogrešnim mjestima (sport, alkohol, dokazivanje). Spoznaja da Bog nije strogi sudac nego Milosrdni Otac koji trči ususret izgubljenom sinu (Lk 15).", "videoStart": 2007, "videoStartFmt": "0:33:27", "transcriptHr": "znate, nadam se da će zvučati bolje od mene. Zvučao sam kao ranjena krava. Dakle, ovo su nacije koje sam naveo, a neke od njih se emitiraju putem streama. Ali ako ste ovdje, ako nam možete samo malo reći. Austrija. U redu, tu smo. Bosna. To je sve što imamo. Bosna. U redu. Evo nas. Belgija. Ne čujem vas. Hej, Mislim da bi ih moglo biti nekoliko. Hrvatska. Hej, Kanada. Hej, Njemačka. Hej, Bob. Snimanja su u redu. Irska. Evo ga. Slovačka. Hej, napravila je puno buke. Hvala, sestro. Slovenija. U…", "transcriptEn": "so when I mention your nation, if you so when I mention your nation, if you can just kind of give us a whatever you want to give us, you know, want to give us, you know, hopefully it'll sound better than me. I just sounded like a wounded cow. just sounded like a wounded cow. So these are the nations I have listed and some of these are are streamline are being streamed. But if you're here, if Austria. Austria. All right, there we are. Bosnia. That's all we got. Bosnia. All right. There we go.…"}, {"id": "fri-4", "time": "10:15", "endTime": "11:00", "type": "talk", "icon": "📖", "title": "Teologija opraštanja — 4 koraka otpuštanja duga", "titleEn": "Theology of forgiveness — 4 steps", "speakers": ["dr. Bob Schuchts"], "desc": "Definicija opraštanja: opraštanje nije opravdavanje tuđeg grijeha, negiranje boli niti prisilno pomirenje. Opraštanje je svjesna odluka volje. 4-koračni proces: (1) Imenuj osobu i povredu, (2) Imenuj bol i ranu, (3) Otpusti osudu u Ime Isusovo, (4) Zazovi Božji blagoslov na tu osobu.", "videoStart": 5307, "videoStartFmt": "1:28:27", "transcriptHr": "nakon ovoga. Dakle, želio bih nekako uzeti ono kroz što smo prolazili i stvarno to želim primijeniti na vaš osobni život. Zato ću vas pozvati da okrenete slovo F u svojoj bilježnici koja je u mojoj bilježnici, to je stranica 37. Dakle, možda je to druga stranica za vas, ali slovo F. I slovo F kaže, Božja ljubav nas liječi. Božja ljubav, Božja ljubav nas liječi. I dok sam slušao Boba i nešto što volimo podijeliti s našom publikom jest da ovu bilježnicu koristimo diljem Amerike i inozemstva. I…", "transcriptEn": "rest of this teaching and then we'll rest of this teaching and then we'll have a break um after this. have a break um after this. So I I would like to kind of take what we've been walking through and I want to we've been walking through and I want to really apply it to your life personally. So I'm going to invite you to turn to So I'm going to invite you to turn to letter F in your workbook which is on in letter F in your workbook which is on in my workbook it's page 37. So, it might be a…"}, {"id": "fri-5", "time": "11:00", "endTime": "11:35", "type": "exercise", "icon": "📝", "title": "Vođeni proces opraštanja — roditeljima, bližnjima, sebi", "titleEn": "Guided forgiveness prayer", "desc": "Sudionici u tišini prolaze kroz popis osoba kojima trebaju oprostiti: majka, otac, supružnik, autoriteti, Crkva, sami sebi.", "videoStart": 8007, "videoStartFmt": "2:13:27", "transcriptHr": "Svi koji su ovdje, pa, uhvatit ćete što uhvatite. Uđite. Upravo počinjemo. Bilo tko od vas koji ovdje sjedi, dat ću vam mali savjet. Ako ikada govorite i imate katoličku publiku i ili je preglasno ili još nisu ušli, dat ću vam tajnu kako natjerati ljude da budu tihi i uđu. Jeste li spremni za ovo? U ime Oca i Sina i Duha Svetoga. Amen. Gledajte što se događa. I pomolimo se. Dragi nebeski Oče, zahvaljujemo ti. Volimo te. Blagoslivljamo te. Tako si dobar, tako ljubazan i tako pun ljubavi. I Oče,…", "transcriptEn": "Everyone who's here, well, you'll catch Everyone who's here, well, you'll catch what you catch. Come on in. We're about to start. to start. Any of you that are here sitting, I'm Any of you that are here sitting, I'm going to give you a little hint. If you're ever speaking and you have a you're ever speaking and you have a Catholic crowd and it's either too loud or they haven't come in yet, I'm going to give you a secret how to get people to be quiet and come in. You ready for this? In the name…"}, {"id": "fri-6", "time": "11:35", "endTime": "12:30", "type": "blessing", "icon": "👐", "title": "Svečani Očev blagoslov — biskupi i svećenici", "titleEn": "Solemn Father's Blessing", "speakers": ["biskup Jerry Vincke"], "desc": "Biskup Jerry Vincke i prisutni svećenici polažu ruke na sudionike i izgovaraju svečani Očev blagoslov nad njihovim identitetom ljubljenih sinova i kćeri.", "videoStart": 10107, "videoStartFmt": "2:48:27", "transcriptHr": "četiri noći u tjednu, prelazeći iz jedne veze u drugu, tražeći ljubav na svim krivim mjestima i previše lica. I to je postao moj život otprilike tri godine fakulteta. Tri, četiri noći u tjednu, iz jedne veze u drugu, nastupajući subotom, ljudi govoreći: \"Uspio si, čovječe. Imaš ono što bi svaki muškarac ikada poželio.\" A onda bih išao sam navečer u svoju sobu u tim takozvanim lopticama za ping-pong koje su bile potisnute. Sve su počele dolaziti i bio bih toliko mučen da bih samo, samo bih, samo…", "transcriptEn": ""}]}, {"id": "sat", "date": "Subota, 10. listopada 2026.", "dayLabel": "Subota", "num": "04", "title": "Govor 4 — Življenje u slobodi", "titleEn": "Living in Freedom", "theme": "Trajno učeništvo, kreposti, otkupiteljska patnja i poslanje", "videoId": "1BtARMgKHpnPZe6MY3ziQQXuEM7jw6_la", "audioId": "1eqzsNEclfZT3X5sCodyECq3wXDk6ETk5", "isMultiTrack": false, "sessions": [{"id": "sat-1", "time": "08:30", "endTime": "09:00", "type": "registration", "icon": "📋", "title": "Ulazak i organizacijske obavijesti", "titleEn": "Entry & announcements", "speakers": ["don Damir Stojić"], "desc": "Podjela preostalih radnih bilježnica i povrat FM prijemnika.", "videoStart": 0, "videoStartFmt": "0:00:00", "transcriptHr": "", "transcriptEn": ""}, {"id": "sat-2", "time": "09:00", "endTime": "09:30", "type": "worship", "icon": "🎵", "title": "Slavljenje slobode u Duhu Svetome", "titleEn": "Worship of freedom in the Holy Spirit", "speakers": ["Danielle Noonan"], "desc": "Pjesme zahvale i proglašavanja slobode: 'Where the Spirit of the Lord is, there is freedom'.", "videoStart": 132, "videoStartFmt": "0:02:12", "transcriptHr": "naš put s programom. Došli smo do posljednjeg dana. Puno blagoslova, puno milosti. Moja prva obavijest je opet za Hrvate. Dakle, ljudi koji govore engleski, samo malo strpljenja. Računalo. Prije! Strani! Strani! voditelja. Prije još jedna, uh, uh, obavijest. Zamolili su me iz, uh, iz Majčinog sela, ravnatelja Majčinog sela, samo da zatražim molitve za ovo mjesto. Ovo mjesto osnovao je otac Slavco Barbarić 1996. godine, ove godine su proslavili 30 godina, a u početku je osnovano za , um,…", "transcriptEn": ">> our way with the program where we've >> our way with the program where we've come to the final day. A lot of blessings, a lot of grace. blessings, a lot of grace. My first announcement is again for the My first announcement is again for the Croatians. So, English-speaking people, Croatians. So, English-speaking people, just a little bit of patience. Naime. Naime. Knjige smo trebali prodavat. Medjutim. Knjige smo trebali prodavat. Medjutim. Ovaj institut oni su odlucili posto su Ovaj institut…"}, {"id": "sat-3", "time": "09:30", "endTime": "10:30", "type": "talk", "icon": "📖", "title": "Predavanje — Trajno učeništvo i Drvo života", "titleEn": "Talk — Ongoing discipleship & the Tree of Life", "speakers": ["dr. Bob Schuchts", "s. Miriam James Heidland SOLT"], "desc": "Ozdravljenje nije jednokratni događaj, već cjeloživotni hod. Model 'Drveta života': korijen — pouzdanje u Boga i poniznost; deblo — kardinalne i teološke kreposti; plodovi — ljubav, radost, mir. Teologija otkupiteljske patnje kao mjesto intimnog sjedinjenja s Kristom.", "videoStart": 1932, "videoStartFmt": "0:32:12", "transcriptHr": "su me ovdje pogodile, nisam znao što očekivati kada sam došao i tražio od Gospe obraćenje jer bih volio imati obraćenje. Zato sam je tražio od nje i najugodnija stvar za mene je jednostavnost svakodnevnog života. Molite se, idite na misu, čitajte Sveto pismo, postite, idite na ispovijed. Kao da nema mame, nema magije u tome. A prekrasno je to što to ne možete izbjeći. Kao da, znate, nema posta od pet dana da biste bili bolji. Ne funkcionira tako. Znate, kao, oh, morate to učiniti . Samo morate…", "transcriptEn": "discipleship. discipleship. It's like Medjugorje. That's one of the It's like Medjugorje. That's one of the things I've been struck by here is I things I've been struck by here is I didn't know what to expect when I came and I I came asking Our Lady for a conversion cuz I I would love to have a conversion. So, I came asking her for that and the most delightful thing for me is the simplicity of the daily life. Pray. Pray. Go to mass. Read the scripture. Read the scripture. Fast. Go to…"}, {"id": "sat-4", "time": "10:30", "endTime": "11:15", "type": "talk", "icon": "🕊️", "title": "Svjedočanstvo biskupa iz Kijeva i zahvale", "titleEn": "Testimony — bishop from Kyiv & thanksgiving", "desc": "Svjedočanstvo biskupa iz Kijeva (Ukrajina) o ratnim stradanjima, snazi zajedničke molitve i nadi u Kristu. Zahvala lokalnim organizatorima, prevoditeljima, tehničkoj ekipi i volonterima zajednica 'Božja pobjeda' i 'Dom molitve / Abba centar'.", "videoStart": 5532, "videoStartFmt": "1:32:12", "transcriptHr": "i ne sjećamo se sjećanja ili ne osjećamo osjećaje. I zato ponekad treba malo vremena da se osjećamo dovoljno sigurno da bismo zacijelili u tim područjima. Ponekad je sram prepreka i moramo se odreći srama. Ponekad mržnja prema sebi, samoosuđivanje. Ponekad je to ljutnja i neopraštanje prema nekome drugome. Dakle, ako se zaglavimo u procesu traženja od Isusa i ništa se ne događa, kažemo: \"U redu, koja je prepreka? Gdje su zidovi koje sam imao da zaštite moje srce?\" Bart je jučer govorio o…", "transcriptEn": "can't handle the pain. can't handle the pain. And so it it gets locked into our bodies And so it it gets locked into our bodies and we don't remember the memory or we don't feel the feelings. don't feel the feelings. And so sometimes it takes a little while And so sometimes it takes a little while for us to feel safe enough for us to feel safe enough to heal in those areas. Sometimes shame is the barrier and we have to renounce the shame. Sometimes self-hatred, self-condemnation. self-hatred,…"}, {"id": "sat-5", "time": "11:15", "endTime": "12:15", "type": "prayer", "icon": "🙏", "title": "Molitva izlijevanja Duha Svetoga za poslanje", "titleEn": "Prayer for sending in the Holy Spirit", "desc": "Sudionici ustaju, pružaju ruke i mole za postojanost u primljenim milostima, darove Duha Svetoga i hrabrost u svjedočenju.", "videoStart": 8232, "videoStartFmt": "2:17:12", "transcriptHr": "Što god prođe i što god leži preda mnom, dopusti mi da pjevam kada dođe večer. Oh, blagoslivljamo te Gospodine. Blagoslovi Gospodina, o dušo moja. O dušo moja, obožavaj njegovo sveto ime. Pjevaj kao nikad prije. O dušo moja, obožavat ću tvoje sveto ime. Vrlo brzo, nastavit ćemo hvaliti, ali sjećam se lifta. Sjeti se prepunog lifta stisnutog iza svih okolnosti i tvog oca u liftu tamo i ti pružaš ruke prema ocu. Aba oče, podigni me. Samo zamisli da je otac tamo. Podigni ruke prema ocu i pjevajmo…", "transcriptEn": ""}, {"id": "sat-6", "time": "12:15", "endTime": "12:30", "type": "blessing", "icon": "✨", "title": "Svečani višejezični biskupski blagoslov i zatvaranje", "titleEn": "Solemn multilingual episcopal blessing & closing", "speakers": ["biskup Jerry Vincke", "Ukrajinski biskup"], "desc": "Biskup Jerry Vincke, ukrajinski biskup i svi svećenici podjeljuju završni višejezični blagoslov nad dvoranom. Službeno zatvaranje duhovne obnove u 12:30 CEST.", "videoStart": 11832, "videoStartFmt": "3:17:12", "transcriptHr": "načinu na koji ćete utjecati na svijet oko sebe. Već dugo imam osjećaj da će se ovo dogoditi u svim ovim zemljama eksplozija milosti. I vi ste ta eksplozija u Duhu Svetom. Dakle, Bog vas blagoslovio i hvala vam u ime svih nas. U redu, Diana, ostanite ovdje, imamo mikrofon. U redu. Dakle, ljudi su mi zahvaljivali što sam došao ovdje, ali ovo je bila Dianina zamisao, koja je naša izvršna direktorica. Dakle, ona je organizirala cijelo ovo putovanje i dovela je mnogo svećenika, sestara i drugih s…", "transcriptEn": ""}]}];
+{
+const PAYLOAD = {"v":1,"it":400000,"s":"yAh3q2oTrvniejfElH4l4Q==","iv":"ivq8HgVs8sUSHQsE","c":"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"};
 
-const PDF_DATA = [
-  {id:"1s8lf5GUC_88O_6guBCkxMVjXzL1-VDty", name:"Radna bilježnica (EN)", subtitle:"HWP Workbook — engleski", icon:"📘"},
-  {id:"1Ddt6wA9kwNEhxH51-oc9-yq4IzuyqjIP", name:"Radna bilježnica (HR)", subtitle:"HWP Workbook — hrvatski", icon:"📗"},
-  {id:"1-7-2ctzsanoI3F4pl0VKsrNhcuf_LXIA", name:"Brošura ispovijedi", subtitle:"Ispovijed — priprema i molitva", icon:"📄"},
-  {id:"1-eS-YCLj9V-hRu3b0MviwfCAhOIGf-j6", name:"Raspored — dvojezično", subtitle:"Program, HR + EN", icon:"🗓️"},
-  {id:"1CC6mKr_tJwv0txUwk_UMFkJD0Z5WxqTi", name:"Vodič (HR)", subtitle:"Priručnik na hrvatskom", icon:"📋"},
-];
-
-const TYPE_LABELS = {
-  registration:"Prijava", worship:"Slavljenje", talk:"Predavanje",
-  exercise:"Vježba", prayer:"Molitva", visio_divina:"Visio Divina",
-  blessing:"Blagoslov", closing:"Zatvaranje", meal:"Obrok"
+const T = {
+  hr: {
+    sub: '6.&nbsp;–&nbsp;10. listopada 2026. &nbsp;·&nbsp; Majčino selo, Međugorje',
+    gTitle: 'Zaštićeni sadržaj', gSub: 'Snimke, transkripti i materijali duhovne obnove dostupni su samo sudionicima. Upišite lozinku.',
+    gLabel: 'Lozinka', gRemember: 'Zapamti me na ovom uređaju', gBtn: 'Otvori', gBusy: 'Otvaram…',
+    gWrong: 'Pogrešna lozinka. Pokušajte ponovno.', gNoCrypto: 'Ovaj preglednik ne podržava potrebno šifriranje. Pokušajte u Chromeu, Safariju ili Firefoxu.',
+    lock: 'Zaključaj', day: 'Dan', fullVideo: '🎬 Cijeli video', audioRec: '🎧 Audio snimka',
+    cc: 'Hrvatski titlovi: uključite CC u video playeru.', transcript: 'Transkript',
+    noTrHr: 'Transkript nije dostupan za ovu sesiju.', noTrEn: 'Transcript not available for this session.',
+    video: '▶ Video', from: 'od', audio: '🎧 Audio', docs: '📂 Dokumenti i priručnici',
+    types: { registration:'Prijava', worship:'Slavljenje', talk:'Predavanje', exercise:'Vježba', prayer:'Molitva', visio_divina:'Visio Divina', blessing:'Blagoslov', closing:'Zatvaranje', meal:'Obrok', break:'Stanka' },
+  },
+  en: {
+    sub: '6&nbsp;–&nbsp;10 October 2026 &nbsp;·&nbsp; Mother’s Village, Međugorje',
+    gTitle: 'Protected content', gSub: 'The retreat recordings, transcripts and materials are for participants only. Please enter the password.',
+    gLabel: 'Password', gRemember: 'Remember me on this device', gBtn: 'Open', gBusy: 'Opening…',
+    gWrong: 'Wrong password. Please try again.', gNoCrypto: 'This browser does not support the required encryption. Please try Chrome, Safari or Firefox.',
+    lock: 'Lock', day: 'Day', fullVideo: '🎬 Full video', audioRec: '🎧 Audio recording',
+    cc: 'Croatian subtitles: turn on CC in the video player.', transcript: 'Transcript',
+    noTrHr: 'Transkript nije dostupan za ovu sesiju.', noTrEn: 'Transcript not available for this session.',
+    video: '▶ Video', from: 'from', audio: '🎧 Audio', docs: '📂 Documents & workbooks',
+    types: { registration:'Registration', worship:'Worship', talk:'Talk', exercise:'Exercise', prayer:'Prayer', visio_divina:'Visio Divina', blessing:'Blessing', closing:'Closing', meal:'Meal', break:'Break' },
+  },
 };
 
-function driveVideoLink(fileId, seconds) {
-  return `https://drive.google.com/file/d/${fileId}/view?t=${seconds}`;
+const SPEAKER_EN = {
+  'dr. Bob Schuchts': 'Dr Bob Schuchts',
+  's. Miriam James Heidland SOLT': 'Sr Miriam James Heidland, SOLT',
+  'vlč. John Burns': 'Fr John Burns',
+  'biskup Jerry Vincke': 'Bishop Jerry Vincke',
+  'fra Zvonimir Pavičić': 'Fr Zvonimir Pavičić, OFM',
+  'don Damir Stojić': 'Fr Damir Stojić',
+  'Ukrajinski biskup': 'Ukrainian bishop',
+};
+
+const KEY_STORE = 'hwp-key-' + PAYLOAD.s;
+const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } };
+
+let LANG = store('hwp-lang') || ((navigator.language || '').match(/^(hr|bs|sr|sh)/i) ? 'hr' : 'en');
+if (!T[LANG]) LANG = 'hr';
+let DATA = null;
+let activeDay = null;
+const activeTrack = {};
+
+const $ = id => document.getElementById(id);
+const t = k => T[LANG][k];
+const loc = (o, f) => (LANG === 'en' ? (o[f + 'En'] || o[f]) : o[f]) || '';
+const other = (o, f) => (LANG === 'en' ? o[f] : o[f + 'En']) || '';
+const spk = s => LANG === 'en' ? (SPEAKER_EN[s] || s) : s;
+
+/* ---------- crypto ---------- */
+const b64d = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const b64e = u => { let s = ''; u.forEach(b => s += String.fromCharCode(b)); return btoa(s); };
+
+async function deriveKey(pw) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64d(PAYLOAD.s), iterations: PAYLOAD.it, hash: 'SHA-256' },
+    base, { name: 'AES-GCM', length: 256 }, true, ['decrypt']);
 }
-function driveAudioLink(fileId) {
-  return `https://drive.google.com/file/d/${fileId}/view`;
+async function openWith(key) {
+  const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64d(PAYLOAD.iv) }, key, b64d(PAYLOAD.c));
+  return JSON.parse(new TextDecoder().decode(pt));
 }
+
+/* ---------- chrome text ---------- */
+function paintChrome() {
+  document.documentElement.lang = LANG;
+  $('hdrSub').innerHTML = t('sub');
+  ['gTitle', 'gSub', 'gLabel', 'gRemember', 'gBtn'].forEach(id => $(id).textContent = t(id));
+  $('lockBtn').textContent = '🔒';
+  $('lockBtn').title = t('lock');
+  $('lockBtn').setAttribute('aria-label', t('lock'));
+  document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('on', b.dataset.lang === LANG));
+}
+
+/* ---------- rendering ---------- */
+const driveLink = (id, sec) => `https://drive.google.com/file/d/${id}/view${sec ? `?t=${sec}` : ''}`;
+const ext = 'target="_blank" rel="noopener noreferrer"';
 
 function formatTime(ts) {
-  const h = Math.floor(ts/3600);
-  const m = Math.floor((ts%3600)/60);
-  const s = ts%60;
-  return h>0 ? `${h}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}` : `${m}:${String(s).padStart(2,'0')}`;
+  const h = Math.floor(ts / 3600), m = Math.floor((ts % 3600) / 60), s = ts % 60;
+  return h > 0 ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}` : `${m}:${String(s).padStart(2, '0')}`;
 }
 
-function renderSessions(sessions, dayId, videoId, audioId) {
+function renderSessions(sessions, day) {
   return sessions.map(s => {
-    const speakersHtml = (s.speakers||[]).map(sp => `<span class="speaker-chip">🎤 ${sp}</span>`).join('');
+    const speakers = (s.speakers || []).map(spk);
+    const speakersHtml = speakers.map(sp => `<span class="speaker-chip">🎤 ${sp}</span>`).join('');
     const hasTranscript = s.transcriptHr || s.transcriptEn;
+    const hr = LANG === 'hr';
     const transcriptHtml = hasTranscript ? `
       <div class="transcript-section" id="tr-${s.id}">
         <div class="transcript-header" onclick="toggleTranscript('${s.id}')">
-          <div class="transcript-header-left"><span>🎙</span> Transkript</div>
+          <div class="transcript-header-left"><span>🎙</span> ${t('transcript')}</div>
           <div style="display:flex;align-items:center;gap:10px">
             <div class="lang-toggle">
-              <button class="lang-btn active" id="btn-hr-${s.id}" onclick="event.stopPropagation();setLang('${s.id}','hr')">HR</button>
-              <button class="lang-btn" id="btn-en-${s.id}" onclick="event.stopPropagation();setLang('${s.id}','en')">EN</button>
+              <button class="lang-btn ${hr ? 'active' : ''}" id="btn-hr-${s.id}" onclick="event.stopPropagation();setLang('${s.id}','hr')">HR</button>
+              <button class="lang-btn ${hr ? '' : 'active'}" id="btn-en-${s.id}" onclick="event.stopPropagation();setLang('${s.id}','en')">EN</button>
             </div>
             <span class="transcript-chevron">▼</span>
           </div>
         </div>
         <div class="transcript-body">
-          <div id="text-hr-${s.id}">${s.transcriptHr || '<span class=\"no-transcript\">Transkript nije dostupan za ovu sesiju.</span>'}</div>
-          <div id="text-en-${s.id}" style="display:none">${s.transcriptEn || '<span class=\"no-transcript\">Transcript not available for this session.</span>'}</div>
+          <div id="text-hr-${s.id}" ${hr ? '' : 'hidden'}>${s.transcriptHr || `<span class="no-transcript">${t('noTrHr')}</span>`}</div>
+          <div id="text-en-${s.id}" ${hr ? 'hidden' : ''}>${s.transcriptEn || `<span class="no-transcript">${t('noTrEn')}</span>`}</div>
         </div>
       </div>` : '';
 
-    const videoStart = s.videoStart || 0;
+    const vs = s.videoStart || 0;
     const mediaHtml = `
       <div class="media-links">
-        <a href="${driveVideoLink(videoId, videoStart)}" target="_blank" class="media-btn media-btn-video">
-          ▶ Video <span class="media-btn-timestamp">(od ${s.videoStartFmt || formatTime(videoStart)})</span>
+        <a href="${driveLink(day.videoId, vs)}" ${ext} class="media-btn media-btn-video">
+          ${t('video')} <span class="media-btn-timestamp">(${t('from')} ${s.videoStartFmt || formatTime(vs)})</span>
         </a>
-        <a href="${driveAudioLink(audioId)}" target="_blank" class="media-btn media-btn-audio">
-          🎧 Audio
-        </a>
+        <a href="${driveLink(day.audioId)}" ${ext} class="media-btn media-btn-audio">${t('audio')}</a>
       </div>`;
 
-    const typeLabel = TYPE_LABELS[s.type] || '';
+    const typeLabel = t('types')[s.type] || '';
+    const sub = other(s, 'title');
+    const desc = loc(s, 'desc');
     return `<div class="session-card" id="sess-${s.id}" data-type="${s.type}">
       <div class="session-header" onclick="toggleSession('${s.id}')">
         <span class="session-icon">${s.icon}</span>
         <span class="session-time">${s.time}</span>
         <div class="session-title-wrap">
-          <div class="session-title">${s.title}</div>
-          ${s.titleEn ? `<div class="session-title-en">${s.titleEn}</div>` : ''}
-          ${(s.speakers||[]).length ? `<div class="session-speakers-preview">${(s.speakers||[]).slice(0,2).join(' · ')}</div>` : ''}
+          <div class="session-title">${loc(s, 'title')}</div>
+          ${sub ? `<div class="session-title-en">${sub}</div>` : ''}
+          ${speakers.length ? `<div class="session-speakers-preview">${speakers.slice(0, 2).join(' · ')}</div>` : ''}
         </div>
         ${typeLabel ? `<span class="type-tag">${typeLabel}</span>` : ''}
         <span class="session-chevron">▼</span>
       </div>
       <div class="session-body">
-        ${s.desc ? `<div class="session-desc">${s.desc}</div>` : ''}
+        ${desc ? `<div class="session-desc">${desc}</div>` : ''}
         ${speakersHtml ? `<div class="speakers-row">${speakersHtml}</div>` : ''}
         ${transcriptHtml}
         ${mediaHtml}
@@ -663,119 +761,157 @@ function renderSessions(sessions, dayId, videoId, audioId) {
 function renderDay(day) {
   const hdr = `<div class="day-header">
     <div class="day-header-top">
-      <span class="day-num-badge">Dan ${parseInt(day.num)+1}</span>
-      <div>
-        <h2>${day.title}<small>${day.date}</small></h2>
-      </div>
+      <span class="day-num-badge">${t('day')} ${parseInt(day.num, 10) + 1}</span>
+      <div><h2>${loc(day, 'title')}<small>${loc(day, 'date')}</small></h2></div>
     </div>
-    <div class="day-theme">📿 ${day.theme}</div>
+    <div class="day-theme">📿 ${loc(day, 'theme')}</div>
     <div class="day-links">
-      <a href="https://drive.google.com/file/d/${day.videoId}/view" target="_blank" class="day-link-btn">🎬 Cijeli video</a>
-      <a href="https://drive.google.com/file/d/${day.audioId}/view" target="_blank" class="day-link-btn">🎧 Audio snimka</a>
+      <a href="${driveLink(day.videoId)}" ${ext} class="day-link-btn">${t('fullVideo')}</a>
+      <a href="${driveLink(day.audioId)}" ${ext} class="day-link-btn">${t('audioRec')}</a>
     </div>
+    <div class="cc-hint">💬 ${t('cc')}</div>
   </div>`;
 
-  let content = '';
-  if (day.isMultiTrack) {
-    const trackTabsHtml = day.tracks.map((t,i) =>
-      `<button class="track-tab ${i===0?'active':''}" onclick="switchTrack('${day.id}','${t.id}')" id="tt-${day.id}-${t.id}">${t.name}</button>`
-    ).join('');
-    const trackPanels = day.tracks.map((t,i) => {
-      const infoBar = `<div class="track-info-bar">
-        <span>👥 ${t.audience}</span>
-        <span>📍 ${t.location}</span>
-        <span>🧑‍🤝‍🧑 ${t.count}</span>
-      </div>`;
-      return `<div class="track-panel ${i===0?'active':''}" id="tp-${day.id}-${t.id}">
-        ${infoBar}
-        <div class="sessions-list">${renderSessions(t.sessions, day.id, day.videoId, day.audioId)}</div>
-      </div>`;
-    }).join('');
-    content = `<div class="track-tabs">${trackTabsHtml}</div>${trackPanels}`;
-  } else {
-    content = `<div class="sessions-list">${renderSessions(day.sessions, day.id, day.videoId, day.audioId)}</div>`;
-  }
-  return `${hdr}${content}`;
+  if (!day.isMultiTrack) return hdr + `<div class="sessions-list">${renderSessions(day.sessions, day)}</div>`;
+
+  const cur = activeTrack[day.id] || day.tracks[0].id;
+  const tabsHtml = day.tracks.map(tr =>
+    `<button class="track-tab ${tr.id === cur ? 'active' : ''}" onclick="switchTrack('${day.id}','${tr.id}')" id="tt-${day.id}-${tr.id}">${loc(tr, 'name')}</button>`
+  ).join('');
+  const panels = day.tracks.map(tr => `<div class="track-panel ${tr.id === cur ? 'active' : ''}" id="tp-${day.id}-${tr.id}">
+      <div class="track-info-bar">
+        <span>👥 ${loc(tr, 'audience')}</span>
+        <span>📍 ${loc(tr, 'location')}</span>
+        <span>🧑‍🤝‍🧑 ${loc(tr, 'count')}</span>
+      </div>
+      <div class="sessions-list">${renderSessions(tr.sessions, day)}</div>
+    </div>`).join('');
+  return `${hdr}<div class="track-tabs">${tabsHtml}</div>${panels}`;
 }
 
 function renderPdfs() {
-  const links = PDF_DATA.map(p => `
-    <a href="https://drive.google.com/file/d/${p.id}/view" target="_blank" class="pdf-link">
+  const links = DATA.pdfs.map(p => `
+    <a href="${driveLink(p.id)}" ${ext} class="pdf-link">
       <span class="pdf-icon">${p.icon}</span>
-      <div class="pdf-info">
-        <strong>${p.name}</strong>
-        <span>${p.subtitle}</span>
-      </div>
+      <div class="pdf-info"><strong>${loc(p, 'name')}</strong><span>${loc(p, 'subtitle')}</span></div>
     </a>`).join('');
-  return `<div class="pdfs-section">
-    <div class="pdfs-title">📂 Dokumenti i priručnici</div>
-    <div class="pdfs-grid">${links}</div>
-  </div>`;
+  return `<div class="pdfs-section"><div class="pdfs-title">${t('docs')}</div><div class="pdfs-grid">${links}</div></div>`;
 }
 
-// Build UI
-const tabs = document.getElementById('dayTabs');
-const main = document.getElementById('main');
+function shortDate(day) {
+  const n = (day.dateEn || '').match(/(\d+) /);
+  if (!n) return '';
+  return LANG === 'en' ? `${n[1]} Oct` : `${n[1]}. 10.`;
+}
 
-APP_DATA.forEach((day, i) => {
-  const tab = document.createElement('button');
-  tab.className = 'day-tab' + (i===0?' active':'');
-  tab.id = 'tab-'+day.id;
-  tab.innerHTML = `<span class="day-num">${day.date.split(',')[0]}</span>${day.dayLabel}`;
-  tab.onclick = () => switchDay(day.id);
-  tabs.appendChild(tab);
+function renderApp() {
+  const main = $('main'), tabs = $('dayTabs');
+  const expanded = [...document.querySelectorAll('.session-card.expanded')].map(e => e.id);
+  const openTr = [...document.querySelectorAll('.transcript-section.open')].map(e => e.id);
+  activeDay = activeDay || DATA.days[0].id;
 
-  const panel = document.createElement('div');
-  panel.className = 'day-panel' + (i===0?' active':'');
-  panel.id = 'day-'+day.id;
-  panel.innerHTML = renderDay(day);
-  main.appendChild(panel);
+  tabs.innerHTML = DATA.days.map(day =>
+    `<button class="day-tab ${day.id === activeDay ? 'active' : ''}" id="tab-${day.id}" onclick="switchDay('${day.id}')"><span class="day-num">${shortDate(day)}</span>${loc(day, 'dayLabel')}</button>`
+  ).join('');
+  main.innerHTML = DATA.days.map(day =>
+    `<div class="day-panel ${day.id === activeDay ? 'active' : ''}" id="day-${day.id}">${renderDay(day)}</div>`
+  ).join('') + renderPdfs();
+
+  expanded.forEach(id => $(id)?.classList.add('expanded'));
+  openTr.forEach(id => $(id)?.classList.add('open'));
+  tabs.hidden = false;
+  $('lockBtn').hidden = false;
+}
+
+/* ---------- unlock / lock ---------- */
+function showGate(msg) {
+  DATA = null;
+  $('dayTabs').hidden = true;
+  $('lockBtn').hidden = true;
+  $('main').innerHTML = '';
+  $('main').appendChild(gateEl);
+  paintChrome();
+  $('gErr').hidden = !msg;
+  if (msg) $('gErr').textContent = msg;
+  $('gBtn').disabled = false;
+}
+
+const gateEl = $('gate');
+
+gateEl.querySelector('form').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  if (!window.crypto?.subtle) { showGate(t('gNoCrypto')); return; }
+  const pw = $('pw').value;
+  $('gBtn').disabled = true;
+  $('gBtn').textContent = t('gBusy');
+  $('gErr').hidden = true;
+  try {
+    const key = await deriveKey(pw);
+    DATA = await openWith(key);
+    if ($('remember').checked) {
+      const raw = new Uint8Array(await crypto.subtle.exportKey('raw', key));
+      store(KEY_STORE, b64e(raw));
+    }
+    $('pw').value = '';
+    renderApp();
+  } catch (e) {
+    showGate(t('gWrong'));
+    $('pw').select();
+  }
 });
 
-main.insertAdjacentHTML('beforeend', renderPdfs());
+$('lockBtn').addEventListener('click', () => { store(KEY_STORE, null); activeDay = null; showGate(); });
 
-function switchDay(id) {
-  document.querySelectorAll('.day-tab').forEach(t => t.classList.remove('active'));
-  document.querySelectorAll('.day-panel').forEach(p => p.classList.remove('active'));
-  document.getElementById('tab-'+id)?.classList.add('active');
-  document.getElementById('day-'+id)?.classList.add('active');
-  window.scrollTo({top:0, behavior:'smooth'});
-}
+document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => {
+  LANG = b.dataset.lang;
+  store('hwp-lang', LANG);
+  paintChrome();
+  if (DATA) renderApp();
+  else if (!$('gErr').hidden) $('gErr').textContent = t('gWrong');
+}));
 
-function switchTrack(dayId, trackId) {
-  const day = APP_DATA.find(d => d.id===dayId);
+/* ---------- interactions (called from markup) ---------- */
+window.switchDay = id => {
+  activeDay = id;
+  document.querySelectorAll('.day-tab').forEach(x => x.classList.toggle('active', x.id === 'tab-' + id));
+  document.querySelectorAll('.day-panel').forEach(x => x.classList.toggle('active', x.id === 'day-' + id));
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+window.switchTrack = (dayId, trackId) => {
+  const day = DATA.days.find(d => d.id === dayId);
   if (!day) return;
-  day.tracks.forEach(t => {
-    document.getElementById(`tt-${dayId}-${t.id}`)?.classList.toggle('active', t.id===trackId);
-    document.getElementById(`tp-${dayId}-${t.id}`)?.classList.toggle('active', t.id===trackId);
+  activeTrack[dayId] = trackId;
+  day.tracks.forEach(tr => {
+    $(`tt-${dayId}-${tr.id}`)?.classList.toggle('active', tr.id === trackId);
+    $(`tp-${dayId}-${tr.id}`)?.classList.toggle('active', tr.id === trackId);
   });
-}
+};
+window.toggleSession = id => $('sess-' + id)?.classList.toggle('expanded');
+window.toggleTranscript = id => $('tr-' + id)?.classList.toggle('open');
+window.setLang = (sessId, lang) => {
+  $('text-hr-' + sessId).hidden = lang !== 'hr';
+  $('text-en-' + sessId).hidden = lang !== 'en';
+  $('btn-hr-' + sessId)?.classList.toggle('active', lang === 'hr');
+  $('btn-en-' + sessId)?.classList.toggle('active', lang === 'en');
+};
+window.toggleTheme = () => {
+  const root = document.documentElement, btn = $('themeBtn');
+  if (root.dataset.theme === 'dark') { delete root.dataset.theme; btn.textContent = '🌙'; }
+  else { root.dataset.theme = 'dark'; btn.textContent = '☀️'; }
+};
 
-function toggleSession(id) {
-  const card = document.getElementById('sess-'+id);
-  card?.classList.toggle('expanded');
-}
-
-function toggleTranscript(id) {
-  document.getElementById('tr-'+id)?.classList.toggle('open');
-}
-
-function setLang(sessId, lang) {
-  document.getElementById('text-hr-'+sessId).style.display = lang==='hr'?'block':'none';
-  document.getElementById('text-en-'+sessId).style.display = lang==='en'?'block':'none';
-  document.getElementById('btn-hr-'+sessId)?.classList.toggle('active', lang==='hr');
-  document.getElementById('btn-en-'+sessId)?.classList.toggle('active', lang==='en');
-}
-
-function toggleTheme() {
-  const root = document.documentElement;
-  const btn = document.getElementById('themeBtn');
-  if (root.dataset.theme==='dark') {
-    delete root.dataset.theme;
-    btn.textContent = '🌙';
-  } else {
-    root.dataset.theme = 'dark';
-    btn.textContent = '☀️';
+/* ---------- boot ---------- */
+paintChrome();
+(async () => {
+  const saved = store(KEY_STORE);
+  if (!saved || !window.crypto?.subtle) return;
+  try {
+    const key = await crypto.subtle.importKey('raw', b64d(saved), { name: 'AES-GCM' }, true, ['decrypt']);
+    DATA = await openWith(key);
+    renderApp();
+  } catch (e) {
+    store(KEY_STORE, null);
   }
+})();
 }
 </script>
