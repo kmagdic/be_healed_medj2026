@@ -35,10 +35,10 @@ Velike medijske datoteke (`*.mkv`, `*.mp3`, 140–940 MB svaka) postoje lokalno,
 Stranica je zaštićena lozinkom: `scripts/build.mjs` šifrira `{days: app_data.json, pdfs: pdf_data.json}` (PBKDF2-SHA256 400k → AES-GCM) i ugrađuje samo ciphertext u `index.html`. Bez lozinke u HTML-u nema sadržaja ni Drive ID-jeva (build to provjerava i prekida ako ID procuri).
 
 ```bash
-HWP_PASSWORD='<lozinka>' node scripts/build.mjs   # src/app.html + JSON → index.html
+node scripts/build.mjs   # src/app.html + JSON → index.html (lozinka iz .hwp_password ili HWP_PASSWORD)
 ```
 
-Lozinka se ne sprema u repo (zna je vlasnik). Svaki build daje novi salt, pa se zapamćeni ključevi ("Zapamti me") poništavaju.
+Lozinka se ne sprema u repo: lokalno je u `.hwp_password` (gitignored, chmod 600); `HWP_PASSWORD` ima prednost. Svaki build daje novi salt, pa se zapamćeni ključevi ("Zapamti me") poništavaju.
 Nakon builda objavi **`index.html`** na artifact URL. Izmjene izgleda/teksta UI-ja idu u `src/app.html` (CSS + `T` rječnik HR/EN + render funkcije), izmjene sadržaja u JSON.
 
 Dvojezičnost: polja s nastavkom `En` (`titleEn`, `descEn`, `themeEn`, `dateEn`, `dayLabelEn`, staze `nameEn/audienceEn/locationEn/countEn`, PDF `nameEn/subtitleEn`); imena govornika za EN su u `SPEAKER_EN` u `src/app.html`. Zadani jezik je hrvatski; prekidač HR/EN mijenja jezik (pamti se u localStorage). Jezik je i u linku: `?lang=hr` / `?lang=en` (ili `#en`) ima prednost pred zapamćenim, a prekidač ažurira URL.
@@ -82,6 +82,7 @@ VTT/SRT vremena su relativna na početak snimke (ne wall-clock).
 - Session cards → `toggleSession(id)`; transkript HR/EN → `setLang(sessId, 'hr'|'en')`
 - Tema → `toggleTheme()` preko `data-theme` na `:root`
 - Fontovi: Cormorant Garamond (naslovi), Inter (tijelo) s Google Fonts. Boje (paleta s naslovnice knjige *Be Healed*: zelena trava + nebesko plava): `--accent #4A8A26` (zelena: gumbi, vremena), `--sky #1C82AB` (plava: naslovi dana, govornici), `--bg #F6FAFB` sa svijetloplavim prijelazom na vrhu (`--sky-wash`). Header + tabovi dana + sadržaj dijele isti centrirani stupac (`--maxw: 860px`).
+- Responsivno: `<meta name="viewport">` je obavezan (bez njega GitHub Pages na mobitelu prikazuje desktop širinu). Mobilna pravila su u `@media (max-width: 600px)` i `(max-width: 360px)` na kraju CSS-a u `src/app.html`: staze utorka složene okomito, Video/Audio gumbi i dokumenti preko cijele širine, transkript max 55vh, safe-area insets; `@media (hover: none)` gasi hover efekte. Za provjeru: build s probnom lozinkom u scratch mapu (ne u `index.html`) i prikaz u okviru širine 390 px.
 
 ## `scripts/add_captions.js`
 

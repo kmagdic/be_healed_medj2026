@@ -7,3 +7,6 @@
 .DS_Store
 .idea/
 node_modules/
+
+# Local build password (never commit)
+.hwp_password

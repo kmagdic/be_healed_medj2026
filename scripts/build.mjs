@@ -2,15 +2,17 @@
 // Svi podaci (uključujući Drive ID-jeve) šifriraju se AES-GCM ključem
 // izvedenim iz lozinke (PBKDF2-SHA256), pa se bez lozinke ne mogu pročitati.
 //
-// Upotreba:  HWP_PASSWORD='...' node scripts/build.mjs
+// Upotreba:  node scripts/build.mjs   (lozinka iz .hwp_password ili HWP_PASSWORD)
 // Lozinka se nikad ne sprema u repo.
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { webcrypto as wc } from 'node:crypto';
 
-const pw = process.env.HWP_PASSWORD;
+// lozinka: HWP_PASSWORD ili lokalna datoteka .hwp_password (u .gitignore)
+const pwFile = new URL('../.hwp_password', import.meta.url);
+const pw = process.env.HWP_PASSWORD || (existsSync(pwFile) ? readFileSync(pwFile, 'utf8').trim() : '');
 if (!pw) {
-  console.error('Postavi lozinku: HWP_PASSWORD=... node scripts/build.mjs');
+  console.error('Postavi lozinku: HWP_PASSWORD=... node scripts/build.mjs  (ili je upiši u .hwp_password)');
   process.exit(1);
 }
 
