@@ -8,7 +8,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Objavljeno kao Claude Artifact: https://claude.ai/artifact/QG5vrSsxf2CAiuCy6ZeAkv — nakon izmjena `index.html` ponovno objaviti na isti URL.
 
-GitHub (privatni): https://github.com/kmagdic/be_healed_medj2026
+GitHub (javni): https://github.com/kmagdic/be_healed_medj2026
+
+GitHub Pages: https://kmagdic.github.io/be_healed_medj2026/ — `.github/workflows/pages.yml` na svaki push `index.html` na `main` objavljuje samo `index.html`.
 
 ## Layout
 
