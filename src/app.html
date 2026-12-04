@@ -434,7 +434,7 @@ const SPEAKER_EN = {
 const KEY_STORE = 'hwp-key-' + PAYLOAD.s;
 const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } };
 
-let LANG = store('hwp-lang') || ((navigator.language || '').match(/^(hr|bs|sr|sh)/i) ? 'hr' : 'en');
+let LANG = store('hwp-lang') || 'hr';
 if (!T[LANG]) LANG = 'hr';
 let DATA = null;
 let activeDay = null;
