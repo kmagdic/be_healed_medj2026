@@ -224,6 +224,12 @@ body {
   margin: 0 2px 16px;
 }
 .track-info-bar span { display: inline-flex; gap: 6px; }
+.no-rec { font-size: 13px; color: var(--muted); background: var(--tint); border: 1px dashed var(--line); border-radius: 10px; padding: 9px 14px; margin-bottom: 14px; }
+.track-tab.no-video { opacity: .55; }
+.track-tab.no-video.active { opacity: .8; }
+.track-tab small { font-size: 11px; font-weight: 400; }
+.sessions-list.muted { opacity: .6; box-shadow: none; background: transparent; }
+.sessions-list.muted .session-time, .sessions-list.muted .session-speakers-preview { color: var(--muted); }
 
 /* ---------- Sessions: one list, divided rows ---------- */
 .sessions-list {
@@ -405,6 +411,7 @@ const T = {
     lock: 'Zaključaj', day: 'Dan', fullVideo: '🎬 Cijeli video', audioRec: '🎧 Audio snimka',
     cc: 'Hrvatski titlovi: uključite CC u video playeru.', transcript: 'Transkript',
     noTrHr: 'Transkript nije dostupan za ovu sesiju.', noTrEn: 'Transcript not available for this session.',
+    noRec: 'Ova staza nije snimana — nema videa ni audija.', noRecShort: 'bez snimke',
     video: '▶ Video', from: 'od', audio: '🎧 Audio', docs: '📂 Dokumenti i priručnici',
     types: { registration:'Prijava', worship:'Slavljenje', talk:'Predavanje', exercise:'Vježba', prayer:'Molitva', visio_divina:'Visio Divina', blessing:'Blagoslov', closing:'Zatvaranje', meal:'Obrok', break:'Stanka' },
   },
@@ -416,6 +423,7 @@ const T = {
     lock: 'Lock', day: 'Day', fullVideo: '🎬 Full video', audioRec: '🎧 Audio recording',
     cc: 'Croatian subtitles: turn on CC in the video player.', transcript: 'Transcript',
     noTrHr: 'Transkript nije dostupan za ovu sesiju.', noTrEn: 'Transcript not available for this session.',
+    noRec: 'This track was not recorded — no video or audio.', noRecShort: 'not recorded',
     video: '▶ Video', from: 'from', audio: '🎧 Audio', docs: '📂 Documents & workbooks',
     types: { registration:'Registration', worship:'Worship', talk:'Talk', exercise:'Exercise', prayer:'Prayer', visio_divina:'Visio Divina', blessing:'Blessing', closing:'Closing', meal:'Meal', break:'Break' },
   },
@@ -480,11 +488,11 @@ function formatTime(ts) {
   return h > 0 ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}` : `${m}:${String(s).padStart(2, '0')}`;
 }
 
-function renderSessions(sessions, day) {
+function renderSessions(sessions, day, noVideo = false) {
   return sessions.map(s => {
     const speakers = (s.speakers || []).map(spk);
     const speakersHtml = speakers.map(sp => `<span class="speaker-chip">🎤 ${sp}</span>`).join('');
-    const hasTranscript = s.transcriptHr || s.transcriptEn;
+    const hasTranscript = !noVideo && (s.transcriptHr || s.transcriptEn);
     const hr = LANG === 'hr';
     const transcriptHtml = hasTranscript ? `
       <div class="transcript-section" id="tr-${s.id}">
@@ -505,7 +513,7 @@ function renderSessions(sessions, day) {
       </div>` : '';
 
     const vs = s.videoStart || 0;
-    const mediaHtml = `
+    const mediaHtml = noVideo ? '' : `
       <div class="media-links">
         <a href="${driveLink(day.videoId, vs)}" ${ext} class="btn btn-primary">
           ${t('video')} <span class="media-btn-timestamp">(${t('from')} ${s.videoStartFmt || formatTime(vs)})</span>
@@ -553,7 +561,7 @@ function renderDay(day) {
 
   const cur = activeTrack[day.id] || day.tracks[0].id;
   const tabsHtml = day.tracks.map(tr =>
-    `<button class="track-tab ${tr.id === cur ? 'active' : ''}" onclick="switchTrack('${day.id}','${tr.id}')" id="tt-${day.id}-${tr.id}">${loc(tr, 'name')}</button>`
+    `<button class="track-tab ${tr.id === cur ? 'active' : ''} ${tr.noVideo ? 'no-video' : ''}" onclick="switchTrack('${day.id}','${tr.id}')" id="tt-${day.id}-${tr.id}">${loc(tr, 'name')}${tr.noVideo ? ` <small>· ${t('noRecShort')}</small>` : ''}</button>`
   ).join('');
   const panels = day.tracks.map(tr => `<div class="track-panel ${tr.id === cur ? 'active' : ''}" id="tp-${day.id}-${tr.id}">
       <div class="track-info-bar">
@@ -561,7 +569,8 @@ function renderDay(day) {
         <span>📍 ${loc(tr, 'location')}</span>
         <span>🧑‍🤝‍🧑 ${loc(tr, 'count')}</span>
       </div>
-      <div class="sessions-list">${renderSessions(tr.sessions, day)}</div>
+      ${tr.noVideo ? `<div class="no-rec">🎥 ${t('noRec')}</div>` : ''}
+      <div class="sessions-list ${tr.noVideo ? 'muted' : ''}">${renderSessions(tr.sessions, day, tr.noVideo)}</div>
     </div>`).join('');
   return `${hdr}<div class="track-tabs">${tabsHtml}</div>${panels}`;
 }

@@ -51,7 +51,7 @@ Ne postoji skripta koja generira `app_data.json` iz `.vtt` datoteka — transkri
 
 JSON niz od 5 dana (`tue`, `wed`, `thu`, `fri`, `sat`). Dan ima `id, date, dayLabel, num, title, titleEn, theme, videoId, audioId, isMultiTrack` i:
 - `sessions: [...]` — za sve dane osim utorka
-- `tracks: [{id, sessions}]` — samo utorak (`isMultiTrack: true`), 3 staze: `laity`, `clergy`, `therapists`
+- `tracks: [{id, sessions}]` — samo utorak (`isMultiTrack: true`), 3 staze: `laity`, `clergy`, `therapists`; staze `clergy` i `therapists` imaju `noVideo: true` (nisu snimane — UI ih prigušuje i skriva video/audio/transkript)
 
 Sesija:
 ```jsonc

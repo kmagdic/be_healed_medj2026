@@ -209,7 +209,8 @@
         "nameEn": "Track B — Priests & religious",
         "audienceEn": "Bishops, priests, religious brothers and sisters",
         "locationEn": "Fra Slavko hall, Mother's Village",
-        "countEn": "~60 priests, ~30 religious"
+        "countEn": "~60 priests, ~30 religious",
+        "noVideo": true
       },
       {
         "id": "therapists",
@@ -286,7 +287,8 @@
         "nameEn": "Track C — Catholic therapists",
         "audienceEn": "Psychologists, psychotherapists, psychiatrists and counsellors",
         "locationEn": "Cenacolo Community",
-        "countEn": "~70 professionals"
+        "countEn": "~70 professionals",
+        "noVideo": true
       }
     ],
     "dateEn": "Tuesday, 6 October 2026",
