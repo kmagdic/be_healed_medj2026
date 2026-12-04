@@ -680,11 +680,21 @@ window.setLang = (sessId, lang) => {
   $('btn-hr-' + sessId)?.classList.toggle('active', lang === 'hr');
   $('btn-en-' + sessId)?.classList.toggle('active', lang === 'en');
 };
-window.toggleTheme = () => {
-  const root = document.documentElement, btn = $('themeBtn');
-  if (root.dataset.theme === 'dark') { delete root.dataset.theme; btn.textContent = '🌙'; }
-  else { root.dataset.theme = 'dark'; btn.textContent = '☀️'; }
+// Explicit light/dark (overrides the OS setting); remembered per device.
+const isDark = () => {
+  const th = document.documentElement.dataset.theme;
+  return th ? th === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
 };
+function applyTheme(th) {
+  if (th) document.documentElement.dataset.theme = th;
+  $('themeBtn').textContent = isDark() ? '☀️' : '🌙';
+}
+window.toggleTheme = () => {
+  const th = isDark() ? 'light' : 'dark';
+  store('hwp-theme', th);
+  applyTheme(th);
+};
+applyTheme(store('hwp-theme'));
 
 /* ---------- boot ---------- */
 paintChrome();
